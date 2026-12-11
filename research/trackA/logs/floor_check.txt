@@ -1,0 +1,32 @@
+
+=== V1_atr_lev6 lev=6 k=2.0 floor_px=0.0500 n=542
+planned k*ATR/price > floor: 3 (0.6%)
+final stop distance == floor distance: 5 (0.9%)
+  of the planned>floor trades: stop_eq_floor=0/3, median stop_px=0.0074, median atr_px=0.0562
+  exit reasons for planned>floor: {'rsi_os_or_bullish_bos': 2, 'stop_loss': 1}
+worst realised profit_ratio: -0.322; trades with profit_ratio < -0.30: 1
+  stop exits with ratio < 1.8: 117
+
+=== V1_atr_lev12 lev=12 k=2.0 floor_px=0.0250 n=542
+planned k*ATR/price > floor: 147 (27.1%)
+final stop distance == floor distance: 34 (6.3%)
+  of the planned>floor trades: stop_eq_floor=16/147, median stop_px=0.0274, median atr_px=0.0301
+  exit reasons for planned>floor: {'stop_loss': 58, 'rsi_os_or_bullish_bos': 48, 'trailing_stop_loss': 35, 'rsi_ob_or_bearish_bos': 6}
+worst realised profit_ratio: -0.644; trades with profit_ratio < -0.30: 71
+  stop exits with ratio < 1.8: 117
+
+=== V1_atr_lev24 lev=24 k=2.0 floor_px=0.0125 n=216
+planned k*ATR/price > floor: 189 (87.5%)
+final stop distance == floor distance: 7 (3.2%)
+  of the planned>floor trades: stop_eq_floor=3/189, median stop_px=0.0211, median atr_px=0.0236
+  exit reasons for planned>floor: {'stop_loss': 82, 'rsi_os_or_bullish_bos': 52, 'trailing_stop_loss': 46, 'liquidation': 7, 'rsi_ob_or_bearish_bos': 2}
+worst realised profit_ratio: -0.932; trades with profit_ratio < -0.30: 100
+  stop exits with ratio < 1.8: 43
+
+=== V2_nochase_lev12 lev=12 k=2.0 floor_px=0.0250 n=457
+planned k*ATR/price > floor: 119 (26.0%)
+final stop distance == floor distance: 27 (5.9%)
+  of the planned>floor trades: stop_eq_floor=12/119, median stop_px=0.0268, median atr_px=0.0301
+  exit reasons for planned>floor: {'stop_loss': 42, 'rsi_os_or_bullish_bos': 39, 'trailing_stop_loss': 32, 'rsi_ob_or_bearish_bos': 6}
+worst realised profit_ratio: -0.494; trades with profit_ratio < -0.30: 52
+  stop exits with ratio < 1.8: 106

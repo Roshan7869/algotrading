@@ -1,0 +1,68 @@
+# The Most Powerful Freqtrade DCA Bot Strategy
+# 2026-01-05 https://youtu.be/lxlti_EDD28
+
+DESCRIPTION:
+#freqtrade #dca #strategy ''Freqtrade'' ''DCA'' ''Strategy
+The Most Powerful Freqtrade DCA Bot Strategy
+
+Start Here: Build a Fully Automated Crypto Trading System with Freqtrade
+👉 https://www.patreon.com/posts/start-here-with-116351367
+
+► This Strategy File: https://www.patreon.com/posts/147464104
+
+🔔 Subscribe for more videos just like this → https://www.youtube.com/@QuantTactics?sub_confirmation=1 
+
+In this video, I show you how an Freqtrade DCA bot uses an RSI strategy to profit from market pullbacks. You’ll learn exactly how the F trade DCA bot with RSI strategy works step by step, including how it buys more as the price drops to lower the average entry price, allowing trades to close in profit even on a small rebound.
+
+This strategy starts when the RSI drops below 30, triggering an initial long position with a 100 USDT base order size. The take-profit target is set to 5%, meaning the trade closes when the price moves 5% above the average entry price. If the price drops another 2%, the bot places a 200 USDT safety order. If the price drops further, for example another 4%, the bot adds 400 USDT, continuously adjusting the average entry price and moving the take-profit level closer to the market.
+
+This RSI-based DCA trading strategy focuses on scaling into positions during pullbacks instead of trying to catch the perfect bottom. As long as the market rebounds slightly, the trade can exit at the predefined take profit percentage.
+
+You’ll see how this strategy behaves on the chart using the Freqtrade UI. When the RSI threshold is reached, the bot enters a trade, places safety orders as the price moves lower, and exits automatically once the price hits the take profit level. Some trades close immediately without safety orders, while others trigger multiple safety orders before exiting in profit.
+
+Next, we move into strategy optimization using Freqtrade, an open-source trading bot. This video uses a 30-minute time frame and splits historical data into in-sample data (3 years) for optimization and out-of-sample data (1 year) for unbiased backtesting under real market conditions.
+
+--------------------------------------------------------------------------------------------------------------------------- 
+Key optimized parameters include:
+--------------------------------------------------------------------------------------------------------------------------- 
+Base order size
+Safety order ratio
+Price deviation initial
+Maximum safety orders
+Safety order volume scale
+Safety order step scale
+Take profit target percentage
+RSI condition
+RSI period
+RSI threshold
+
+We use Freqtrade Hyperopt to find the best parameter combinations, followed by a full backtest using optimized settings.
+
+Backtesting results on large market cap cryptocurrencies show strong performance:
+
+SOL/USDT: 53% profit vs -34% buy and hold
+LTC/USDT: 50% profit vs -25% buy and hold
+DOGE/USDT: 54% profit vs -62% buy and hold
+
+The equity curve shows smooth and consistent growth across multiple crypto pairs.
+
+If you want access to the full strategy file and a complete beginner-friendly Freqtrade tutorial, check the link in the description. Don’t forget to subscribe, turn on notifications, and share this video if you found it helpful.
+
+--------------------------------------------------------------------------------------------------------------------------- 
+Follow QuantTactics: 
+--------------------------------------------------------------------------------------------------------------------------- 
+- Patreon:  https://www.patreon.com/QuantTactics
+- Medium: https://medium.com/@QuantTactics
+
+*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.
+
+--------------------------------------------------------------------------------------------------------------------------- 
+Like share subscribe for more amazing updates on this channel 😍
+---------------------------------------------------------------------------------------------------------------------------
+
+#renovation #budget #hacks ''Renovation'' ''Budget'' ''Hacks 
+
+Thanks for watching 💓!!
+
+TRANSCRIPT:
+In this video, I'll show you how a FC trade DCA bot uses an RSI strategy to profit from market pullbacks. Without further ado, let's get started. So, what is this strategy actually doing? In simple terms, the F trade DCA bot with an RSI strategy buys more as the price drops. The goal is to lower the average entry price so that even a small rebound can close the trade in profit. Let me walk you through it step by step. When the RSI drops below 30, the bot opens an initial position with 100 USDT, the take-profit is set to 5%. Meaning the trade will close when the price moves 5% above the average entry price. Now, if the price keeps going down, let's say it drops another 2%. The bot adds 200 USDT, the profit target is still 5%. But because we've added more at a lower price, the average entry price goes down and the take-profit level moves closer to the market. If the price drops even further, for example, another 4%. The bot adds 400 USDT. Once again, the average entry price is pushed lower and the take-profit price adjusts downward as well. This is the key idea behind the strategy. Instead of trying to catch the perfect bottom, the bot scales into the position during pullbacks and waits for a rebound. As long as the market recovers even slightly, the trade can close at the predefined profit target. So, to summarize, this strategy combines RSI based entries with DCA position sizing, aiming to manage risk by buying more on dips and exiting at fixed profit levels. Now let's look at how this strategy actually behaves on the chart using the freck trade UI. When the RSI drops below the defined threshold, the bot enters a long position. As the price moves lower, the bot places a safety order. If the price continues to fall, another safety order is triggered. Once the price pulls back, the position hits the takerit level and exits. Here's another example. RSI drops below the threshold again. The bot enters long, but this time the price moves up almost immediately and the trade closes at take profit without any safety orders. The next two trades behave the same way. The bot enters, the price moves up and the position exits at takerit. Now in this case, after entering long, the price starts moving down. Safety order one is triggered, then safety order two and safety order three. Each time the price drops, the bot adds more to the position. Eventually, the price rebounds, the average entry price has been lowered and the trade exits at the takerit level. This is the strategy in action. It adapts to both scenarios, whether the market moves up right away or pulls back first and manages entries and exits automatically. Now that we understand the strategy, let's move on to optimization using Freck Trade, an open-source trading bot. If you're looking for a full beginnerfriendly Freck Trade tutorial, make sure to check the link in the description. We'll be running this strategy on the 30inut time frame, and we'll split the historical data into two parts. In sample data, 3 years, used to tune and optimize the strategy. out of sample data one year used to test the strategy on unseen data and evaluate how it performs under real market conditions. Next, let's look at the main parameters we'll be optimizing. Base order size. This defines the exact USDT amount used for the initial entry. Safety order ratio. This determines the size of the first safety order calculated as a multiple of the base order size. Price deviation initial. This is the percentage price drop required to trigger the first safety order. Maximum safety orders. This sets a hard limit on how many safety orders can be placed within a single trade cycle. Safety order. Volume scale. This is a multiplier that increases the size of each subsequent safety order, allowing the position size to grow as the price moves lower. Safety order. step scale. This multiplier increases the spacing between safety orders, controlling how aggressively the strategy averages down. Take profit target percentage. This defines the profit target based on the combined position size across all orders. Now for the RSI related parameters, RSI condition. This specifies how the RSI signal is triggered. Whether RSI is below a threshold, crossing below it, or crossing above it. RSI period. This sets the look back window used to calculate the RSI. RSI threshold. This is the RSI value used to trigger trade entries. We'll use Freck Trades Hyperopt to search for the best combination of these parameters and identify settings that deliver the strongest overall performance. Once the optimization is complete, we'll run a full back test using the optimized parameters to evaluate the results. All right, let's take a look at the back testing performance. For this analysis, I'm focusing mainly on large market cap cryptocurrencies. Each trading pair was optimized separately. Let's start with sodt. This back test uses one full year of outof sample data only. There's no insample data included here. The strategy shows a 53% profit. If you compare that to buy and hold over the same period, buy and hold is actually down 34%. And if you look at the equity curve, you can see the growth is pretty smooth and consistent. Next up is LTC/USDT. Over one year of out of sample data, the strategy makes 50%. While buy and hold is down 25%. Now let's look at Doge USDT. Here the strategy returns 54%. compared to minus 62% for buy and hold. I've also tested this strategy on several other pairs. On this screen, you can see a summary of the returns across different cryptocurrencies. If you want access to the full strategy file along with a complete step-by-step freck trade tutorial, it's available for supporters through the link in the description. If this video was helpful, make sure to subscribe, turn on notifications, and share it with anyone who might find it useful. Thanks for watching, and I'll see you in the next video.

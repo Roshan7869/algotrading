@@ -1,0 +1,42 @@
+baseline PF 1.0032  n=260  wins=119  total_pr=+0.0112
+
+veto pattern     n_rm w_rm  PF_keep      dPF   perm_p perm_q95    rank
+cdlharami          19    8   1.1008  +0.0976   0.0170   1.0790    98.3%
+cdlshortline       37   17   1.0540  +0.0508   0.2175   1.1133    78.2%
+cdlspinningtop     29   11   1.0182  +0.0150   0.3902   1.0988    61.0%
+cdlbelthold        60   25   1.0128  +0.0096   0.4577   1.1586    54.2%
+cdlengulfing       58   25   1.0259  +0.0227   0.4025   1.1563    59.8%
+cdllongline        43   22   0.9825  -0.0206   0.6150   1.1282    38.5%
+cdldoji            16    8   0.9232  -0.0799   0.9762   1.0739     2.4%
+
+(perm_p = P(random same-size drop gives PF >= observed); perm_q95 = 95th pct of random-drop PF)
+
+--- what the harami-fired trades look like (the 19 removed) ---
+n=19 wins=8 wr=0.421 mean_pr=-0.0155 median=-0.0051
+exit reasons:
+exit_reason
+bos_reversal_or_overbought    6
+bos_reversal_or_oversold      5
+force_exit                    3
+aroon_momentum_reversal       2
+stop_loss                     2
+rsi_os_or_bullish_bos         1
+by direction:
+           n        wr        pr
+is_short                        
+False      6  0.166667 -0.039694
+True      13  0.538462 -0.004304
+by strategy:
+                                         n        pr
+strategy                                            
+AroonMomentumEngine_V2_L                 2 -0.008213
+BOS_FRVP_LVN_VWAP_VolConfirmCausalATR_L  2 -0.015517
+BOS_FRVP_LVN_VWAP_VolConfirmCausalLev_L  1 -0.042775
+BOS_V2_Short_SL8_L                       4  0.004179
+BOS_V4_4H_Validation_L                   3 -0.002851
+BOS_V5_Hyperopt_L                        5 -0.023142
+PairsTradingStatArb_L                    2 -0.048165
+aligned values: {1.0: 16, -1.0: 3}
+
+non-harami baseline for comparison: n=241 wr=0.461 mean_pr=+0.0013
+harami excess-loss contribution: sum=-0.2941 vs equal-n random mean 0.0008

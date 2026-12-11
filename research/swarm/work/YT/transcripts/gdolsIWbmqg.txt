@@ -1,0 +1,29 @@
+# Build an ETF Momentum Strategy (Python + Backtesting + Pyfolio)
+# 2026-04-07 https://youtu.be/gdolsIWbmqg
+
+DESCRIPTION:
+Full course - 7 lessons, lifetime access: https://www.patreon.com/collection/2076652
+
+Momentum is one of the most well-documented strategies in finance — and in this course, we build it from scratch, step by step, in Python.
+
+📌 What you'll build:
+✅ A fully systematic ETF momentum strategy
+✅ A realistic backtesting framework
+✅ Performance analysis using Pyfolio
+Everything runs in Google Colab. Start coding from day one.
+
+📚 What's covered in this series:
+Lesson 1 — Introduction to Momentum Strategy
+Lesson 2 — Downloading Market Data
+Lesson 3 — Checking Data Coverage
+Lesson 4 — How the Strategy Selects ETFs
+Lesson 5 — Using Realistic Rebalance Dates
+Lesson 6 — Building the Full Backtest Framework
+Lesson 7 — Analyzing Results with Pyfolio
+
+⚠️ This content is for educational purposes only and does not constitute financial advice. Past performance does not guarantee future results.
+
+#momentumtrading #etfstrategy #backtestingpython
+
+TRANSCRIPT:
+Momentum is one of the most well-researched edges in finance. It's been documented for decades, across markets, across asset classes. And in this course, you'll learn how to build it yourself. Step-by-step in Python. No local setup. Everything runs in Google Colab. You open a browser and you start building. You'll learn how momentum works and why decades of research back it up. You'll pull real market data, rank ETFs, and build a rules-based selection process. Then, you'll run a clean backtest and analyze performance with Pyfolio, a professional-grade portfolio analysis library. No shortcuts, no black boxes, just a framework you actually understand. By the end, you'll have a complete backtesting workflow, one you can modify, extend, and build on. If this sounds like what you've been looking for, the link is in the description. See you inside.

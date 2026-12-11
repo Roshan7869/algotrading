@@ -1,0 +1,4 @@
+LevWrap.BosCausalLev   trades: 468 pf: 1.1081 final: 2030.6666
+in-repo ...CausalLev   trades: 468 pf: 1.1081 final: 2030.6666
+identical trade list (pair, open_date): True
+identical profit_total_abs: True

@@ -1,0 +1,176 @@
+Fetching https://www.youtube.com/@QuantTactics/videos...
+[2m2026-11-23T09:47:14.643127Z[0m [33m WARN[0m [2mobscura_browser::page[0m[2m:[0m Script error (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js): JS error: TypeError: window.__shady_native_addEventListener is not a function
+    at Gb (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:52:38)
+    at https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:134:284
+    at https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:197:214
+[2m2026-11-23T09:47:21.872258Z[0m [33m WARN[0m [2mobscura_js::runtime[0m[2m:[0m V8 watchdog fired: terminated a synchronous overrun
+[2m2026-11-23T09:47:21.872345Z[0m [33m WARN[0m [2mobscura_js::runtime[0m[2m:[0m Script killed after 5s timeout
+[2m2026-11-23T09:47:22.718213Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.719556Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.720720Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.722132Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.723518Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.724399Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.725324Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.726261Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.727159Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.727932Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.728869Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.729743Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.730574Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.731440Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.732321Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.733164Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.734090Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.734929Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.735745Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.736614Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.737534Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.738386Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.739379Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+[2m2026-11-23T09:47:22.740296Z[0m [31mERROR[0m [2mobscura::console[0m[2m:[0m Timer error: TypeError: this.node.__shady_dispatchEvent is not a function
+    at P.k.dispatchEvent (https://www.youtube.com/s/desktop/95c3254f/jsbin/webcomponents-sd.vflset/webcomponents-sd.js:123:237)
+    at K.fire (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:7615:126)
+    at K.<anonymous> (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:10331:121)
+    at MutationObserver.qer [as _callback] (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US._8YKTXogII8.2021.O/am=AAAAAAAEAAACAKQE/d=1/br=1/rs=AGKMywGSrBc2dlyhoRoEITitVWIHfmmMwA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:1921:81)
+    at _notifyMutationObservers (<obscura:bootstrap>:11179:30)
+    at ext:core/01_core.js:588:9
+Page loaded: https://www.youtube.com/@QuantTactics/videos - "Quant Tactics - YouTube"

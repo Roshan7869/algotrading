@@ -1,0 +1,14 @@
+adaptive_trend|https://arxiv.org/abs/2602.11708
+shen_intraday|https://onlinelibrary.wiley.com/doi/full/10.1111/fire.12290
+raps_momentum|https://academic.oup.com/raps/advance-article-abstract/doi/10.1093/rapstu/raag011/8914819
+gfj_intraday|https://www.sciencedirect.com/science/article/abs/pii/S1062940822000833
+cao_kou|https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4442193
+dar_funding|https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5576424
+funding_spread_trade|https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7685242
+cond_arb_capacity|https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7520320
+funding_template|https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6185958
+haghani_white|https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7059779
+hansen_spa|https://www.tandfonline.com/doi/abs/10.1198/073500105000000063
+grobys|https://ideas.repec.org/a/eee/finlet/v30y2019ics2214659615000178.html
+tsmom_slow|https://link.springer.com/article/10.1057/s41283-026-00234-7
+funding_vol|https://doi.org/10.2139/ssrn.5046680

@@ -1,0 +1,1087 @@
+{
+ "rule": {
+  "r30_threshold": 0.2,
+  "slope_days": 10,
+  "sma": 200,
+  "label_applies": "next UTC day after the label day close"
+ },
+ "pairs": {
+  "BTC": {
+   "first_day": "2020-01-01",
+   "last_day": "2026-11-23",
+   "label_counts": {
+    "RANGE": 1794,
+    "UP": 404,
+    "warmup": 210,
+    "DOWN": 111
+   },
+   "windows": [
+    {
+     "regime": "warmup",
+     "start": "2020-01-01",
+     "end": "2020-07-28",
+     "days": 210,
+     "bh_pct": NaN
+    },
+    {
+     "regime": "UP",
+     "start": "2020-07-30",
+     "end": "2020-08-25",
+     "days": 27,
+     "bh_pct": 1.9
+    },
+    {
+     "regime": "RANGE",
+     "start": "2020-08-26",
+     "end": "2020-10-21",
+     "days": 57,
+     "bh_pct": 13.0
+    },
+    {
+     "regime": "UP",
+     "start": "2020-10-22",
+     "end": "2020-12-08",
+     "days": 48,
+     "bh_pct": 43.2
+    },
+    {
+     "regime": "UP",
+     "start": "2020-12-16",
+     "end": "2021-01-27",
+     "days": 43,
+     "bh_pct": 56.4
+    },
+    {
+     "regime": "UP",
+     "start": "2021-02-10",
+     "end": "2021-03-15",
+     "days": 34,
+     "bh_pct": 19.7
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-04-07",
+     "end": "2021-07-30",
+     "days": 115,
+     "bh_pct": -27.3
+    },
+    {
+     "regime": "UP",
+     "start": "2021-08-07",
+     "end": "2021-08-26",
+     "days": 20,
+     "bh_pct": 9.4
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-09-07",
+     "end": "2021-10-14",
+     "days": 38,
+     "bh_pct": 8.9
+    },
+    {
+     "regime": "UP",
+     "start": "2021-10-15",
+     "end": "2021-11-04",
+     "days": 21,
+     "bh_pct": 7.1
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-11-11",
+     "end": "2022-05-09",
+     "days": 180,
+     "bh_pct": -53.7
+    },
+    {
+     "regime": "DOWN",
+     "start": "2022-05-10",
+     "end": "2022-05-30",
+     "days": 21,
+     "bh_pct": 5.6
+    },
+    {
+     "regime": "DOWN",
+     "start": "2022-06-14",
+     "end": "2022-07-13",
+     "days": 30,
+     "bh_pct": -10.0
+    },
+    {
+     "regime": "RANGE",
+     "start": "2022-07-14",
+     "end": "2022-11-25",
+     "days": 135,
+     "bh_pct": -18.3
+    },
+    {
+     "regime": "RANGE",
+     "start": "2022-12-07",
+     "end": "2023-01-20",
+     "days": 45,
+     "bh_pct": 32.7
+    },
+    {
+     "regime": "UP",
+     "start": "2023-01-21",
+     "end": "2023-02-11",
+     "days": 22,
+     "bh_pct": -3.6
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-02-12",
+     "end": "2023-03-26",
+     "days": 43,
+     "bh_pct": 27.9
+    },
+    {
+     "regime": "UP",
+     "start": "2023-03-30",
+     "end": "2023-04-16",
+     "days": 18,
+     "bh_pct": 6.9
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-04-17",
+     "end": "2023-07-13",
+     "days": 88,
+     "bh_pct": 3.8
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-07-16",
+     "end": "2023-10-23",
+     "days": 100,
+     "bh_pct": 9.2
+    },
+    {
+     "regime": "UP",
+     "start": "2023-10-24",
+     "end": "2023-11-21",
+     "days": 29,
+     "bh_pct": 8.1
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-11-22",
+     "end": "2023-12-05",
+     "days": 14,
+     "bh_pct": 23.4
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-12-23",
+     "end": "2024-02-14",
+     "days": 54,
+     "bh_pct": 17.8
+    },
+    {
+     "regime": "UP",
+     "start": "2024-02-15",
+     "end": "2024-03-19",
+     "days": 34,
+     "bh_pct": 19.6
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-03-30",
+     "end": "2024-11-06",
+     "days": 222,
+     "bh_pct": 8.1
+    },
+    {
+     "regime": "UP",
+     "start": "2024-11-07",
+     "end": "2024-12-11",
+     "days": 35,
+     "bh_pct": 33.8
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-12-12",
+     "end": "2025-05-06",
+     "days": 146,
+     "bh_pct": -4.3
+    },
+    {
+     "regime": "UP",
+     "start": "2025-05-07",
+     "end": "2025-05-22",
+     "days": 16,
+     "bh_pct": 15.4
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-05-23",
+     "end": "2025-11-21",
+     "days": 183,
+     "bh_pct": -23.8
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-12-03",
+     "end": "2026-02-04",
+     "days": 64,
+     "bh_pct": -19.8
+    },
+    {
+     "regime": "DOWN",
+     "start": "2026-02-05",
+     "end": "2026-03-02",
+     "days": 26,
+     "bh_pct": -5.9
+    },
+    {
+     "regime": "RANGE",
+     "start": "2026-03-03",
+     "end": "2026-06-04",
+     "days": 94,
+     "bh_pct": -7.2
+    },
+    {
+     "regime": "RANGE",
+     "start": "2026-07-02",
+     "end": "2026-08-27",
+     "days": 57,
+     "bh_pct": 33.7
+    },
+    {
+     "regime": "UP",
+     "start": "2026-08-28",
+     "end": "2026-09-16",
+     "days": 20,
+     "bh_pct": -5.0
+    },
+    {
+     "regime": "RANGE",
+     "start": "2026-09-17",
+     "end": "2026-11-14",
+     "days": 59,
+     "bh_pct": -15.8
+    }
+   ]
+  },
+  "SOL": {
+   "first_day": "2020-09-14",
+   "last_day": "2026-11-23",
+   "label_counts": {
+    "RANGE": 1437,
+    "UP": 408,
+    "warmup": 210,
+    "DOWN": 207
+   },
+   "windows": [
+    {
+     "regime": "warmup",
+     "start": "2020-09-14",
+     "end": "2021-04-11",
+     "days": 210,
+     "bh_pct": NaN
+    },
+    {
+     "regime": "UP",
+     "start": "2021-04-12",
+     "end": "2021-05-19",
+     "days": 38,
+     "bh_pct": 25.1
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-05-22",
+     "end": "2021-06-28",
+     "days": 38,
+     "bh_pct": -15.2
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-06-30",
+     "end": "2021-08-09",
+     "days": 41,
+     "bh_pct": 13.9
+    },
+    {
+     "regime": "UP",
+     "start": "2021-08-10",
+     "end": "2021-10-03",
+     "days": 55,
+     "bh_pct": 347.4
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-10-06",
+     "end": "2021-10-20",
+     "days": 15,
+     "bh_pct": 7.3
+    },
+    {
+     "regime": "UP",
+     "start": "2021-10-21",
+     "end": "2021-11-20",
+     "days": 31,
+     "bh_pct": 23.1
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-11-21",
+     "end": "2022-04-29",
+     "days": 160,
+     "bh_pct": -56.8
+    },
+    {
+     "regime": "DOWN",
+     "start": "2022-04-30",
+     "end": "2022-06-24",
+     "days": 56,
+     "bh_pct": -55.4
+    },
+    {
+     "regime": "RANGE",
+     "start": "2022-07-02",
+     "end": "2022-08-26",
+     "days": 56,
+     "bh_pct": -3.5
+    },
+    {
+     "regime": "RANGE",
+     "start": "2022-09-18",
+     "end": "2022-11-08",
+     "days": 52,
+     "bh_pct": -29.2
+    },
+    {
+     "regime": "DOWN",
+     "start": "2022-11-09",
+     "end": "2022-12-09",
+     "days": 31,
+     "bh_pct": -43.0
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-01-03",
+     "end": "2023-03-09",
+     "days": 66,
+     "bh_pct": 53.8
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-03-12",
+     "end": "2023-07-09",
+     "days": 120,
+     "bh_pct": 18.0
+    },
+    {
+     "regime": "UP",
+     "start": "2023-07-10",
+     "end": "2023-08-03",
+     "days": 25,
+     "bh_pct": 6.2
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-08-06",
+     "end": "2023-09-09",
+     "days": 35,
+     "bh_pct": -14.2
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-09-16",
+     "end": "2023-10-01",
+     "days": 16,
+     "bh_pct": 24.8
+    },
+    {
+     "regime": "UP",
+     "start": "2023-10-20",
+     "end": "2023-12-15",
+     "days": 57,
+     "bh_pct": 191.3
+    },
+    {
+     "regime": "UP",
+     "start": "2023-12-21",
+     "end": "2024-01-07",
+     "days": 18,
+     "bh_pct": 8.7
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-01-20",
+     "end": "2024-02-14",
+     "days": 26,
+     "bh_pct": 25.1
+    },
+    {
+     "regime": "UP",
+     "start": "2024-03-01",
+     "end": "2024-04-09",
+     "days": 40,
+     "bh_pct": 37.2
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-04-10",
+     "end": "2024-05-17",
+     "days": 38,
+     "bh_pct": -1.9
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-06-03",
+     "end": "2024-07-19",
+     "days": 47,
+     "bh_pct": 3.6
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-08-01",
+     "end": "2024-11-02",
+     "days": 94,
+     "bh_pct": -3.2
+    },
+    {
+     "regime": "UP",
+     "start": "2024-11-07",
+     "end": "2024-12-08",
+     "days": 32,
+     "bh_pct": 27.1
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-12-09",
+     "end": "2025-01-18",
+     "days": 41,
+     "bh_pct": 10.4
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-02-01",
+     "end": "2025-03-05",
+     "days": 33,
+     "bh_pct": -36.9
+    },
+    {
+     "regime": "DOWN",
+     "start": "2025-03-11",
+     "end": "2025-03-24",
+     "days": 14,
+     "bh_pct": 19.2
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-04-09",
+     "end": "2025-05-02",
+     "days": 24,
+     "bh_pct": 40.5
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-05-24",
+     "end": "2025-06-21",
+     "days": 29,
+     "bh_pct": -22.2
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-06-28",
+     "end": "2025-08-31",
+     "days": 65,
+     "bh_pct": 41.2
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-09-22",
+     "end": "2025-11-17",
+     "days": 57,
+     "bh_pct": -44.5
+    },
+    {
+     "regime": "DOWN",
+     "start": "2025-11-18",
+     "end": "2025-12-03",
+     "days": 16,
+     "bh_pct": 10.5
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-12-04",
+     "end": "2026-02-01",
+     "days": 60,
+     "bh_pct": -30.3
+    },
+    {
+     "regime": "DOWN",
+     "start": "2026-02-02",
+     "end": "2026-03-02",
+     "days": 29,
+     "bh_pct": -14.0
+    },
+    {
+     "regime": "RANGE",
+     "start": "2026-03-03",
+     "end": "2026-06-04",
+     "days": 94,
+     "bh_pct": -20.5
+    },
+    {
+     "regime": "RANGE",
+     "start": "2026-06-16",
+     "end": "2026-08-28",
+     "days": 74,
+     "bh_pct": 40.8
+    },
+    {
+     "regime": "UP",
+     "start": "2026-08-29",
+     "end": "2026-09-20",
+     "days": 23,
+     "bh_pct": 6.7
+    },
+    {
+     "regime": "RANGE",
+     "start": "2026-09-26",
+     "end": "2026-11-14",
+     "days": 50,
+     "bh_pct": -42.5
+    }
+   ]
+  },
+  "XRP": {
+   "first_day": "2020-01-06",
+   "last_day": "2026-11-23",
+   "label_counts": {
+    "RANGE": 1781,
+    "UP": 372,
+    "warmup": 210,
+    "DOWN": 151
+   },
+   "windows": [
+    {
+     "regime": "warmup",
+     "start": "2020-01-06",
+     "end": "2020-08-02",
+     "days": 210,
+     "bh_pct": NaN
+    },
+    {
+     "regime": "UP",
+     "start": "2020-08-03",
+     "end": "2020-08-27",
+     "days": 25,
+     "bh_pct": -8.3
+    },
+    {
+     "regime": "RANGE",
+     "start": "2020-09-18",
+     "end": "2020-11-17",
+     "days": 61,
+     "bh_pct": 20.1
+    },
+    {
+     "regime": "UP",
+     "start": "2020-11-20",
+     "end": "2020-12-21",
+     "days": 32,
+     "bh_pct": 69.5
+    },
+    {
+     "regime": "RANGE",
+     "start": "2020-12-22",
+     "end": "2021-01-29",
+     "days": 39,
+     "bh_pct": -45.0
+    },
+    {
+     "regime": "UP",
+     "start": "2021-01-30",
+     "end": "2021-03-01",
+     "days": 31,
+     "bh_pct": 57.4
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-03-06",
+     "end": "2021-03-26",
+     "days": 21,
+     "bh_pct": 23.9
+    },
+    {
+     "regime": "UP",
+     "start": "2021-03-27",
+     "end": "2021-05-10",
+     "days": 45,
+     "bh_pct": 146.7
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-05-11",
+     "end": "2021-08-07",
+     "days": 89,
+     "bh_pct": -41.3
+    },
+    {
+     "regime": "UP",
+     "start": "2021-08-08",
+     "end": "2021-09-10",
+     "days": 34,
+     "bh_pct": 29.2
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-09-11",
+     "end": "2021-10-20",
+     "days": 40,
+     "bh_pct": 8.6
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-10-23",
+     "end": "2021-12-03",
+     "days": 42,
+     "bh_pct": -15.4
+    },
+    {
+     "regime": "DOWN",
+     "start": "2021-12-04",
+     "end": "2021-12-20",
+     "days": 17,
+     "bh_pct": -4.6
+    },
+    {
+     "regime": "RANGE",
+     "start": "2021-12-21",
+     "end": "2022-01-28",
+     "days": 39,
+     "bh_pct": -30.5
+    },
+    {
+     "regime": "RANGE",
+     "start": "2022-02-04",
+     "end": "2022-02-20",
+     "days": 17,
+     "bh_pct": 27.4
+    },
+    {
+     "regime": "RANGE",
+     "start": "2022-02-27",
+     "end": "2022-04-26",
+     "days": 59,
+     "bh_pct": -14.5
+    },
+    {
+     "regime": "DOWN",
+     "start": "2022-04-27",
+     "end": "2022-06-08",
+     "days": 43,
+     "bh_pct": -37.6
+    },
+    {
+     "regime": "RANGE",
+     "start": "2022-07-04",
+     "end": "2022-11-08",
+     "days": 128,
+     "bh_pct": 26.1
+    },
+    {
+     "regime": "RANGE",
+     "start": "2022-12-07",
+     "end": "2023-01-23",
+     "days": 48,
+     "bh_pct": 8.3
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-02-06",
+     "end": "2023-03-21",
+     "days": 44,
+     "bh_pct": 17.9
+    },
+    {
+     "regime": "UP",
+     "start": "2023-03-28",
+     "end": "2023-04-20",
+     "days": 24,
+     "bh_pct": -0.8
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-04-21",
+     "end": "2023-06-07",
+     "days": 48,
+     "bh_pct": 9.1
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-06-15",
+     "end": "2023-07-13",
+     "days": 29,
+     "bh_pct": 70.0
+    },
+    {
+     "regime": "UP",
+     "start": "2023-07-14",
+     "end": "2023-08-12",
+     "days": 30,
+     "bh_pct": -23.1
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-08-13",
+     "end": "2023-11-05",
+     "days": 85,
+     "bh_pct": 5.4
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-11-21",
+     "end": "2024-01-31",
+     "days": 72,
+     "bh_pct": -17.8
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-02-02",
+     "end": "2024-03-06",
+     "days": 34,
+     "bh_pct": 21.2
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-03-16",
+     "end": "2024-07-26",
+     "days": 133,
+     "bh_pct": -5.0
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-08-12",
+     "end": "2024-11-12",
+     "days": 93,
+     "bh_pct": 27.6
+    },
+    {
+     "regime": "UP",
+     "start": "2024-11-13",
+     "end": "2024-12-29",
+     "days": 47,
+     "bh_pct": 196.9
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-12-30",
+     "end": "2025-01-15",
+     "days": 17,
+     "bh_pct": 50.1
+    },
+    {
+     "regime": "UP",
+     "start": "2025-01-16",
+     "end": "2025-02-01",
+     "days": 17,
+     "bh_pct": -8.4
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-02-02",
+     "end": "2025-05-08",
+     "days": 96,
+     "bh_pct": -19.1
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-05-15",
+     "end": "2025-07-11",
+     "days": 58,
+     "bh_pct": 7.2
+    },
+    {
+     "regime": "UP",
+     "start": "2025-07-12",
+     "end": "2025-08-10",
+     "days": 30,
+     "bh_pct": 16.5
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-08-11",
+     "end": "2026-02-01",
+     "days": 175,
+     "bh_pct": -50.1
+    },
+    {
+     "regime": "DOWN",
+     "start": "2026-02-04",
+     "end": "2026-03-02",
+     "days": 27,
+     "bh_pct": -12.0
+    },
+    {
+     "regime": "RANGE",
+     "start": "2026-03-03",
+     "end": "2026-06-05",
+     "days": 95,
+     "bh_pct": -21.0
+    },
+    {
+     "regime": "RANGE",
+     "start": "2026-07-02",
+     "end": "2026-08-31",
+     "days": 61,
+     "bh_pct": 31.0
+    },
+    {
+     "regime": "RANGE",
+     "start": "2026-09-03",
+     "end": "2026-11-08",
+     "days": 67,
+     "bh_pct": -17.6
+    },
+    {
+     "regime": "DOWN",
+     "start": "2026-11-09",
+     "end": "2026-11-23",
+     "days": 15,
+     "bh_pct": -12.5
+    }
+   ]
+  },
+  "SUI": {
+   "first_day": "2023-05-03",
+   "last_day": "2026-11-23",
+   "label_counts": {
+    "RANGE": 764,
+    "warmup": 210,
+    "UP": 199,
+    "DOWN": 128
+   },
+   "windows": [
+    {
+     "regime": "warmup",
+     "start": "2023-05-03",
+     "end": "2023-11-28",
+     "days": 210,
+     "bh_pct": NaN
+    },
+    {
+     "regime": "RANGE",
+     "start": "2023-11-29",
+     "end": "2023-12-29",
+     "days": 31,
+     "bh_pct": 30.4
+    },
+    {
+     "regime": "UP",
+     "start": "2024-01-11",
+     "end": "2024-02-25",
+     "days": 46,
+     "bh_pct": 95.6
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-02-29",
+     "end": "2024-03-27",
+     "days": 28,
+     "bh_pct": 31.1
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-04-06",
+     "end": "2024-07-13",
+     "days": 99,
+     "bh_pct": -52.9
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-07-15",
+     "end": "2024-08-05",
+     "days": 22,
+     "bh_pct": -33.8
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-08-07",
+     "end": "2024-09-27",
+     "days": 52,
+     "bh_pct": 175.7
+    },
+    {
+     "regime": "UP",
+     "start": "2024-09-28",
+     "end": "2024-10-24",
+     "days": 27,
+     "bh_pct": 16.9
+    },
+    {
+     "regime": "RANGE",
+     "start": "2024-10-25",
+     "end": "2024-11-08",
+     "days": 15,
+     "bh_pct": 18.1
+    },
+    {
+     "regime": "UP",
+     "start": "2024-11-09",
+     "end": "2024-12-18",
+     "days": 40,
+     "bh_pct": 89.4
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-01-20",
+     "end": "2025-04-23",
+     "days": 94,
+     "bh_pct": -34.2
+    },
+    {
+     "regime": "UP",
+     "start": "2025-04-24",
+     "end": "2025-05-24",
+     "days": 31,
+     "bh_pct": 22.3
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-05-25",
+     "end": "2025-06-12",
+     "days": 19,
+     "bh_pct": -11.5
+    },
+    {
+     "regime": "DOWN",
+     "start": "2025-06-13",
+     "end": "2025-06-29",
+     "days": 17,
+     "bh_pct": -9.6
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-07-03",
+     "end": "2025-11-08",
+     "days": 129,
+     "bh_pct": -26.8
+    },
+    {
+     "regime": "DOWN",
+     "start": "2025-11-12",
+     "end": "2025-12-03",
+     "days": 22,
+     "bh_pct": -15.8
+    },
+    {
+     "regime": "RANGE",
+     "start": "2025-12-14",
+     "end": "2026-01-31",
+     "days": 49,
+     "bh_pct": -28.1
+    },
+    {
+     "regime": "DOWN",
+     "start": "2026-02-01",
+     "end": "2026-03-02",
+     "days": 30,
+     "bh_pct": -20.0
+    },
+    {
+     "regime": "RANGE",
+     "start": "2026-03-03",
+     "end": "2026-06-04",
+     "days": 94,
+     "bh_pct": -16.9
+    },
+    {
+     "regime": "DOWN",
+     "start": "2026-06-05",
+     "end": "2026-07-01",
+     "days": 27,
+     "bh_pct": -6.7
+    },
+    {
+     "regime": "RANGE",
+     "start": "2026-07-02",
+     "end": "2026-09-25",
+     "days": 86,
+     "bh_pct": 67.0
+    },
+    {
+     "regime": "UP",
+     "start": "2026-09-26",
+     "end": "2026-10-19",
+     "days": 24,
+     "bh_pct": -16.4
+    },
+    {
+     "regime": "DOWN",
+     "start": "2026-11-09",
+     "end": "2026-11-23",
+     "days": 15,
+     "bh_pct": -14.3
+    }
+   ]
+  }
+ },
+ "candidate_composition": {
+  "UP_cand": {
+   "BTC": {
+    "RANGE": 57.6,
+    "UP": 42.4
+   },
+   "SOL": {
+    "UP": 71.7,
+    "RANGE": 28.3
+   },
+   "XRP": {
+    "RANGE": 87.5,
+    "UP": 12.0,
+    "DOWN": 0.5
+   },
+   "SUI": {
+    "RANGE": 52.0,
+    "UP": 48.0
+   }
+  },
+  "DOWN_cand": {
+   "BTC": {
+    "RANGE": 87.1,
+    "DOWN": 7.1,
+    "UP": 5.7
+   },
+   "SOL": {
+    "RANGE": 79.8,
+    "DOWN": 12.2,
+    "UP": 7.9
+   },
+   "XRP": {
+    "RANGE": 87.8,
+    "DOWN": 6.5,
+    "UP": 5.7
+   },
+   "SUI": {
+    "RANGE": 74.6,
+    "DOWN": 16.7,
+    "UP": 8.7
+   }
+  }
+ },
+ "candidate_bh": {
+  "UP_cand": {
+   "BTC": 164.8,
+   "SOL": 849.4,
+   "XRP": 22.4,
+   "SUI": 307.8
+  },
+  "DOWN_cand": {
+   "BTC": -20.5,
+   "SOL": -55.3,
+   "XRP": -56.9,
+   "SUI": -76.2
+  }
+ },
+ "range_window": {
+  "start": "2024-04-03",
+  "end": "2024-09-29",
+  "days": 180,
+  "criterion": "len>=60, RANGE>=60% all-3, |B&H|<=15%"
+ }
+}

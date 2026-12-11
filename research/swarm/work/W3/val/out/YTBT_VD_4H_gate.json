@@ -1,0 +1,230 @@
+{
+ "spec": {
+  "name": "YTBT_VD_4H",
+  "strategy_class": "YTBT_VD_4H",
+  "config": "research/swarm/work/W2A/config_oos.json",
+  "strategy_path": "research/swarm/work/YTBT/strategies",
+  "timerange": "20250201-20261023",
+  "window_start": "2025-02-01T00:00:00Z",
+  "window_end": "2026-10-23T00:00:00Z",
+  "eval_start": "2025-02-01T00:00:00Z",
+  "tuning_window": null,
+  "candidate_zip": "research/swarm/work/YTBT/runs/YTBT_VD_4H/*.zip",
+  "baseline_rs": {
+   "zip_glob": "research/swarm/work/W3/val/runs/W3VAL_VD4H_RS/*.zip"
+  },
+  "baseline_rd": {
+   "zip_glob": "research/swarm/work/W3/val/runs/W3VAL_VD4H_RD/*.zip"
+  },
+  "family": {
+   "regex": "^YTBT_(ST|VD|DC|AO|MB)_[14]H$",
+   "jsonls": [
+    "research/swarm/work/YTBT/results.jsonl"
+   ]
+  },
+  "variant_zips": [
+   "research/swarm/work/YTBT/runs/YTBT_ST_1H/*.zip",
+   "research/swarm/work/YTBT/runs/YTBT_ST_4H/*.zip",
+   "research/swarm/work/YTBT/runs/YTBT_VD_1H/*.zip",
+   "research/swarm/work/YTBT/runs/YTBT_VD_4H/*.zip",
+   "research/swarm/work/YTBT/runs/YTBT_DC_1H/*.zip",
+   "research/swarm/work/YTBT/runs/YTBT_DC_4H/*.zip",
+   "research/swarm/work/YTBT/runs/YTBT_AO_1H/*.zip",
+   "research/swarm/work/YTBT/runs/YTBT_AO_4H/*.zip",
+   "research/swarm/work/YTBT/runs/YTBT_MB_1H/*.zip",
+   "research/swarm/work/YTBT/runs/YTBT_MB_4H/*.zip"
+  ],
+  "block_type": "month"
+ },
+ "thresholds": {
+  "la_min_trades": 10,
+  "boot_n": 10000,
+  "boot_ci": 95.0,
+  "bh_q": 0.1,
+  "dsr_min": 0.95,
+  "pbo_max": 0.3,
+  "cscv_S": 16,
+  "cpcv_groups": 6,
+  "cpcv_k": 2,
+  "cpcv_embargo_bars": 24,
+  "embargo_days": 7,
+  "regime_min_n": 30,
+  "stress_fee_mult": 2.0,
+  "stress_slip_bp": 10,
+  "funding_q": 0.9,
+  "min_trades": 100,
+  "min_losers": 20,
+  "min_months": 6
+ },
+ "results": {
+  "G1 lookahead": {
+   "status": "PASS",
+   "detail": "has_bias=No rc=0 209.9s 'YTBT_VD_4H: no bias detected' (min/targeted trades 10)",
+   "secs": 209.9
+  },
+  "G2 beats-random": {
+   "status": "FAIL",
+   "detail": {
+    "rs": {
+     "cand_n": 23,
+     "base_n": 58,
+     "cand_subset": "shorts",
+     "base_subset": "shorts",
+     "diff_pct": 6.081,
+     "ci_pct": [
+      -1.958,
+      15.304
+     ]
+    },
+    "rd": {
+     "cand_n": 54,
+     "base_n": 83,
+     "cand_subset": "all",
+     "base_subset": "all",
+     "diff_pct": 3.669,
+     "ci_pct": [
+      -1.34,
+      9.155
+     ]
+    }
+   }
+  },
+  "G3 BH-family": {
+   "status": "FAIL",
+   "detail": {
+    "m": 10,
+    "p": 0.17907,
+    "q_bh_rank1": 1.0,
+    "q": 0.1,
+    "note": "rank-1 assumption: PASS here would still need the full family p-vector; FAIL at rank 1 is definitive (q only grows with rank)."
+   }
+  },
+  "G4 DSR/PSR": {
+   "status": "FAIL",
+   "detail": {
+    "sr_per_trade": 0.1844,
+    "psr0": 0.9562,
+    "dsr": 0.7171,
+    "n_trials": 10,
+    "var_sr": 0.006043,
+    "n_variants_used": 10,
+    "dsr_min": 0.95
+   }
+  },
+  "G5 PBO-CSCV": {
+   "status": "FAIL",
+   "detail": {
+    "pbo": 0.352,
+    "S": 16,
+    "T_blocks": 21,
+    "n_variants": 10,
+    "n_combinations": 12870,
+    "block_type": "month"
+   }
+  },
+  "G6 WF/CV-split": {
+   "status": "FAIL",
+   "detail": {
+    "tuning_window": null,
+    "eval_start": "2025-02-01",
+    "embargo_days": 7,
+    "phi_paths": 5.0,
+    "n_splits": 15,
+    "n_groups": 6,
+    "k_test": 2,
+    "embargo_bars": 24,
+    "dropped_total": 270,
+    "median_train": 33,
+    "median_test": 19
+   }
+  },
+  "G7 per-regime": {
+   "status": "NOT_EVALUATED",
+   "detail": {
+    "cells": {
+     "trend_up": {
+      "n": 0,
+      "base_n": 27,
+      "base_mean_pct": -3.578
+     },
+     "trend_down": {
+      "n": 12,
+      "mean_pct": 2.725,
+      "base_n": 11,
+      "base_mean_pct": 4.99,
+      "diff_ci_pct": [
+       -20.365,
+       12.737
+      ]
+     },
+     "range": {
+      "n": 11,
+      "mean_pct": 10.754,
+      "base_n": 20,
+      "base_mean_pct": 3.488,
+      "diff_ci_pct": [
+       -6.048,
+       23.773
+      ]
+     }
+    },
+    "min_n": 30,
+    "longs_excluded": 31,
+    "note": "shorts scored vs random-short baseline, same regime rule"
+   }
+  },
+  "G8 cost-stress": {
+   "status": "PASS",
+   "detail": {
+    "ladder": [
+     {
+      "stress": "as_exported (identity check)",
+      "mean_pct": 2.748,
+      "pf": 1.756,
+      "n_losers": 38
+     },
+     {
+      "stress": "fee x2",
+      "mean_pct": 2.648,
+      "pf": 1.715,
+      "n_losers": 38
+     },
+     {
+      "stress": "fee x2 + slip 5bp",
+      "mean_pct": 2.548,
+      "pf": 1.675,
+      "n_losers": 38
+     },
+     {
+      "stress": "fee x2 + slip 10bp + fund q90 (BASE)",
+      "mean_pct": 1.929,
+      "pf": 1.486,
+      "n_losers": 38
+     },
+     {
+      "stress": "fee x2 + slip 20bp + fund q90",
+      "mean_pct": 1.729,
+      "pf": 1.421,
+      "n_losers": 38
+     }
+    ],
+    "identity_max_err": 0.000747390565820294,
+    "funding_q90_by_pair": {
+     "SOL": 0.000112,
+     "SUI": 0.0001,
+     "XRP": 0.0001
+    }
+   }
+  },
+  "G9 sample": {
+   "status": "FAIL",
+   "detail": {
+    "trades": 54,
+    "losers": 38,
+    "months": 17
+   }
+  }
+ },
+ "overall": "FAIL",
+ "generated": "2026-11-23T20:24:52.417890+00:00"
+}

@@ -1,0 +1,17 @@
+#!/bin/bash
+# SIMULATION ONLY — lookahead-analysis re-run on FINAL strategy code (v2).
+cd /home/roshan/Downloads/Algotrading
+LOCK=/home/roshan/.hermes/cache/scratch/freqtrade.lock
+CFG=research/swarm/work/W2A/config_oos.json
+SP=research/swarm/work/YTBT/strategies
+TR=20250201-20261023
+for S in YTBT_ST_1H YTBT_ST_4H YTBT_VD_1H YTBT_VD_4H YTBT_DC_1H YTBT_DC_4H YTBT_AO_1H YTBT_AO_4H YTBT_MB_1H YTBT_MB_4H; do
+  echo "=== $S ===" >> research/swarm/work/YTBT/lookahead_v2.log
+  flock $LOCK nice -n 10 .venv/bin/freqtrade lookahead-analysis -c $CFG \
+    --strategy-path $SP -s $S --timerange $TR \
+    --minimum-trade-amount 10 --targeted-trade-amount 10 \
+    --backtest-directory research/swarm/work/YTBT/runs/la2_${S} \
+    >> research/swarm/work/YTBT/lookahead_v2.log 2>&1
+  echo "RC=$? for $S" >> research/swarm/work/YTBT/lookahead_v2.log
+done
+echo "LOOKAHEAD_V2_DONE" >> research/swarm/work/YTBT/lookahead_v2.log

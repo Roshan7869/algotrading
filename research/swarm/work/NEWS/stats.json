@@ -1,0 +1,389 @@
+{
+ "census": {
+  "rows_total": 1818,
+  "rows_in_window": 1816,
+  "rows_exact_in_window": 1374,
+  "pct_exact_in_window": 75.7,
+  "unique_urls": 1818,
+  "publishers": 276,
+  "per_source": {
+   "ambcrypto": {
+    "rows_total": 16,
+    "rows_in_window": 16,
+    "exact_in_window": 16
+   },
+   "beincrypto": {
+    "rows_total": 12,
+    "rows_in_window": 12,
+    "exact_in_window": 12
+   },
+   "bitcoincom": {
+    "rows_total": 10,
+    "rows_in_window": 10,
+    "exact_in_window": 10
+   },
+   "coindesk": {
+    "rows_total": 26,
+    "rows_in_window": 26,
+    "exact_in_window": 26
+   },
+   "coingape": {
+    "rows_total": 20,
+    "rows_in_window": 20,
+    "exact_in_window": 20
+   },
+   "cointelegraph": {
+    "rows_total": 46,
+    "rows_in_window": 46,
+    "exact_in_window": 46
+   },
+   "cryptoslate": {
+    "rows_total": 10,
+    "rows_in_window": 10,
+    "exact_in_window": 10
+   },
+   "decrypt": {
+    "rows_total": 37,
+    "rows_in_window": 37,
+    "exact_in_window": 37
+   },
+   "dlnews": {
+    "rows_total": 4,
+    "rows_in_window": 2,
+    "exact_in_window": 2
+   },
+   "gnews:macro": {
+    "rows_total": 150,
+    "rows_in_window": 150,
+    "exact_in_window": 132
+   },
+   "gnews:market": {
+    "rows_total": 389,
+    "rows_in_window": 389,
+    "exact_in_window": 268
+   },
+   "gnews:sol": {
+    "rows_total": 422,
+    "rows_in_window": 422,
+    "exact_in_window": 278
+   },
+   "gnews:sui": {
+    "rows_total": 119,
+    "rows_in_window": 119,
+    "exact_in_window": 78
+   },
+   "gnews:xrp": {
+    "rows_total": 329,
+    "rows_in_window": 329,
+    "exact_in_window": 211
+   },
+   "protos": {
+    "rows_total": 10,
+    "rows_in_window": 10,
+    "exact_in_window": 10
+   },
+   "theblock": {
+    "rows_total": 20,
+    "rows_in_window": 20,
+    "exact_in_window": 20
+   },
+   "thedefiant": {
+    "rows_total": 100,
+    "rows_in_window": 100,
+    "exact_in_window": 100
+   },
+   "utoday": {
+    "rows_total": 98,
+    "rows_in_window": 98,
+    "exact_in_window": 98
+   }
+  },
+  "asset_mentions_in_window": {
+   "BTC": 597,
+   "SOL": 416,
+   "MARKET": 416,
+   "XRP": 387,
+   "ETH": 132,
+   "SUI": 93
+  }
+ },
+ "market_30d": {
+  "SOL": {
+   "close_first": 102.22,
+   "close_last": 71.85,
+   "ret_30d_pct": -29.7,
+   "min": 65.41,
+   "max": 103.02
+  },
+  "XRP": {
+   "close_first": 1.2862,
+   "close_last": 0.9414,
+   "ret_30d_pct": -26.8,
+   "min": 0.8718,
+   "max": 1.3381
+  },
+  "SUI": {
+   "close_first": 0.9533,
+   "close_last": 0.6655,
+   "ret_30d_pct": -30.2,
+   "min": 0.5959,
+   "max": 0.964
+  }
+ },
+ "fng": {
+  "n": 31,
+  "first": {
+   "date": "2026-10-24",
+   "value": 51,
+   "classification": "Neutral"
+  },
+  "last": {
+   "date": "2026-11-23",
+   "value": 11,
+   "classification": "Extreme Fear"
+  },
+  "min": {
+   "date": "2026-11-15",
+   "value": 10,
+   "classification": "Extreme Fear"
+  },
+  "max": {
+   "date": "2026-10-25",
+   "value": 54,
+   "classification": "Neutral"
+  },
+  "mean": 28.3
+ },
+ "trades": {
+  "n_rank_rows": 749,
+  "n_unique_events": 260,
+  "n_dup_rows_removed": 489,
+  "baseline": {
+   "winrate": 0.531,
+   "PF": 1.201,
+   "mean_profit_pct": 0.255
+  },
+  "dedup_baseline": {
+   "winrate": 0.454,
+   "PF": 0.986,
+   "mean_profit_pct": -0.019
+  },
+  "news_before_entry": {
+   "all": {
+    "p": 0.375,
+    "ci": [
+     34.1,
+     41.0
+    ],
+    "n": 749
+   },
+   "losers": {
+    "p": 0.419,
+    "ci": [
+     36.8,
+     47.1
+    ],
+    "n": 351
+   },
+   "winners": {
+    "p": 0.337,
+    "ci": [
+     29.2,
+     38.4
+    ],
+    "n": 398
+   },
+   "fisher_p": 0.023272,
+   "fisher_neg_sent_p": 0.61167
+  },
+  "per_symbol_loss_rate": {
+   "SOL": {
+    "with_news": 0.539,
+    "n_with": 89,
+    "without_news": 0.336,
+    "n_without": 134
+   },
+   "SUI": {
+    "with_news": 0.577,
+    "n_with": 78,
+    "without_news": 0.544,
+    "n_without": 180
+   },
+   "XRP": {
+    "with_news": 0.474,
+    "n_with": 114,
+    "without_news": 0.396,
+    "n_without": 154
+   }
+  },
+  "filter_with_dupes": [
+   {
+    "set": "raw_749",
+    "rule": "baseline",
+    "n": 749,
+    "winrate": 0.531,
+    "PF": 1.201,
+    "mean_profit_pct": 0.255
+   },
+   {
+    "set": "raw_749",
+    "rule": "skip if exact_news_pre>=1",
+    "n": 468,
+    "winrate": 0.564,
+    "PF": 1.287,
+    "mean_profit_pct": 0.362
+   },
+   {
+    "set": "raw_749",
+    "rule": "skip if exact_news_pre>=2",
+    "n": 558,
+    "winrate": 0.561,
+    "PF": 1.297,
+    "mean_profit_pct": 0.36
+   },
+   {
+    "set": "raw_749",
+    "rule": "skip if exact_news_pre>=3",
+    "n": 588,
+    "winrate": 0.544,
+    "PF": 1.265,
+    "mean_profit_pct": 0.32
+   }
+  ],
+  "filter_deduped": [
+   {
+    "set": "dedup_260",
+    "rule": "baseline",
+    "n": 260,
+    "winrate": 0.454,
+    "PF": 0.986,
+    "mean_profit_pct": -0.019
+   },
+   {
+    "set": "dedup_260",
+    "rule": "skip if exact_news_pre>=1",
+    "n": 159,
+    "winrate": 0.465,
+    "PF": 0.987,
+    "mean_profit_pct": -0.018
+   },
+   {
+    "set": "dedup_260",
+    "rule": "skip if exact_news_pre>=2",
+    "n": 188,
+    "winrate": 0.463,
+    "PF": 0.962,
+    "mean_profit_pct": -0.053
+   },
+   {
+    "set": "dedup_260",
+    "rule": "skip if exact_news_pre>=3",
+    "n": 202,
+    "winrate": 0.46,
+    "PF": 0.981,
+    "mean_profit_pct": -0.025
+   }
+  ],
+  "worst10_dedup": [
+   {
+    "strategy": "PairsTradingStatArb_L",
+    "sym": "XRP",
+    "is_short": false,
+    "open_ts": "2026-11-06 02:00:00+00:00",
+    "profit_ratio": -0.15178,
+    "exit_reason": "stop_loss",
+    "ret_24h_pct": -7.00963
+   },
+   {
+    "strategy": "BOS_V5_Hyperopt_L",
+    "sym": "SUI",
+    "is_short": false,
+    "open_ts": "2026-11-05 07:00:00+00:00",
+    "profit_ratio": -0.08095,
+    "exit_reason": "stop_loss",
+    "ret_24h_pct": 3.2107
+   },
+   {
+    "strategy": "BOS_FRVP_LVN_VWAP_VolConfirm_L",
+    "sym": "SUI",
+    "is_short": true,
+    "open_ts": "2026-11-21 08:00:00+00:00",
+    "profit_ratio": -0.07448,
+    "exit_reason": "rsi_os_or_bullish_bos",
+    "ret_24h_pct": -11.81271
+   },
+   {
+    "strategy": "BOS_FRVP_LVN_VWAP_VolConfirm_L",
+    "sym": "SUI",
+    "is_short": false,
+    "open_ts": "2026-11-09 16:00:00+00:00",
+    "profit_ratio": -0.07342,
+    "exit_reason": "rsi_ob_or_bearish_bos",
+    "ret_24h_pct": 1.84402
+   },
+   {
+    "strategy": "BOS_V4_4H_Validation_L",
+    "sym": "SOL",
+    "is_short": false,
+    "open_ts": "2026-10-28 20:00:00+00:00",
+    "profit_ratio": -0.07315,
+    "exit_reason": "bos_reversal_or_overbought",
+    "ret_24h_pct": 1.88903
+   },
+   {
+    "strategy": "BOS_V4_4H_Validation_L",
+    "sym": "XRP",
+    "is_short": false,
+    "open_ts": "2026-11-04 20:00:00+00:00",
+    "profit_ratio": -0.07266,
+    "exit_reason": "bos_reversal_or_overbought",
+    "ret_24h_pct": 1.69836
+   },
+   {
+    "strategy": "BOS_V5_Hyperopt_L",
+    "sym": "SUI",
+    "is_short": false,
+    "open_ts": "2026-11-13 14:00:00+00:00",
+    "profit_ratio": -0.07045,
+    "exit_reason": "bos_reversal_or_overbought",
+    "ret_24h_pct": 3.12421
+   },
+   {
+    "strategy": "BOS_V4_4H_Validation_L",
+    "sym": "SUI",
+    "is_short": false,
+    "open_ts": "2026-11-04 12:00:00+00:00",
+    "profit_ratio": -0.06446,
+    "exit_reason": "bos_reversal_or_overbought",
+    "ret_24h_pct": 3.07971
+   },
+   {
+    "strategy": "BOS_FRVP_LVN_VWAP_VolConfirm_L",
+    "sym": "SUI",
+    "is_short": true,
+    "open_ts": "2026-11-03 07:00:00+00:00",
+    "profit_ratio": -0.06202,
+    "exit_reason": "rsi_os_or_bullish_bos",
+    "ret_24h_pct": -3.24427
+   },
+   {
+    "strategy": "BOS_V5_Hyperopt_L",
+    "sym": "SOL",
+    "is_short": false,
+    "open_ts": "2026-11-04 21:00:00+00:00",
+    "profit_ratio": -0.06123,
+    "exit_reason": "bos_reversal_or_overbought",
+    "ret_24h_pct": 1.36825
+   }
+  ],
+  "cascade_long_check": {
+   "longs_total": 231,
+   "longs_mean_profit_pct": -1.453,
+   "longs_ret24_le_-8pct": 0,
+   "longs_ret24_le_-8pct_winrate": NaN,
+   "longs_ret24_le_-8pct_mean_profit_pct": NaN,
+   "longs_ret24_gt_-8pct_winrate": 0.251,
+   "longs_ret24_gt_-8pct_mean_profit_pct": -1.453
+  }
+ }
+}

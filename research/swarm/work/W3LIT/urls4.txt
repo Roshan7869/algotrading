@@ -1,0 +1,7 @@
+shen_centaur|https://centaur.reading.ac.uk/100181/3/21Sep2021Bitcoin%20Intraday%20Time-Series%20Momentum.R2.pdf
+han_acfr|https://acfr.aut.ac.nz/__data/assets/pdf_file/0009/918729/Time_Series_and_Cross_Sectional_Momentum_in_the_Cryptocurrency_Market_with_IA.pdf
+wash_nber|https://nber.org/system/files/working_papers/w30783/w30783.pdf
+kronos_html|https://arxiv.org/html/2508.02739v2
+perp_fund_html|https://arxiv.org/html/2212.06888v6
+wash_centaur|https://centaur.reading.ac.uk/113166/1/Crypto%20Wash%20Trading_final.pdf
+hansen_tandf|https://www.tandfonline.com/doi/pdf/10.1198/073500105000000063

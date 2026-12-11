@@ -104,11 +104,15 @@ class BOS_V4_4H_Validation(IStrategy):
         last_sh = np.full(n, np.nan)
         last_sl = np.full(n, np.nan)
         sh_val = sl_val = np.nan
-        for i in range(n):
-            if is_sh[i]: sh_val = highs[i]
-            if is_sl[i]: sl_val = lows[i]
-            last_sh[i] = sh_val
-            last_sl[i] = sl_val
+        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
+        # at bar t only pivots with j = t - half (and j >= half) may be read.
+        for t in range(n):
+            j = t - half
+            if j >= half:
+                if is_sh[j]: sh_val = highs[j]
+                if is_sl[j]: sl_val = lows[j]
+            last_sh[t] = sh_val
+            last_sl[t] = sl_val
 
         df["last_swing_high"] = last_sh
         df["last_swing_low"] = last_sl

@@ -1,0 +1,12 @@
+uniswap_costs|https://arxiv.org/abs/2309.13648
+eff_bets|https://arxiv.org/pdf/physics/0601166
+pseudo_math|https://www.ams.org/notices/201405/rnoti-p458.pdf
+zenodo_spread|https://zenodo.org/records/23917372
+zenodo_dict|https://zenodo.org/records/23916663
+jFDA_recover|https://journals.lincoln.ac.nz/index.php/JFDA/article/view/1395
+tea_time|https://link.springer.com/article/10.1007/s11156-024-01304-1
+mom_moments|https://link.springer.com/article/10.1007/s11408-025-00474-9
+ms_riskreturn|https://link.springer.com/article/10.1186/s43093-025-00551-5
+etf_decouple|https://www.tandfonline.com/doi/full/10.1080/23322039.2026.2625541
+anomalies_cstr|https://sciencedirect.com/science/article/abs/pii/S1057521924001509
+eross_tod|https://www.sciencedirect.com/science/article/pii/S1544612319301710

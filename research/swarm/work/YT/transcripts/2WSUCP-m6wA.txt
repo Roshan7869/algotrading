@@ -1,0 +1,25 @@
+# I Tested a 3 Candle Momentum Strategy for 6 Years — It Made 5,883%
+# 2026-08-03 https://youtu.be/2WSUCP-m6wA
+
+DESCRIPTION:
+In this video, I backtest a pure price action momentum strategy on Binance Spot — long only — across BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, and LINK. Over nearly 6 years, $1,000 grew to $59,835: a 5,883% return, with a max drawdown of only 19.09% and a win rate of 39.41%.
+
+The strategy uses just three conditions before entering a trade — three consecutive bullish candles, price above EMA 200, and EMA 200 trending upward — making it one of the simplest setups I've tested. Exit is handled by the RVGI momentum oscillator crossing below zero.
+
+If you're interested in algorithmic trading, crypto spot strategies, or learning how to build and backtest your own systems with Python and Freqtrade, this video is for you.
+
+Freqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367
+Strategy files: https://www.patreon.com/QuantTactics/posts/165604999
+
+Build an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652
+
+🔔 Subscribe for more quant trading content
+https://www.youtube.com/@QuantTactics?sub_confirmation=1
+
+⚠️ Disclaimer
+This content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.
+
+#AlgorithmicTrading #Freqtrade
+
+TRANSCRIPT:
+In this video, I'm testing one of the simplest strategies I've ever backtested on Binance Spot across 6 years of data. The result, $1,000 turned into around $60,000. Here's how the entry works. The trigger is three consecutive bullish candles. Three candles in a row where each one closes higher than it opened. That's it. When price moves up for three straight candles, it tells us something simple but powerful. Buyers are stepping in and momentum is building, but three bull candles alone isn't enough. We also check the EMA 200, the 200-period exponential moving average. Price has to be above it and the EMA itself has to be rising. That one filter keeps us out of short-term bounces inside a bigger downtrend. We only take trades when the big picture agrees. Now, the exit. There's no fixed take profit. Trades ride until the RVGI, the relative vigor index, crosses below zero. Relative vigor index measures whether closing prices are trending higher than opening prices relative to the range of the candle. When it falls below zero, momentum has shifted and we exit. I tested this on Freqtrade with the following setup. Exchange, Binance Spot. Pairs, eight of the most liquid cryptocurrencies. Time frame, 8-hour candles. Time range, May 2020 to August 2026, just over 6 years. Max open trades, eight, one slot per pair. Here's what 6 years of data produced. 807 trades total. Win rate, 39.41%. Average winner held for nearly 12 days while the average loser was cut in under 6 days. Total return, 5,883%. The market returned 1,417% over the same period. The strategy outperformed buy and hold by more than four times. Profit factor, 1.58. Sharp ratio, 0.76. And the max drawdown stayed below 20% for the entire 6-year run. The full strategy code is available in the description below. You can download it and run the backtest yourself. And if you want to learn how to build your own strategies with freqtrade from scratch, from environment setup all the way to backtesting and running a live system, I have a full course that covers everything step-by-step. Link is also in the description. If you enjoyed this video, make sure to like it, subscribe to the channel, and turn on the notification bell so you don't miss the next strategy breakdown. I'll see you in the next one.

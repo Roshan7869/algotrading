@@ -1,0 +1,89 @@
+{
+ "SOL": {
+  "UP": {
+   "bars": 9792,
+   "med_range_pct": 1.5521099886840477,
+   "p10_range_pct": 0.713415652433692,
+   "med_gap_pct": 0.001815410459251426,
+   "p90_gap_pct": 0.013147755061159679,
+   "med_usd_vol": 83131607.64000002,
+   "stated_entry_stress_bps": 5.0
+  },
+  "RANGE": {
+   "bars": 34488,
+   "med_range_pct": 1.0893695755861639,
+   "p10_range_pct": 0.513689837240825,
+   "med_gap_pct": 0.0013892846445207373,
+   "p90_gap_pct": 0.013300171621630002,
+   "med_usd_vol": 50548849.272,
+   "stated_entry_stress_bps": 5.0
+  },
+  "DOWN": {
+   "bars": 4961,
+   "med_range_pct": 1.4185242579568456,
+   "p10_range_pct": 0.6674963231134622,
+   "med_gap_pct": 0.005701579337483448,
+   "p90_gap_pct": 0.025176233635443128,
+   "med_usd_vol": 49987252.98,
+   "stated_entry_stress_bps": 5.0
+  }
+ },
+ "XRP": {
+  "UP": {
+   "bars": 8928,
+   "med_range_pct": 1.5582830227821218,
+   "p10_range_pct": 0.6520364027302046,
+   "med_gap_pct": 0.003060537456173381,
+   "p90_gap_pct": 0.02090738030524545,
+   "med_usd_vol": 59334224.412495,
+   "stated_entry_stress_bps": 5.0
+  },
+  "RANGE": {
+   "bars": 42744,
+   "med_range_pct": 0.8588900396835207,
+   "p10_range_pct": 0.39736227214539066,
+   "med_gap_pct": 0.0,
+   "p90_gap_pct": 0.021819768710449265,
+   "med_usd_vol": 22461760.563165,
+   "stated_entry_stress_bps": 5.0
+  },
+  "DOWN": {
+   "bars": 3617,
+   "med_range_pct": 1.1556403731976272,
+   "p10_range_pct": 0.5945366761907321,
+   "med_gap_pct": 0.0,
+   "p90_gap_pct": 0.025693730729699122,
+   "med_usd_vol": 18514912.46954,
+   "stated_entry_stress_bps": 5.0
+  }
+ },
+ "SUI": {
+  "UP": {
+   "bars": 4776,
+   "med_range_pct": 1.6793532468798826,
+   "p10_range_pct": 0.8881887690272465,
+   "med_gap_pct": 0.00237713201745978,
+   "p90_gap_pct": 0.008950548239003783,
+   "med_usd_vol": 28118721.03282,
+   "stated_entry_stress_bps": 5.0
+  },
+  "RANGE": {
+   "bars": 18336,
+   "med_range_pct": 1.2577672646086426,
+   "p10_range_pct": 0.6068541599221529,
+   "med_gap_pct": 0.0025275183597291712,
+   "p90_gap_pct": 0.012446326427522329,
+   "med_usd_vol": 11439213.873935,
+   "stated_entry_stress_bps": 5.0
+  },
+  "DOWN": {
+   "bars": 3065,
+   "med_range_pct": 1.2355848434925942,
+   "p10_range_pct": 0.677637293712185,
+   "med_gap_pct": 0.0033581838941571305,
+   "p90_gap_pct": 0.0137775211622391,
+   "med_usd_vol": 8821654.353600001,
+   "stated_entry_stress_bps": 5.0
+  }
+ }
+}

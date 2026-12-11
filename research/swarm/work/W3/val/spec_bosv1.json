@@ -1,0 +1,48 @@
+{
+  "name": "BOSFIX_NEW_BOS_V1_ShortTop9_L",
+  "strategy_class": "BOSFIX_NEW_BOS_V1_ShortTop9_L",
+  "config": "research/last30/config_last30.json",
+  "strategy_path": "research/swarm/work/BOSFIX/rescore",
+  "timerange": "20261024-20261123",
+  "window_start": "2026-10-24T00:00:00Z",
+  "window_end": "2026-11-23T00:00:00Z",
+  "eval_start": "2026-10-24T00:00:00Z",
+  "tuning_window": {
+    "start": "2025-02-01T00:00:00Z",
+    "end": "2026-10-23T00:00:00Z",
+    "note": "wave-1 rank/hyperopt and the BOSFIX patch were selected on windows ending 2026-10-23 (reports/BOSFIX.md); the candidate is scored on the following 30d window. This candidate's own 30d window is ALSO the window its after-fix PF was first reported on -> NOT an independent holdout; recorded as such, gate FAILs it."
+  },
+  "candidate_zip": "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V1_ShortTop9_L/*.zip",
+  "baseline_rs": {"zip_glob": "research/swarm/work/W3/val/runs_last30cfg/W3VAL_BOSV1_RS/*.zip"},
+  "baseline_rd": {"zip_glob": "research/swarm/work/W3/val/runs_last30cfg/W3VAL_BOSV1_RD/*.zip"},
+  "family": {
+    "regex": "BOS|FRVP",
+    "jsonls": [
+      "research/last30/results_rank.jsonl",
+      "research/last30/results_matrix.jsonl",
+      "research/last30/results_smoke.jsonl",
+      "research/last30/results_rank_STALE_BTC.jsonl",
+      "research/swarm/work/W2A/results.jsonl",
+      "research/swarm/work/BOSFIX/rescore_results.jsonl"
+    ]
+  },
+  "variant_zips": [
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_CVD_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_Short_VolConfirm_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_VolConfirmCausalATR_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_VolConfirmCausalATRNoChase_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_VolConfirmCausal_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_VolConfirmCausalLev_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_VolConfirm_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V1_ShortTop9_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V1_ShortTop9_VolConfirm_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V2_Short_SL4_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V2_Short_SL6_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V2_Short_SL8_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V3_LateTrailMerge_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V4_4H_Validation_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V5_Hyperopt_L/*.zip",
+    "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V5_Hyperopt_VolConfirm_L/*.zip"
+  ],
+  "block_type": "day"
+}

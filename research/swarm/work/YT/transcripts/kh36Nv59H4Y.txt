@@ -1,0 +1,30 @@
+# Master VWAP & MACD Strategy – 191% Profit Backtest!
+# 2026-02-12 https://youtu.be/kh36Nv59H4Y
+
+DESCRIPTION:
+In this video, I’ll break down how a VWAP MACD strategy actually works, how risk is managed, and how it performs using out-of-sample backtest data.
+
+Start Here: Build a Fully Automated Crypto Trading System with Freqtrade
+👉 https://www.patreon.com/posts/start-here-with-116351367
+
+► This Strategy File: https://www.patreon.com/posts/150546277
+
+Chapters
+0:00 Introduction
+0:20 VWAP - Volume Weighted Average Price
+1:02 MACD - Moving Average Convergence Divergence
+1:21 Strategy logic
+2:28 Optimization methodology
+3:08 Backtesting results
+
+🔔 Subscribe for more videos just like this → https://www.youtube.com/@QuantTactics?sub_confirmation=1 
+
+Follow QuantTactics: 
+===============================
+- Patreon:  https://www.patreon.com/QuantTactics
+- Medium: https://medium.com/@QuantTactics
+
+*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.
+
+TRANSCRIPT:
+In this video, I'll break down how a VWAP MACD strategy actually works, how risk is managed, and how it performs using outofsample back test data. This strategy runs on the 1 hour time frame and uses only two indicators. VWAP for fair value, MACD for trend confirmation. Let's start with VWAP, volume weighted average price. VWOP answers one simple question. Is price trading above or below its recent fair value? We're not using session VWOP. We're using rolling VWOP with a minimum window of 200 bars. This does one important thing. It filters out short-term noise and forces us to trade meaningful moves. When price crosses above VWOP, that's usually a bullish sign. And when it crosses below VWOP, it signals bearish pressure. But VWAP alone is dangerous. Price can cross it multiple times in ranging markets. This is where the edge comes in. MACD shows us who's in control, buyers or sellers, by signaling trend shifts. When the MACD line crosses over the signal line, that's a bullish signal. When the MACD line crosses below the signal line, that's a bearish signal. So, here's the rule. VWAP gives the trigger. MACD gives the confirmation and permission to trade. We enter a long trade when one price closes above VWAP. Two, MAXD line crosses over the signal line. That's our bullish confirmation. When both conditions line up, we enter on the next candle. Stop loss is set 2.5 times the ATR below the low of the signal candle. This helps protect us if the trade goes against us. Take profit is at a 3:1 reward to risk ratio. We aim to make three times what we risk on each trade. Shorts are simply the inverse. Price closes below VWAP. MAXDline crosses below the signal line. Bearish confirmation. Same risk. Same structure. This video covers the high-level overview. The full research notes, parameter settings, and implementation details are documented on my Patreon. The link is in the description. Now, let's talk about optimization. Instead of optimizing once and hoping for the best, we use walk forward analysis. Here's how it works. We take several months of insample data to run hyperopt followed by one month of outof sample data for validation. Then we roll the window forward and repeat this process over time. By doing this we end up with 12 consecutive months of outof sample performance. This approach forces the strategy to adapt and significantly reduces the risk of overfitting. In other words, the strategy is constantly tested on data it has never seen before. Now, let's look at the results. The test was run on DOT perpetual futures using 13 months of outof sample data. The performance is consistent showing a 191% cumulative return against a 17% maximum draw down. On average, monthly returns range between minus4% and plus 35%. The strategy remained profitable in 9 out of 13 months, which demonstrates a high success rate. And of course, back test performance does not guarantee future results. That's why structure, risk control, and continuous evaluation are critical to long-term success. If you want the full strategy documentation, back tests, and implementation details, the link is in the description and pinned comment. If you found this video helpful, make sure to subscribe and hit the notification bell. Thanks for watching and I'll see you in the next one.

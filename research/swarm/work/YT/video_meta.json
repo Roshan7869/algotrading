@@ -1,0 +1,846 @@
+[
+ {
+  "id": "Q0i5zc3e_Xw",
+  "title": "I Tested a 2 Indicator Strategy for 6 Years\u2026 It Beat Buy & Hold 3x",
+  "date": "2026-10-23",
+  "views": 2141,
+  "sec": 274,
+  "desc": "I combined just 2 indicators \u2014 the Vortex Indicator and MACD \u2014 and backtested the strategy on 8 major crypto pairs over 6 years. The result: 6840% total return, more than 3x better than simply buying and holding. Long only, no leverage, no shorting. Built in Python using Freqtrade.\n\nIf you're into algorithmic trading, crypto backtesting, or learning how to build automated strategies with Python and Freqtrade, this one's for you.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nBasic Strategy: https://www.patreon.com/QuantTactics/posts/173163086\n\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652\n\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u26a0\ufe0f Disclaimer\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.\n\n#VortexIndicator #AlgorithmicTrading #Freqtrade",
+  "links": [
+   "https://www.patreon.com/QuantTactics/posts/173163086",
+   "https://www.patreon.com/collection/2076652",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=Q0i5zc3e_Xw&ei=Yg8Ea-X7C-mEg8UPwKGgyAs&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=58DF188441826460C3D247D1450077C967D3D0AE.4B58E35E5A792611688017CD1F99492E7A14CD75&key=yt8&kind=asr&lang=en&variant=gemini"
+   },
+   {
+    "lang": "fr",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=Q0i5zc3e_Xw&ei=Yg8Ea-X7C-mEg8UPwKGgyAs&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=58DF188441826460C3D247D1450077C967D3D0AE.4B58E35E5A792611688017CD1F99492E7A14CD75&key=yt8&kind=asr&lang=fr&variant=timing-optimized"
+   },
+   {
+    "lang": "de",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=Q0i5zc3e_Xw&ei=Yg8Ea-X7C-mEg8UPwKGgyAs&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=58DF188441826460C3D247D1450077C967D3D0AE.4B58E35E5A792611688017CD1F99492E7A14CD75&key=yt8&kind=asr&lang=de&variant=timing-optimized"
+   },
+   {
+    "lang": "hi",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=Q0i5zc3e_Xw&ei=Yg8Ea-X7C-mEg8UPwKGgyAs&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=58DF188441826460C3D247D1450077C967D3D0AE.4B58E35E5A792611688017CD1F99492E7A14CD75&key=yt8&kind=asr&lang=hi&variant=timing-optimized"
+   },
+   {
+    "lang": "id",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=Q0i5zc3e_Xw&ei=Yg8Ea-X7C-mEg8UPwKGgyAs&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=58DF188441826460C3D247D1450077C967D3D0AE.4B58E35E5A792611688017CD1F99492E7A14CD75&key=yt8&kind=asr&lang=id&variant=timing-optimized"
+   },
+   {
+    "lang": "it",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=Q0i5zc3e_Xw&ei=Yg8Ea-X7C-mEg8UPwKGgyAs&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=58DF188441826460C3D247D1450077C967D3D0AE.4B58E35E5A792611688017CD1F99492E7A14CD75&key=yt8&kind=asr&lang=it&variant=timing-optimized"
+   },
+   {
+    "lang": "pt",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=Q0i5zc3e_Xw&ei=Yg8Ea-X7C-mEg8UPwKGgyAs&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=58DF188441826460C3D247D1450077C967D3D0AE.4B58E35E5A792611688017CD1F99492E7A14CD75&key=yt8&kind=asr&lang=pt&variant=timing-optimized"
+   },
+   {
+    "lang": "es",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=Q0i5zc3e_Xw&ei=Yg8Ea-X7C-mEg8UPwKGgyAs&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=58DF188441826460C3D247D1450077C967D3D0AE.4B58E35E5A792611688017CD1F99492E7A14CD75&key=yt8&kind=asr&lang=es&variant=timing-optimized"
+   }
+  ],
+  "page_bytes": 1467198
+ },
+ {
+  "id": "0FyNKOE2_Rw",
+  "title": "I Tested a Triple EMA Strategy for 6 Years\u2026 It Made 3714%",
+  "date": "2026-09-17",
+  "views": 3132,
+  "sec": 319,
+  "desc": "This video explores a triple EMA trading strategy that turns long-term backtesting into a 3714% return over 6 years. We test this algorithmic trading strategy across BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, and ADA using Python and Freqtrade, analyzing five timeframes and optimizing performance through systematic crypto futures strategy design.\n\nIf you're into algorithmic trading, crypto backtesting, or learning how to build automated strategies with Python and Freqtrade, this one's for you.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nBasic Strategy: https://www.patreon.com/QuantTactics/posts/169779489\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u26a0\ufe0f Disclaimer\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.\n\n#Freqtrade #TripleEMA #CryptoFutures",
+  "links": [
+   "https://www.patreon.com/QuantTactics/posts/169779489",
+   "https://www.patreon.com/collection/2076652",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=0FyNKOE2_Rw&ei=Yg8Ea-3FDLm8mNMPm8DqgA4&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=D1A61AC43DC769784054FD8140EC3F279EE90926.C11F3AAE1B5B25F7E7894D51903D57677B851391&key=yt8&kind=asr&lang=en&variant=gemini"
+   },
+   {
+    "lang": "fr-FR",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=0FyNKOE2_Rw&ei=Yg8Ea-3FDLm8mNMPm8DqgA4&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=D1A61AC43DC769784054FD8140EC3F279EE90926.C11F3AAE1B5B25F7E7894D51903D57677B851391&key=yt8&kind=asr&lang=fr-FR&variant=timing-optimized"
+   },
+   {
+    "lang": "de-DE",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=0FyNKOE2_Rw&ei=Yg8Ea-3FDLm8mNMPm8DqgA4&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=D1A61AC43DC769784054FD8140EC3F279EE90926.C11F3AAE1B5B25F7E7894D51903D57677B851391&key=yt8&kind=asr&lang=de-DE&variant=timing-optimized"
+   },
+   {
+    "lang": "hi",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=0FyNKOE2_Rw&ei=Yg8Ea-3FDLm8mNMPm8DqgA4&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=D1A61AC43DC769784054FD8140EC3F279EE90926.C11F3AAE1B5B25F7E7894D51903D57677B851391&key=yt8&kind=asr&lang=hi&variant=timing-optimized"
+   },
+   {
+    "lang": "id",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=0FyNKOE2_Rw&ei=Yg8Ea-3FDLm8mNMPm8DqgA4&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=D1A61AC43DC769784054FD8140EC3F279EE90926.C11F3AAE1B5B25F7E7894D51903D57677B851391&key=yt8&kind=asr&lang=id&variant=timing-optimized"
+   },
+   {
+    "lang": "it",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=0FyNKOE2_Rw&ei=Yg8Ea-3FDLm8mNMPm8DqgA4&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=D1A61AC43DC769784054FD8140EC3F279EE90926.C11F3AAE1B5B25F7E7894D51903D57677B851391&key=yt8&kind=asr&lang=it&variant=timing-optimized"
+   },
+   {
+    "lang": "pt-BR",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=0FyNKOE2_Rw&ei=Yg8Ea-3FDLm8mNMPm8DqgA4&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=D1A61AC43DC769784054FD8140EC3F279EE90926.C11F3AAE1B5B25F7E7894D51903D57677B851391&key=yt8&kind=asr&lang=pt-BR&variant=timing-optimized"
+   },
+   {
+    "lang": "es-US",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=0FyNKOE2_Rw&ei=Yg8Ea-3FDLm8mNMPm8DqgA4&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=D1A61AC43DC769784054FD8140EC3F279EE90926.C11F3AAE1B5B25F7E7894D51903D57677B851391&key=yt8&kind=asr&lang=es-US&variant=timing-optimized"
+   }
+  ],
+  "page_bytes": 1500704
+ },
+ {
+  "id": "85aAcgxpiJU",
+  "title": "I Tested a Bollinger Bands + Force Index Strategy for 6 Years\u2026 Timeframe Made All the Difference",
+  "date": "2026-08-21",
+  "views": 2941,
+  "sec": 335,
+  "desc": "Does timeframe actually matter in crypto trading? I took one strategy \u2014 Bollinger Bands with a Force Index exit \u2014 and backtested it across five different timeframes on Binance Spot, keeping everything else identical. The results were not what I expected.\n\nIf you're interested in algorithmic trading, crypto backtesting, or learning how to build your own strategies with Python and Freqtrade, this video is for you.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nStrategy Code: https://www.patreon.com/QuantTactics/posts/167268864\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u26a0\ufe0f Disclaimer\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.\n\n#BollingerBands #ForceIndex #Freqtrade",
+  "links": [
+   "https://www.patreon.com/QuantTactics/posts/167268864",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=85aAcgxpiJU&ei=Yg8Ea53JIM6K3LUPqZuV6Qg&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=3ADD159E6F6655F7ACC02C6744E4DAE23BF9C89F.B42FF6000491C6888D63FC285362DB2991BB5C19&key=yt8&kind=asr&lang=en&variant=gemini"
+   },
+   {
+    "lang": "fr-FR",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=85aAcgxpiJU&ei=Yg8Ea53JIM6K3LUPqZuV6Qg&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=3ADD159E6F6655F7ACC02C6744E4DAE23BF9C89F.B42FF6000491C6888D63FC285362DB2991BB5C19&key=yt8&kind=asr&lang=fr-FR&variant=timing-optimized"
+   },
+   {
+    "lang": "de-DE",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=85aAcgxpiJU&ei=Yg8Ea53JIM6K3LUPqZuV6Qg&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=3ADD159E6F6655F7ACC02C6744E4DAE23BF9C89F.B42FF6000491C6888D63FC285362DB2991BB5C19&key=yt8&kind=asr&lang=de-DE&variant=timing-optimized"
+   },
+   {
+    "lang": "hi",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=85aAcgxpiJU&ei=Yg8Ea53JIM6K3LUPqZuV6Qg&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=3ADD159E6F6655F7ACC02C6744E4DAE23BF9C89F.B42FF6000491C6888D63FC285362DB2991BB5C19&key=yt8&kind=asr&lang=hi&variant=timing-optimized"
+   },
+   {
+    "lang": "id",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=85aAcgxpiJU&ei=Yg8Ea53JIM6K3LUPqZuV6Qg&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=3ADD159E6F6655F7ACC02C6744E4DAE23BF9C89F.B42FF6000491C6888D63FC285362DB2991BB5C19&key=yt8&kind=asr&lang=id&variant=timing-optimized"
+   },
+   {
+    "lang": "it",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=85aAcgxpiJU&ei=Yg8Ea53JIM6K3LUPqZuV6Qg&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=3ADD159E6F6655F7ACC02C6744E4DAE23BF9C89F.B42FF6000491C6888D63FC285362DB2991BB5C19&key=yt8&kind=asr&lang=it&variant=timing-optimized"
+   },
+   {
+    "lang": "pt-BR",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=85aAcgxpiJU&ei=Yg8Ea53JIM6K3LUPqZuV6Qg&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=3ADD159E6F6655F7ACC02C6744E4DAE23BF9C89F.B42FF6000491C6888D63FC285362DB2991BB5C19&key=yt8&kind=asr&lang=pt-BR&variant=timing-optimized"
+   },
+   {
+    "lang": "es-US",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=85aAcgxpiJU&ei=Yg8Ea53JIM6K3LUPqZuV6Qg&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=3ADD159E6F6655F7ACC02C6744E4DAE23BF9C89F.B42FF6000491C6888D63FC285362DB2991BB5C19&key=yt8&kind=asr&lang=es-US&variant=timing-optimized"
+   }
+  ],
+  "page_bytes": 1435366
+ },
+ {
+  "id": "2WSUCP-m6wA",
+  "title": "I Tested a 3 Candle Momentum Strategy for 6 Years \u2014 It Made 5,883%",
+  "date": "2026-08-03",
+  "views": 3020,
+  "sec": 159,
+  "desc": "In this video, I backtest a pure price action momentum strategy on Binance Spot \u2014 long only \u2014 across BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, and LINK. Over nearly 6 years, $1,000 grew to $59,835: a 5,883% return, with a max drawdown of only 19.09% and a win rate of 39.41%.\n\nThe strategy uses just three conditions before entering a trade \u2014 three consecutive bullish candles, price above EMA 200, and EMA 200 trending upward \u2014 making it one of the simplest setups I've tested. Exit is handled by the RVGI momentum oscillator crossing below zero.\n\nIf you're interested in algorithmic trading, crypto spot strategies, or learning how to build and backtest your own systems with Python and Freqtrade, this video is for you.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nStrategy files: https://www.patreon.com/QuantTactics/posts/165604999\n\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u26a0\ufe0f Disclaimer\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.\n\n#AlgorithmicTrading #Freqtrade",
+  "links": [
+   "https://www.patreon.com/QuantTactics/posts/165604999",
+   "https://www.patreon.com/collection/2076652",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=2WSUCP-m6wA&ei=Yg8Ea4D5D7CC9fwPz53iwQU&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453394&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=24DF3329204D4D4A2D0193E47190816AB48FDB76.1B09E93C97704F8BF619C6C0D0C74AC70BEF8710&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1415174
+ },
+ {
+  "id": "3oNAwWjmuuo",
+  "title": "I Tested This VWAP + MACD Strategy for 6 Years: 3,856% Gains?",
+  "date": "2026-07-20",
+  "views": 3242,
+  "sec": 194,
+  "desc": "In this video, I backtest a VWAP and MACD momentum breakout strategy on Binance Futures \u2014 trading both long and short \u2014 across SOL, DOGE, ADA, AVAX, BNB, DOT, BTC, and LINK. Over nearly 6 years, $1,000 grew to $39,563: a 3,856% return, with a max drawdown of 22.6% and a profit factor of 1.81.\n\nThe strategy uses seven confirmation filters before entering any trade \u2014 VWAP breakout, MACD cross, MACD histogram acceleration, RSI bias, volume confirmation, and an EMA 200 trend filter \u2014 producing a low win rate but a very high average profit per winning trade.\n\nIf you're interested in algorithmic trading, crypto futures strategies, or learning how to build and backtest your own systems with Python and Freqtrade, this video is for you.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nStrategy File: https://www.patreon.com/posts/164316220\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u26a0\ufe0f Disclaimer\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.\n\n#VWAPStrategy #MACDStrategy #LongShortTrading #CryptoFutures #AlgorithmicTrading #Freqtrade #QuantTrading #CryptoStrategy #MomentumBreakout #TradingBot #TechnicalAnalysis",
+  "links": [
+   "https://www.patreon.com/collection/2076652",
+   "https://www.patreon.com/posts/164316220",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=3oNAwWjmuuo&ei=ZA8Ea9jnGqG84-EP993lgAQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453396&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=C1AECAC73B50B6581852B73E90D37AA5F038F461.14E1CC4B5BBB0DA2276B2C1F63450B200FD577B7&key=yt8&kind=asr&lang=en&variant=gemini"
+   },
+   {
+    "lang": "fr-FR",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=3oNAwWjmuuo&ei=ZA8Ea9jnGqG84-EP993lgAQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453396&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=C1AECAC73B50B6581852B73E90D37AA5F038F461.14E1CC4B5BBB0DA2276B2C1F63450B200FD577B7&key=yt8&kind=asr&lang=fr-FR&variant=timing-optimized"
+   },
+   {
+    "lang": "de-DE",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=3oNAwWjmuuo&ei=ZA8Ea9jnGqG84-EP993lgAQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453396&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=C1AECAC73B50B6581852B73E90D37AA5F038F461.14E1CC4B5BBB0DA2276B2C1F63450B200FD577B7&key=yt8&kind=asr&lang=de-DE&variant=timing-optimized"
+   },
+   {
+    "lang": "hi",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=3oNAwWjmuuo&ei=ZA8Ea9jnGqG84-EP993lgAQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453396&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=C1AECAC73B50B6581852B73E90D37AA5F038F461.14E1CC4B5BBB0DA2276B2C1F63450B200FD577B7&key=yt8&kind=asr&lang=hi&variant=timing-optimized"
+   },
+   {
+    "lang": "id",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=3oNAwWjmuuo&ei=ZA8Ea9jnGqG84-EP993lgAQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453396&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=C1AECAC73B50B6581852B73E90D37AA5F038F461.14E1CC4B5BBB0DA2276B2C1F63450B200FD577B7&key=yt8&kind=asr&lang=id&variant=timing-optimized"
+   },
+   {
+    "lang": "it",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=3oNAwWjmuuo&ei=ZA8Ea9jnGqG84-EP993lgAQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453396&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=C1AECAC73B50B6581852B73E90D37AA5F038F461.14E1CC4B5BBB0DA2276B2C1F63450B200FD577B7&key=yt8&kind=asr&lang=it&variant=timing-optimized"
+   },
+   {
+    "lang": "pt-BR",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=3oNAwWjmuuo&ei=ZA8Ea9jnGqG84-EP993lgAQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453396&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=C1AECAC73B50B6581852B73E90D37AA5F038F461.14E1CC4B5BBB0DA2276B2C1F63450B200FD577B7&key=yt8&kind=asr&lang=pt-BR&variant=timing-optimized"
+   },
+   {
+    "lang": "es-US",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=3oNAwWjmuuo&ei=ZA8Ea9jnGqG84-EP993lgAQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453396&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=C1AECAC73B50B6581852B73E90D37AA5F038F461.14E1CC4B5BBB0DA2276B2C1F63450B200FD577B7&key=yt8&kind=asr&lang=es-US&variant=timing-optimized"
+   }
+  ],
+  "page_bytes": 1467380
+ },
+ {
+  "id": "53yqW60SDPk",
+  "title": "I Tested Supertrend + EMA200 for 6 Years (Long AND Short) \u2014 It Made 2,529%",
+  "date": "2026-07-03",
+  "views": 2320,
+  "sec": 194,
+  "desc": "This video explores a Supertrend and EMA200 trend-following strategy that trades both long and short, turning a backtest into a 2,529% return over nearly 6 years. We test this algorithmic trading strategy across BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, and ADA on Binance Futures using Python and Freqtrade, and explain why we committed to a single 4-hour timeframe instead of optimizing across many.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nStrategy File: https://www.patreon.com/QuantTactics/posts/162774543\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u26a0\ufe0f Disclaimer\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.\n\n#SupertrendStrategy #CryptoFutures #AlgorithmicTrading #Freqtrade #QuantTrading #CryptoStrategy #TradingBot",
+  "links": [
+   "https://www.patreon.com/QuantTactics/posts/162774543",
+   "https://www.patreon.com/collection/2076652",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=53yqW60SDPk&ei=ZQ8Ea4ykCIiPssUP1ZyHsQQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453397&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=DAEB346BCF16793877EF373AC78829E3ED004EA5.8941473FD93488F3DF9B9447F21B21BBD0D0C784&key=yt8&kind=asr&lang=en&variant=gemini"
+   },
+   {
+    "lang": "fr-FR",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=53yqW60SDPk&ei=ZQ8Ea4ykCIiPssUP1ZyHsQQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453397&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=DAEB346BCF16793877EF373AC78829E3ED004EA5.8941473FD93488F3DF9B9447F21B21BBD0D0C784&key=yt8&kind=asr&lang=fr-FR&variant=timing-optimized"
+   },
+   {
+    "lang": "de-DE",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=53yqW60SDPk&ei=ZQ8Ea4ykCIiPssUP1ZyHsQQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453397&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=DAEB346BCF16793877EF373AC78829E3ED004EA5.8941473FD93488F3DF9B9447F21B21BBD0D0C784&key=yt8&kind=asr&lang=de-DE&variant=timing-optimized"
+   },
+   {
+    "lang": "hi",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=53yqW60SDPk&ei=ZQ8Ea4ykCIiPssUP1ZyHsQQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453397&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=DAEB346BCF16793877EF373AC78829E3ED004EA5.8941473FD93488F3DF9B9447F21B21BBD0D0C784&key=yt8&kind=asr&lang=hi&variant=timing-optimized"
+   },
+   {
+    "lang": "id",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=53yqW60SDPk&ei=ZQ8Ea4ykCIiPssUP1ZyHsQQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453397&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=DAEB346BCF16793877EF373AC78829E3ED004EA5.8941473FD93488F3DF9B9447F21B21BBD0D0C784&key=yt8&kind=asr&lang=id&variant=timing-optimized"
+   },
+   {
+    "lang": "it",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=53yqW60SDPk&ei=ZQ8Ea4ykCIiPssUP1ZyHsQQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453397&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=DAEB346BCF16793877EF373AC78829E3ED004EA5.8941473FD93488F3DF9B9447F21B21BBD0D0C784&key=yt8&kind=asr&lang=it&variant=timing-optimized"
+   },
+   {
+    "lang": "pt-BR",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=53yqW60SDPk&ei=ZQ8Ea4ykCIiPssUP1ZyHsQQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453397&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=DAEB346BCF16793877EF373AC78829E3ED004EA5.8941473FD93488F3DF9B9447F21B21BBD0D0C784&key=yt8&kind=asr&lang=pt-BR&variant=timing-optimized"
+   },
+   {
+    "lang": "es-US",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=53yqW60SDPk&ei=ZQ8Ea4ykCIiPssUP1ZyHsQQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453397&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=DAEB346BCF16793877EF373AC78829E3ED004EA5.8941473FD93488F3DF9B9447F21B21BBD0D0C784&key=yt8&kind=asr&lang=es-US&variant=timing-optimized"
+   }
+  ],
+  "page_bytes": 1461559
+ },
+ {
+  "id": "Wm1Umq8ItCM",
+  "title": "I Tested This EMA + MACD Strategy for 6 Years: 2311% Gains?",
+  "date": "2026-06-12",
+  "views": 9477,
+  "sec": 293,
+  "desc": "This video explores a simple EMA and MACD trend-following strategy that turns long-term backtesting into a 2311% return over 6 years. We test this algorithmic trading strategy across BTC, ETH, SOL, and BNB using Python and Freqtrade, analyzing multiple timeframes and optimizing performance through systematic crypto trading strategy design.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nStrategy File: https://www.patreon.com/posts/160877861\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u26a0\ufe0f Disclaimer\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.\n\n#EMAStrategy #MACDStrategy #TrendFollowing #CryptoBacktest #AlgorithmicTrading #Freqtrade #QuantTrading #CryptoStrategy #BTCStrategy #TradingBot #TechnicalAnalysis",
+  "links": [
+   "https://www.patreon.com/collection/2076652",
+   "https://www.patreon.com/posts/160877861",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=Wm1Umq8ItCM&ei=ZQ8Ea9bsG-iessUP3MTh4Ao&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453397&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=B4558E255003CFCB177BFA70D9432AA9C5202D91.19CA77DCA76A6179FE1D02331D7AB23CB76D0C32&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1460417
+ },
+ {
+  "id": "LOOw2DQ0gpY",
+  "title": "I Tested Smart Money Concepts for 6 Years\u2026 It Returned 4,900%",
+  "date": "2026-06-02",
+  "views": 1448,
+  "sec": 247,
+  "desc": "I backtested Smart Money Concepts Break of Structure (BOS) across 8 crypto pairs and 6 years of data using Python and Freqtrade \u2014 and the results were not what I expected. I tested 8 different timeframes, from 15 minutes to 12 hours, to find out which one actually works and which one wipes your account.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nStrategy File: https://www.patreon.com/posts/i-backtested-bos-159802425\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\u26a0\ufe0f DISCLAIMER\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.\n\n#SmartMoneyConcepts #BreakOfStructure #Freqtrade",
+  "links": [
+   "https://www.patreon.com/collection/2076652",
+   "https://www.patreon.com/posts/i-backtested-bos-159802425",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=LOOw2DQ0gpY&ei=ZQ8Ea8KtKayz9fwPvILC4Qg&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453397&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=A7DD5302EF529EAC5FAFA3AC58A306C6CE78C4E5.1C77B6945B1A6D0EAEDA661C50984607D724281D&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1451213
+ },
+ {
+  "id": "jvKNDZ0ucSA",
+  "title": "I Backtested RSI Trading Strategy for 6 Years (6,047% Return)",
+  "date": "2026-05-22",
+  "views": 6216,
+  "sec": 380,
+  "desc": "This video explores an RSI momentum trading strategy that turns long-term backtesting into a 6,047% return over 6 years. We test this algorithmic trading strategy across BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, and ADA using Python and Freqtrade, analyzing multiple timeframes and optimizing performance through systematic crypto trading strategy design.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nStrategy File: https://www.patreon.com/posts/158830613\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\u26a0\ufe0f DISCLAIMER\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.\n\n#RSIStrategy #CryptoStrategy #AlgorithmicTrading #Freqtrade #CryptoBacktest #TradingBot #QuantTrading #BTCStrategy #RSITrading #MomentumStrategy",
+  "links": [
+   "https://www.patreon.com/collection/2076652",
+   "https://www.patreon.com/posts/158830613",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=jvKNDZ0ucSA&ei=ZQ8Ea5D2Kan4z7sP093yqA4&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453397&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=7773CF3463D9A974DDE6401D5895BFFE01BAEE6F.B089F1D5F4CE0D156C08CADE930A4EEC2D751663&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1538281
+ },
+ {
+  "id": "1IC6iNOePS8",
+  "title": "I Tested a Bollinger Band Breakout Strategy for 6 Years \u2014 It Made 5,277%",
+  "date": "2026-05-14",
+  "views": 2669,
+  "sec": 486,
+  "desc": "This video explores a Bollinger Band breakout trading strategy that turns 6 years of backtesting into a 5,277% return \u2014 while the market itself returned just 1,647%. We test this algorithmic trading strategy across BTC, ETH, SOL, BNB, XRP, and more using Python and Freqtrade, analyzing 6 different timeframes (1H to 12H) and identifying why the 8-hour chart completely outperforms every other timeframe.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nStrategy File: https://www.patreon.com/posts/158210341\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\u26a0\ufe0f DISCLAIMER\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.\n\n#BollingerBands #CryptoStrategy #AlgorithmicTrading #Freqtrade #CryptoBacktest #TradingBot #QuantTrading #BTCStrategy #CryptoTrading #BreakoutStrategy",
+  "links": [
+   "https://www.patreon.com/collection/2076652",
+   "https://www.patreon.com/posts/158210341",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=1IC6iNOePS8&ei=Zg8Ea5CpHIWr9fwP_4HemAU&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453398&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=F108D76DD5CB6D0EE4A966CDBBDA56A4E82B944C.12474F6D1DB98B725F6D071C316BADF75A44FBA0&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1483818
+ },
+ {
+  "id": "5s8R_BBwgEk",
+  "title": "I Tested a Simple Moving Average Strategy for 6 Years\u2026 It Made 6200%",
+  "date": "2026-05-06",
+  "views": 26858,
+  "sec": 313,
+  "desc": "This video explores a simple moving average trading strategy that turns long-term backtesting into a 6200% return over 6 years. We test this algorithmic trading strategy across BTC, ETH, SOL, and BNB using Python and Freqtrade, analyzing multiple timeframes and optimizing performance through systematic crypto trading strategy design.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nStrategy File: https://www.patreon.com/posts/157508753\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u26a0\ufe0f Disclaimer\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.",
+  "links": [
+   "https://www.patreon.com/collection/2076652",
+   "https://www.patreon.com/posts/157508753",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=5s8R_BBwgEk&ei=Zw8Ea_fBAvS29fwPv_qy6As&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453399&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=79744BA85BF0908DF1D0511E9155A453E0A7A012.03461D259CEB36F1E29682CC92C6F88F4DA7DFE7&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1475616
+ },
+ {
+  "id": "scb8LqUXyLU",
+  "title": "This Crypto Strategy Turned $1K Into $52K (6-Year Backtest)",
+  "date": "2026-04-21",
+  "views": 1815,
+  "sec": 427,
+  "desc": "This video breaks down a rules-based trend following breakout strategy with momentum filtering that grew $1,000 into $52,000 over six years. We walk through how the system works, why it captures strong trends, and how we optimized and backtested it using Python and Freqtrade.\n\nFreqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367\nFull Strategy File: https://www.patreon.com/posts/156155587\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652\n\n\ud83d\udd14 Subscribe for more quant trading content\nhttps://www.youtube.com/@QuantTactics?sub_confirmation=1\n\n\u26a0\ufe0f Disclaimer\nThis content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.",
+  "links": [
+   "https://www.patreon.com/collection/2076652",
+   "https://www.patreon.com/posts/156155587",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=scb8LqUXyLU&ei=Zw8Ea9bEO6239fwPpKL2oAY&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453399&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=38DAB178F2CD898EBD51C18A3C6FA503BAAD6AED.CDDC219ECA0B700E1A9EB2A2C432CA5A84DAD4A5&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1429775
+ },
+ {
+  "id": "gdolsIWbmqg",
+  "title": "Build an ETF Momentum Strategy (Python + Backtesting + Pyfolio)",
+  "date": "2026-04-07",
+  "views": 711,
+  "sec": 54,
+  "desc": "Full course - 7 lessons, lifetime access: https://www.patreon.com/collection/2076652\n\nMomentum is one of the most well-documented strategies in finance \u2014 and in this course, we build it from scratch, step by step, in Python.\n\n\ud83d\udccc What you'll build:\n\u2705 A fully systematic ETF momentum strategy\n\u2705 A realistic backtesting framework\n\u2705 Performance analysis using Pyfolio\nEverything runs in Google Colab. Start coding from day one.\n\n\ud83d\udcda What's covered in this series:\nLesson 1 \u2014 Introduction to Momentum Strategy\nLesson 2 \u2014 Downloading Market Data\nLesson 3 \u2014 Checking Data Coverage\nLesson 4 \u2014 How the Strategy Selects ETFs\nLesson 5 \u2014 Using Realistic Rebalance Dates\nLesson 6 \u2014 Building the Full Backtest Framework\nLesson 7 \u2014 Analyzing Results with Pyfolio\n\n\u26a0\ufe0f This content is for educational purposes only and does not constitute financial advice. Past performance does not guarantee future results.\n\n#momentumtrading #etfstrategy #backtestingpython",
+  "links": [
+   "https://www.patreon.com/collection/2076652"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=gdolsIWbmqg&ei=aA8Ea-HJG9e6ssUP4PWogAQ&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453400&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=C7566EDB9E4D3283D15CE2CD85AF1A16121D9830.077E49BB43F8DC6308B1BA87409B527F0A8FE7A7&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1373961
+ },
+ {
+  "id": "pVPZAWaKL4I",
+  "title": "I Tested KAMA + MACD Strategy for 1 Year \u2014 Here's What I Found",
+  "date": "2026-04-03",
+  "views": 5443,
+  "sec": 480,
+  "desc": "What happens when you combine KAMA and MACD into a fully automated trading system? In this video, we build the entire strategy in Python, optimize it with Freqtrade, and run a full 1-year backtest to see if it actually works.\n\nFull Freqtrade Tutorial: https://www.patreon.com/posts/start-here-with-116351367\nThis Strategy File: https://www.patreon.com/posts/154664100\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/posts/154078688\n\n\ud83d\udd14 Subscribe for more \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1\n\nFollow QuantTactics: \n===============================\nPatreon: https://www.patreon.com/QuantTactics\nMedium: https://medium.com/@QuantTactics\n\nThis content is for educational purposes only. Always do your own research before making any trading decisions.",
+  "links": [
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/154078688",
+   "https://www.patreon.com/posts/154664100",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=pVPZAWaKL4I&ei=aA8Ea-btM_Cy9fwPteqDkAU&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453400&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=DEF159F2C4F616E190228F8B787B8D674C866397.B3973D00FAC03D3D27DB83FEEF5C935EB8138A&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1433492
+ },
+ {
+  "id": "dCqTo1xLzdE",
+  "title": "Introduction to Momentum Strategy",
+  "date": "2026-03-31",
+  "views": 440,
+  "sec": 210,
+  "desc": "\ud83d\udc49 Full course \u2014 7 lessons, full Python code, lifetime access: https://www.patreon.com/posts/154078688\n\nMomentum is one of the most well-documented strategies in finance \u2014 and in this course, we build it from scratch, step by step, in Python.\nNo local setup. No finance degree. Just clean code and real logic.\n\n\ud83d\udccc What you'll build:\n\u2705 A fully systematic ETF momentum strategy\n\u2705 A realistic backtesting framework\n\u2705 Performance analysis using Pyfolio\nEverything runs in Google Colab. Start coding from day one.\n\n\ud83d\udcda What's covered in this series:\nLesson 1 \u2014 Introduction to Momentum Strategy\nLesson 2 \u2014 Downloading Market Data\nLesson 3 \u2014 Checking Data Coverage\nLesson 4 \u2014 How the Strategy Selects ETFs\nLesson 5 \u2014 Using Realistic Rebalance Dates\nLesson 6 \u2014 Building the Full Backtest Framework\nLesson 7 \u2014 Analyzing Results with Pyfolio\n\n\u26a0\ufe0f This content is for educational purposes only and does not constitute financial advice. Past performance does not guarantee future results.\n\n#momentumtrading #etfstrategy #backtestingpython",
+  "links": [
+   "https://www.patreon.com/posts/154078688"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=dCqTo1xLzdE&ei=ag8Ea4T0H8_A77APs8T4gAg&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453402&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=BFE62570B2034178BB07C7C93910C169B652B3A0.6453B7F5640EF1E42B0BBF9D17087CB2CBDB4015&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1400534
+ },
+ {
+  "id": "i47S_XEITm0",
+  "title": "I Tested ADX + OBV Indicator Strategy... 102% Profit! (Full Strategy Breakdown)",
+  "date": "2026-03-28",
+  "views": 11148,
+  "sec": 481,
+  "desc": "Full Freqtrade Tutorial: https://www.patreon.com/posts/start-here-with-116351367\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/posts/154078688\nStrategy File: https://www.patreon.com/posts/154143219\nFreqtrade Live Trading Process: https://www.patreon.com/posts/freqtrade-live-137706849\n\nIn this video, I'll show you:\n\u2705 How the ADX + OBV strategy works  \n\u2705 How to optimize the strategy using Freqtrade  \n\u2705 The walk-forward analysis backtesting process  \n\u2705 The final performance results  \n\n\u26a0\ufe0f DISCLAIMER  \nThis content is for educational purposes only. Trade responsibly and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.\n\n#adx #obv #freqtrade",
+  "links": [
+   "https://www.patreon.com/posts/154078688",
+   "https://www.patreon.com/posts/154143219",
+   "https://www.patreon.com/posts/freqtrade-live-137706849",
+   "https://www.patreon.com/posts/start-here-with-116351367"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=i47S_XEITm0&ei=aQ8Ea5LyL7GPssUP7-C_wAw&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453401&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=032CE3636ED66E7129EB5C318F481534C5D9A63B.39EDD42FABA35C7CA0F90188FA463700750C23F3&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1439707
+ },
+ {
+  "id": "iPnDUwM56YU",
+  "title": "I Tested Supertrend + MACD + RSI... 153% Profit! (Full Strategy Breakdown)",
+  "date": "2026-03-20",
+  "views": 2459,
+  "sec": 481,
+  "desc": "Full Freqtrade Tutorial: https://www.patreon.com/posts/start-here-with-116351367\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/posts/154078688\nStrategy File: https://www.patreon.com/posts/153499229\nFreqtrade Live Trading Process: https://www.patreon.com/posts/freqtrade-live-137706849\n\nIn this video, I'll show you:\n\u2705 How the Supertrend + MACD + RSI strategy works  \n\u2705 How to optimize the strategy using Freqtrade  \n\u2705 The walk-forward analysis backtesting process  \n\u2705 The final performance results  \n\n\u26a0\ufe0f DISCLAIMER  \nThis content is for educational purposes only. Trade responsibly and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.\n\n#supertrend #quanttrading #freqtrade",
+  "links": [
+   "https://www.patreon.com/posts/153499229",
+   "https://www.patreon.com/posts/154078688",
+   "https://www.patreon.com/posts/freqtrade-live-137706849",
+   "https://www.patreon.com/posts/start-here-with-116351367"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=iPnDUwM56YU&ei=ag8Ea7XzIe7k4t4P5a7j6AI&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453402&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=7452DECCE13AC46C2CBCFBAD08C8B05D24B43463.201BB5EB3E220FFBD51CF96AEAA260BBCA27DB60&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1436357
+ },
+ {
+  "id": "BeL0hx2BXDY",
+  "title": "I Tested Donchian channel + EMA + ADX + CHOP 163% Profit! Full Strategy Breakdown",
+  "date": "2026-03-13",
+  "views": 6073,
+  "sec": 480,
+  "desc": "Full Freqtrade Tutorial: https://www.patreon.com/posts/start-here-with-116351367\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/posts/154078688\nStrategy File: https://www.patreon.com/posts/152928187\nFreqtrade Live Trading Process: https://www.patreon.com/posts/freqtrade-live-137706849\n\nIn this video, I'll show you:\n\u2705 How the Donchian Channel strategy works  \n\u2705 How to optimize the strategy using Freqtrade  \n\u2705 The walk-forward analysis backtesting process  \n\u2705 The final performance results  \n\n\u26a0\ufe0f DISCLAIMER  \nThis content is for educational purposes only. Trade responsibly and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.\n\n#donchianchannel #quanttrading #freqtrade",
+  "links": [
+   "https://www.patreon.com/posts/152928187",
+   "https://www.patreon.com/posts/154078688",
+   "https://www.patreon.com/posts/freqtrade-live-137706849",
+   "https://www.patreon.com/posts/start-here-with-116351367"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=BeL0hx2BXDY&ei=ag8Ea_i9OJTtg8UP5p_XwA0&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453402&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=4BC0CD9CB744C2E37F1385E77D73E8961F3B2DA5.CDBB4625106221D17C124CF4FDBC71BA550F45D2&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1441661
+ },
+ {
+  "id": "qbRtP3m30fU",
+  "title": "I Tested Chaikin Money Flow + EMA \u2026 325% Profit! (Full Strategy Breakdown)",
+  "date": "2026-03-03",
+  "views": 3265,
+  "sec": 481,
+  "desc": "What happens when you combine Chaikin Money Flow with EMA filters into a fully automated trading system? In this video, we\u2019ll build the entire strategy in Python, optimize it with Freqtrade, and test it on real market data to see if it can deliver consistent, profitable results.\n\nBuild a Fully Automated Crypto Trading System with Freqtrade: https://www.patreon.com/posts/start-here-with-116351367\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/posts/154078688\nThis Strategy File: https://www.patreon.com/posts/152117941\n\nChapters\n0:00 Introduction\n0:24 CMF (Chaikin Money Flow Indicator)\n1:08 EMA (Exponential Moving Average)\n1:51 Strategy Logic\n5:33 Optimization and Backtesting methodology\n6:51 Backtesting results\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\nFollow QuantTactics: \n===============================\n- Patreon:  https://www.patreon.com/QuantTactics\n- Medium: https://medium.com/@QuantTactics\n\n*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.",
+  "links": [
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/152117941",
+   "https://www.patreon.com/posts/154078688",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=qbRtP3m30fU&ei=bA8Ea-jPD43DssUPiPiXgQ4&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453404&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=A4AC282493653C285DCE4775DE89C8C958BA3313.603842B8584BE4B077EFE44204245F63114AF52F&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1527060
+ },
+ {
+  "id": "tQfZbC43uJc",
+  "title": "I Tested Supertrend + ATR + ADX\u2026 184% Profit! (Full Strategy Breakdown)",
+  "date": "2026-02-27",
+  "views": 13691,
+  "sec": 481,
+  "desc": "What happens when you combine Supertrend with EMA and ATR-ADX filters into a fully automated trading system? In this video, we\u2019ll build the entire strategy in Python, optimize it with Freqtrade, and test it on real market data to see if it can deliver consistent, profitable results.\n\nBuild a Fully Automated Crypto Trading System with Freqtrade: https://www.patreon.com/posts/start-here-with-116351367\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/posts/154078688\nThis Strategy File: https://www.patreon.com/posts/151788934\n\nChapters\n0:00 Introduction\n0:24 Supertrend Indicator\n1:27 EMA (Exponential Moving Average)\n2:11 ATR (Average True Range) & ADX (Average Directional Index)\n3:38 Strategy Logic\n5:41 Optimization and Backtesting methodology\n6:27 Backtesting results\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\nFollow QuantTactics: \n===============================\n- Patreon:  https://www.patreon.com/QuantTactics\n- Medium: https://medium.com/@QuantTactics\n\n*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.",
+  "links": [
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/151788934",
+   "https://www.patreon.com/posts/154078688",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=tQfZbC43uJc&ei=aw8Ea8zWO4iA9fwPjLntwAU&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453404&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=29A8AFEC522E3A23BEB936792522361ED01AB612.46906F0D4B15FC22D0F2EE2775AD00A9605DA171&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1505657
+ },
+ {
+  "id": "Pss9Eg4T_wY",
+  "title": "I Tested 5-8-13 EMA + PSAR\u2026 96% Profit! (Full Strategy Breakdown)",
+  "date": "2026-02-24",
+  "views": 7872,
+  "sec": 480,
+  "desc": "What happens when you combine a 5-8-13 EMA with Parabolic SAR confirmation? Today, I\u2019m putting this strategy through a full algorithmic test \u2014 optimized in Freqtrade and validated with proper backtesting.\n\nBuild a Fully Automated Crypto Trading System with Freqtrade: https://www.patreon.com/posts/start-here-with-116351367\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/posts/154078688\nThis Strategy File: https://www.patreon.com/posts/151533990\n\nChapters\n0:00 Introduction\n0:23 5-8-13 EMA\n1:22 PSAR (Parabolic SAR)\n1:57 Strategy Logic\n5:00 Optimization and Backtesting methodology\n6:35 Backtesting results\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\nFollow QuantTactics: \n===============================\n- Patreon:  https://www.patreon.com/QuantTactics\n- Medium: https://medium.com/@QuantTactics\n\n*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.",
+  "links": [
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/151533990",
+   "https://www.patreon.com/posts/154078688",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=Pss9Eg4T_wY&ei=bA8Ea8jXBYzJssUPvarW0Ac&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453404&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=0EDE42019D6E41DF4301B74914D129E183CE53DA.1DE01E2B7DFF2B79ADDFFEC888E24D3327A7A633&key=yt8&kind=asr&lang=en"
+   }
+  ],
+  "page_bytes": 1502190
+ },
+ {
+  "id": "LEsLllJUv6o",
+  "title": "I Tested MACD + RSI + Stochastic\u2026 121% Profit?! (Full Strategy Breakdown)",
+  "date": "2026-02-20",
+  "views": 5815,
+  "sec": 480,
+  "desc": "In today\u2019s video, I\u2019m going to test an RSI, MACD, and Stochastic trading strategy to see how well it performs. We\u2019ll code the entire strategy in Python, optimize it using Freqtrade, and run backtests to evaluate its effectiveness.\n\nBuild a Fully Automated Crypto Trading System with Freqtrade: https://www.patreon.com/posts/start-here-with-116351367\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/posts/154078688\nThis Strategy File: https://www.patreon.com/posts/151225446\n\nChapters\n0:00 Introduction\n0:23 MACD (Moving Average Convergence Divergence)\n1:02 RSI (Relative Strength Index)\n1:53 Stochastic Oscillator\n2:34 Strategy Logic\n5:00 Optimization and Backtesting methodology\n6:42 Backtesting results\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\nFollow QuantTactics: \n===============================\n- Patreon:  https://www.patreon.com/QuantTactics\n- Medium: https://medium.com/@QuantTactics\n\n*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.",
+  "links": [
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/151225446",
+   "https://www.patreon.com/posts/154078688",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=LEsLllJUv6o&ei=bA8Ea-mHFfK577APsL2roAo&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453404&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=BA5A77057BA9804E786FB33CF1DC0EFB511663C3.E296E3C474A66FC596C83970F04893AA5F6044EF&key=yt8&kind=asr&lang=en"
+   }
+  ],
+  "page_bytes": 1502641
+ },
+ {
+  "id": "kh36Nv59H4Y",
+  "title": "Master VWAP & MACD Strategy \u2013 191% Profit Backtest!",
+  "date": "2026-02-12",
+  "views": 4374,
+  "sec": 250,
+  "desc": "In this video, I\u2019ll break down how a VWAP MACD strategy actually works, how risk is managed, and how it performs using out-of-sample backtest data.\n\nStart Here: Build a Fully Automated Crypto Trading System with Freqtrade\n\ud83d\udc49 https://www.patreon.com/posts/start-here-with-116351367\n\n\u25ba This Strategy File: https://www.patreon.com/posts/150546277\n\nChapters\n0:00 Introduction\n0:20 VWAP - Volume Weighted Average Price\n1:02 MACD - Moving Average Convergence Divergence\n1:21 Strategy logic\n2:28 Optimization methodology\n3:08 Backtesting results\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\nFollow QuantTactics: \n===============================\n- Patreon:  https://www.patreon.com/QuantTactics\n- Medium: https://medium.com/@QuantTactics\n\n*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.",
+  "links": [
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/150546277",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=kh36Nv59H4Y&ei=bQ8Ea9LLLP-NssUP66yz8AQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453405&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=66CA95A7ED8A82D15BCFBC4651EFC4216DC21316.65FE8B61F8BBCFDB46984A2DA99AB29549AC86EB&key=yt8&kind=asr&lang=en"
+   }
+  ],
+  "page_bytes": 1485974
+ },
+ {
+  "id": "M1036x1Hobg",
+  "title": "DCA Martingale Trading Bot Explained (Risk Controls + Out-of-Sample Backtest)",
+  "date": "2026-01-31",
+  "views": 5648,
+  "sec": 215,
+  "desc": "Most people hear DCA Martingale and immediately assume it\u2019s reckless. This video explains why that assumption isn\u2019t always correct.\n\nIn this tutorial, I walk through a risk-controlled DCA strategy built with Freqtrade, explain how drawdown is capped using predefined rules, and compare out-of-sample performance vs buy & hold. The focus is on structure, risk limits, and execution \u2014 not prediction.\n\nStart Here: Build a Fully Automated Crypto Trading System with Freqtrade\n\ud83d\udc49 https://www.patreon.com/posts/start-here-with-116351367\n\nChapters\n0:00 Introduction\n0:16 What DCA means in trading\n0:28 Strategy logic\n1:06 Key parameters explained\n2:08 Optimization methodology\n2:34 Results vs buy and hold\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\n*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.",
+  "links": [
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=M1036x1Hobg&ei=bg8Ea680w871_A-I4abZDg&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453406&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=DDC227EA54AEFBB7185D500BCBF04F6F58F73E99.25D2CA9E1D5010837A2850EE98F8FA3AA2E21986&key=yt8&kind=asr&lang=en&variant=gemini"
+   }
+  ],
+  "page_bytes": 1500670
+ },
+ {
+  "id": "GpR1VOTEdHE",
+  "title": "Why This Supertrend Strategy Works When Others Fail",
+  "date": "2026-01-18",
+  "views": 2374,
+  "sec": 223,
+  "desc": "In this video, I\u2019ll walk you through a trend-following strategy that combines Supertrend, Momentum, and a Chop filter. I\u2019ll explain how the rules work together, how the strategy is tested using Freqtrade, and then walk through the backtesting results.\n\nStart Here: Build a Fully Automated Crypto Trading System with Freqtrade\n\ud83d\udc49 https://www.patreon.com/posts/start-here-with-116351367\n\n\u25ba This Strategy File: https://www.patreon.com/posts/148503596\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\nChapters\n00:00 - Introduction and Strategy Overview\n00:23 - Supertrend Indicator\n00:44 - Momentum Indicator\n00:58 - Chop Index Indicator\n01:16 - Supertrend Indicator Strategy\n02:30 - Backtesting \n03:22 - Download\n\nFollow QuantTactics: \n===============================\n- Patreon:  https://www.patreon.com/QuantTactics\n- Medium: https://medium.com/@QuantTactics\n\n*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.",
+  "links": [
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/148503596",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=GpR1VOTEdHE&ei=bw8Ea4kGzo-yxQ_m4rbADQ&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453407&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=145406422D78BAE41B80EECFCD3324DDEDBAB5FE.B37CE669D3A9A776769F7F455E4B1A0CAA896A91&key=yt8&kind=asr&lang=en"
+   }
+  ],
+  "page_bytes": 1501164
+ },
+ {
+  "id": "lxlti_EDD28",
+  "title": "The Most Powerful Freqtrade DCA Bot Strategy",
+  "date": "2026-01-05",
+  "views": 5933,
+  "sec": 421,
+  "desc": "#freqtrade #dca #strategy ''Freqtrade'' ''DCA'' ''Strategy\nThe Most Powerful Freqtrade DCA Bot Strategy\n\nStart Here: Build a Fully Automated Crypto Trading System with Freqtrade\n\ud83d\udc49 https://www.patreon.com/posts/start-here-with-116351367\n\n\u25ba This Strategy File: https://www.patreon.com/posts/147464104\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\nIn this video, I show you how an Freqtrade DCA bot uses an RSI strategy to profit from market pullbacks. You\u2019ll learn exactly how the F trade DCA bot with RSI strategy works step by step, including how it buys more as the price drops to lower the average entry price, allowing trades to close in profit even on a small rebound.\n\nThis strategy starts when the RSI drops below 30, triggering an initial long position with a 100 USDT base order size. The take-profit target is set to 5%, meaning the trade closes when the price moves 5% above the average entry price. If the price drops another 2%, the bot places a 200 USDT safety order. If the price drops further, for example another 4%, the bot adds 400 USDT, continuously adjusting the average entry price and moving the take-profit level closer to the market.\n\nThis RSI-based DCA trading strategy focuses on scaling into positions during pullbacks instead of trying to catch the perfect bottom. As long as the market rebounds slightly, the trade can exit at the predefined take profit percentage.\n\nYou\u2019ll see how this strategy behaves on the chart using the Freqtrade UI. When the RSI threshold is reached, the bot enters a trade, places safety orders as the price moves lower, and exits automatically once the price hits the take profit level. Some trades close immediately without safety orders, while others trigger multiple safety orders before exiting in profit.\n\nNext, we move into strategy optimization using Freqtrade, an open-source trading bot. This video uses a 30-minute time frame and splits historical data into in-sample data (3 years) for optimization and out-of-sample data (1 year) for unbiased backtesting under real market conditions.\n\n--------------------------------------------------------------------------------------------------------------------------- \nKey optimized parameters include:\n--------------------------------------------------------------------------------------------------------------------------- \nBase order size\nSafety order ratio\nPrice deviation initial\nMaximum safety orders\nSafety order volume scale\nSafety order step scale\nTake profit target percentage\nRSI condition\nRSI period\nRSI threshold\n\nWe use Freqtrade Hyperopt to find the best parameter combinations, followed by a full backtest using optimized settings.\n\nBacktesting results on large market cap cryptocurrencies show strong performance:\n\nSOL/USDT: 53% profit vs -34% buy and hold\nLTC/USDT: 50% profit vs -25% buy and hold\nDOGE/USDT: 54% profit vs -62% buy and hold\n\nThe equity curve shows smooth and consistent growth across multiple crypto pairs.\n\nIf you want access to the full strategy file and a complete beginner-friendly Freqtrade tutorial, check the link in the description. Don\u2019t forget to subscribe, turn on notifications, and share this video if you found it helpful.\n\n--------------------------------------------------------------------------------------------------------------------------- \nFollow QuantTactics: \n--------------------------------------------------------------------------------------------------------------------------- \n- Patreon:  https://www.patreon.com/QuantTactics\n- Medium: https://medium.com/@QuantTactics\n\n*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.\n\n--------------------------------------------------------------------------------------------------------------------------- \nLike share subscribe for more amazing updates on this channel \ud83d\ude0d\n---------------------------------------------------------------------------------------------------------------------------\n\n#renovation #budget #hacks ''Renovation'' ''Budget'' ''Hacks \n\nThanks for watching \ud83d\udc93!!",
+  "links": [
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/147464104",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=lxlti_EDD28&ei=cA8Ea6_iGaaM3LUPosHMkQk&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453408&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=11054D3A2E7586BF3375F2A12DCAEA53D302DACE.EDC0D2456258030E7499D69184A26068404B7098&key=yt8&kind=asr&lang=en"
+   }
+  ],
+  "page_bytes": 1484099
+ },
+ {
+  "id": "x34p8VNitkY",
+  "title": "ALMA + MACD Strategy: Why This Works Better (Real Backtest Results)",
+  "date": "2025-12-27",
+  "views": 2999,
+  "sec": 289,
+  "desc": "#alma #macd #strategy ''ALMA'' ''MACD'' ''Strategy\nALMA + MACD Strategy: Why This Works Better (Real Backtest Results)\n\nStart Here: Build a Fully Automated Crypto Trading System with Freqtrade\n\ud83d\udc49 https://www.patreon.com/posts/start-here-with-116351367\n\n\u25ba This Strategy File: https://www.patreon.com/posts/146764520\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\nIn this video, I reveal a powerful trading strategy that catches market trends far more effectively than a standard moving average. You\u2019ll learn how this strategy performs through detailed backtesting results, so you can see exactly how it works in real market conditions.\n\nThis strategy combines two powerful technical indicators: the ALMA (Arnaud Legoux Moving Average) and the MACD (Moving Average Convergence Divergence). The ALMA acts as the core entry signal, while the MACD provides momentum confirmation to avoid fake moves and low win-rate trades.\n\nThe Arnaud Legoux Moving Average (ALMA) is designed to balance smoothness and responsiveness, making it excellent for identifying the overall trend direction. In this video, I explain how to tune ALMA using its three key settings: length, sigma, and offset. You\u2019ll learn how a longer length filters out noise to reveal the big picture trend, while a shorter length reacts faster to recent price movements. I also explain how sigma affects focus and smoothness, and how offset controls timing and responsiveness to current prices.\n\nThe most reliable buy signals occur when price crosses above the ALMA line, signaling strong momentum and an underlying trend shift. However, trading ALMA alone can lead to fake breakouts. That\u2019s why we add MACD confirmation. The strategy requires the MACD line to cross above the signal line, confirming upward momentum before entering a trade.\n\nFor the exit strategy, we use the ATR (Average True Range) to manage risk. The stop loss is set at three times the ATR, and the take profit is set at 2.5 times the risk, creating a strong risk-to-reward ratio.\n\nTo validate the strategy, I run a full backtest on BCH futures using the 1-hour timeframe, with an 8-month optimization period and a 4-month out-of-sample test. The technical setup uses Freqtrade, an open-source Python trading bot, perfect for algorithmic and quantitative trading. A full Freqtrade course is linked in the description for those who want to learn how to use it.\n\nThe results speak for themselves. The strategy achieved a 155% total return, significantly outperforming the market\u2019s 52% return over the same period. The maximum drawdown stayed low at 13%, showing excellent risk control. During the out-of-sample test, the strategy continued to perform strongly, gaining around 50% and moving steadily higher.\n\nThe full trading code is available for supporters via the link below. If you\u2019re interested in algorithmic trading, crypto futures trading, trend-following strategies, or quantitative trading with Python, this video is for you.\n\nDon\u2019t forget to like, subscribe, and check out my other trading strategies for more profitable trading ideas. Thanks for watching, and I\u2019ll see you in the next video.\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\nChapters\n00:00 - Introduction and Strategy Overview\n00:29 - ALMA Indicator Basics\n02:12 - MACD for Momentum Confirmation\n02:39 - Entry and Exit Rules\n03:33 - Backtesting Methodology\n03:58 - Performance Results\n\nFollow QuantTactics: \n===============================\n- Patreon:  https://www.patreon.com/QuantTactics\n- Medium: https://medium.com/@QuantTactics\n\n\u26a0\ufe0f This content is for educational purposes only and does not constitute financial advice.",
+  "links": [
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/146764520",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=x34p8VNitkY&ei=cA8Ea4bHGMnu9fwPh_aogAw&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453408&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=BA12F52367BF091E301433DE7AA5EF972FF59C4F.3237572A10D893A042E11ECB8A6FFBD4180F04AA&key=yt8&kind=asr&lang=en"
+   }
+  ],
+  "page_bytes": 1510017
+ },
+ {
+  "id": "Ca_b0IHWoHc",
+  "title": "DCA + Martingale Crypto Bot Strategy (Full Tutorial)",
+  "date": "2025-12-14",
+  "views": 3454,
+  "sec": 613,
+  "desc": "#dca #martingale #strategy ''DCA'' ''Martingale'' ''Strategy\nDCA + Martingale Crypto Bot Strategy (Full Tutorial)\n\nStart Here: Build a Fully Automated Crypto Trading System with Freqtrade\n\ud83d\udc49 https://www.patreon.com/posts/start-here-with-116351367\n\n\u25ba This Strategy File: https://www.patreon.com/posts/145813091\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\nThis video explains an advanced Spot DCA strategy using a martingale-based DCA system for crypto trading. You\u2019ll learn how Dollar Cost Averaging (DCA) works to reduce entry timing risk by spreading capital across multiple entries instead of lump sum investing, helping traders lower their average entry price and benefit from market volatility.\n\nWe explore the Martingale system, its origins in probability and gambling theory, and how martingale trading strategies translate into real-world trading. You\u2019ll see how increasing position size during price drops can reduce average cost, making it easier to exit positions in profit without needing a full market reversal.\n\nThe strategy combines DCA and martingale into a structured crypto trading approach that uses technical entry signals, automated safety orders, and fixed profit targets to create a controlled and repeatable system. As price moves against the position, the system adapts by averaging down intelligently, improving trade recovery and profit potential while maintaining risk structure.\n\nThe video also demonstrates how this strategy can be optimized and tested using Freqtrade, an open-source crypto trading bot written in Python, with Hyperopt optimization, long-term backtesting, and historical data analysis. The performance is tested on Binance spot trading, including DOGE spot, showing consistent profitability, smooth equity growth, and strong resilience during market drawdowns.\n\nThis content is ideal for traders interested in DCA trading strategies, martingale trading, crypto bots, automated trading, algorithmic trading, spot trading strategies, Binance trading, Freqtrade bot, crypto risk management, systematic trading, and long-term crypto investment strategies.\n\nLearn how to turn a complex idea into a structured, repeatable crypto trading system using DCA + Martingale + automation + data-driven optimization for consistent performance over time.\n\nIf you found this helpful, like, subscribe, and follow for more crypto trading strategies, automated trading systems, and advanced DCA bot tutorials.\n\nFollow QuantTactics: \n===============================\n- Patreon:  https://www.patreon.com/QuantTactics\n- Medium: https://medium.com/@QuantTactics\n\n*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.",
+  "links": [
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/145813091",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=Ca_b0IHWoHc&ei=cA8Ea_PIHbfA77AP7ZuVsAQ&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453408&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=83EFBD0B6777AD36BCAF99707CEAB1D2D239982E.4012A78F489E2F15B9D1C0DA6D01CFE2C39ED343&key=yt8&kind=asr&lang=en"
+   }
+  ],
+  "page_bytes": 1519915
+ },
+ {
+  "id": "iCepWPa3it4",
+  "title": "This VWAP + DMI Algo Made 444% With Freqtrade (Full Strategy Reveal)",
+  "date": "2025-11-30",
+  "views": 8301,
+  "sec": 480,
+  "desc": "In this video, we\u2019re exploring the VWAP and DMI indicator combination. We\u2019ll walk through the whole process \u2014 explaining how the strategy works and running backtests to see how it performs.\n\nStart Here: Build a Fully Automated Crypto Trading System with Freqtrade\n\ud83d\udc49 https://www.patreon.com/posts/start-here-with-116351367\n\n\u25ba This Strategy File: https://www.patreon.com/posts/144722783\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\nFollow QuantTactics: \n===============================\n- Patreon:  https://www.patreon.com/QuantTactics\n- Medium: https://medium.com/@QuantTactics\n\n*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.",
+  "links": [
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/144722783",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=iCepWPa3it4&ei=cQ8Ea_q5Mtqeg8UPhti-8Ag&caps=asr&opi=112496729&exp=xpo,xwmhp,xpe&xoaf=5&xowf=1&xowatf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453409&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=11B837EF189C6981298094578BCAD8A9D33C2255.BD8DBD821A34CE86360181FDE1D2B5F7C5AEBCE4&key=yt8&kind=asr&lang=en"
+   }
+  ],
+  "page_bytes": 1473457
+ },
+ {
+  "id": "YN25SqCFspc",
+  "title": "Algo Trading Research Using Google Antigravity, Gemini 3, and Freqtrade",
+  "date": "2025-11-25",
+  "views": 12239,
+  "sec": 401,
+  "desc": "#antigravity #gemini3pro #algotrading ''Antigravity'' ''Gemini3pro'' ''Algotrading \nAlgo Trading Research Using Google Antigravity, Gemini 3, and Freqtrade\n\nIn this video, I\u2019m going to show a powerful way to run algo-trading research using Google\u2019s brand-new Antigravity IDE, the Gemini 3 Pro model, and Freqtrade.\n\nBuild a Fully Automated Crypto Trading System with Freqtrade: https://www.patreon.com/posts/start-here-with-116351367\nBuild an ETF Momentum Strategy with Python: https://www.patreon.com/posts/154078688\nGoogle Antigravity: https://antigravity.google\n\n--------------------------------------------------------------------------------------------------------------------------- \nFollow QuantTactics: \n--------------------------------------------------------------------------------------------------------------------------- \n- Patreon:  https://www.patreon.com/QuantTactics\n- Medium: https://medium.com/@QuantTactics\n\n\ud83d\udd14 Subscribe for more videos just like this \u2192 https://www.youtube.com/@QuantTactics?sub_confirmation=1 \n\n*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.\n\n--------------------------------------------------------------------------------------------------------------------------- \nLike share subscribe for more amazing updates on this channel \n---------------------------------------------------------------------------------------------------------------------------\n\n#renovation #budget #hacks ''Renovation'' ''Budget'' ''Hacks \n\nThanks for watching !!",
+  "links": [
+   "https://antigravity.google",
+   "https://medium.com/@QuantTactics",
+   "https://www.patreon.com/QuantTactics",
+   "https://www.patreon.com/posts/154078688",
+   "https://www.patreon.com/posts/start-here-with-116351367",
+   "https://www.youtube.com/@QuantTactics?sub_confirmation=1"
+  ],
+  "captions": [
+   {
+    "lang": "en",
+    "kind": "asr",
+    "url": "https://www.youtube.com/api/timedtext?v=YN25SqCFspc&ei=cg8Ea52xDdGRssUP2eXJmQM&caps=asr&opi=112496729&exp=xpe&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1795453410&sparams=ip,ipbits,expire,v,ei,caps,opi,exp,xoaf&signature=D75369E8C5EB14A94DEAC47868FB1D0491F131AA.7207B6DD0D4C3992ED4CAD531728213E6EFD72B7&key=yt8&kind=asr&lang=en"
+   }
+  ],
+  "page_bytes": 1441410
+ }
+]

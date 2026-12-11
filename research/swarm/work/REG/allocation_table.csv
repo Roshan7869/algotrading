@@ -1,0 +1,13 @@
+regime,h30,h90,n,n_sh,pf_sh,n_lo,pf_lo,verdict,strategies
+trend_up|low_vol|fund_pos,17,280,2,0,,2,0.0,UNTESTED (n<15),none with n>=5 & PF>1.5
+trend_up|high_vol|fund_pos,34,732,14,10,inf,4,0.0,UNTESTED (n<15),none with n>=5 & PF>1.5
+trend_up|low_vol|fund_neg,0,24,0,0,,0,,UNTESTED (n<15),none with n>=5 & PF>1.5
+trend_up|high_vol|fund_neg,0,93,0,0,,0,,UNTESTED (n<15),none with n>=5 & PF>1.5
+range|low_vol|fund_pos,382,1208,94,54,2.7448147863388916,40,0.09317180304571553,SHORT ON / LONG OFF,"BOS_FRVPVN_VWAP_CVD(7,1.9), BOS_FRVPVN_VWAP_VolConfirm(7,1.9), BOS_V1_ShortTop9_VolConfirm(6,3.1)"
+range|high_vol|fund_pos,331,1150,130,70,8.11156907136467,60,1.0549101689826985,SHORT ON / LONG OFF,"BOS_FRVPVN_VWAP_CVD(11,4.5), BOS_FRVPVN_VWAP_VolConfirm(11,4.5), BOS_FRVPVN_VWAP_VolConfirmCausal(12,5.3), BOS_FRVPVN_VWAP_VolConfirmCausalATR(19,2.0), BOS_FRVPVN_VWAP_VolConfirmCausalATRNoChase(16,1.7), BOS_FRVPVN_VWAP_VolConfirmCausalLev(12,5.3)"
+range|low_vol|fund_neg,17,281,2,0,,2,0.0,UNTESTED (n<15),none with n>=5 & PF>1.5
+range|high_vol|fund_neg,204,460,70,32,0.07046366592273862,38,0.06365670281500141,SHORTS SUSPEND / LONG OFF,none with n>=5 & PF>1.5
+trend_down|low_vol|fund_pos,372,702,163,134,1.1280842388500916,29,0.1321301828825634,SHORTS SUSPEND / LONG OFF,"PairsTradingStatArb(5,1.6)"
+trend_down|high_vol|fund_pos,445,749,128,101,11.152106420100344,27,0.1606116222757345,SHORT ON / LONG OFF,"BOS_FRVPVN_VWAP_CVD(7,3.4), BOS_FRVPVN_VWAP_VolConfirm(7,3.4), BOS_FRVPVN_VWAP_VolConfirmCausal(7,3.9), BOS_FRVPVN_VWAP_VolConfirmCausalLev(7,3.9), BOS_V1_ShortTop9_VolConfirm(9,inf), BOS_V2_Short_SL8(15,21.0)"
+trend_down|low_vol|fund_neg,68,304,25,21,13.872452605009217,4,1.1638007138945856,SHORT ON / LONG OFF,none with n>=5 & PF>1.5
+trend_down|high_vol|fund_neg,293,500,121,96,1.0879524977995068,25,0.18741400131917335,SHORTS SUSPEND / LONG OFF,"BOS_V4_4H_Validation(9,4.2)"

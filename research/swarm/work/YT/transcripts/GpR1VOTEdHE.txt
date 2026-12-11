@@ -1,0 +1,31 @@
+# Why This Supertrend Strategy Works When Others Fail
+# 2026-01-18 https://youtu.be/GpR1VOTEdHE
+
+DESCRIPTION:
+In this video, I’ll walk you through a trend-following strategy that combines Supertrend, Momentum, and a Chop filter. I’ll explain how the rules work together, how the strategy is tested using Freqtrade, and then walk through the backtesting results.
+
+Start Here: Build a Fully Automated Crypto Trading System with Freqtrade
+👉 https://www.patreon.com/posts/start-here-with-116351367
+
+► This Strategy File: https://www.patreon.com/posts/148503596
+
+🔔 Subscribe for more videos just like this → https://www.youtube.com/@QuantTactics?sub_confirmation=1 
+
+Chapters
+00:00 - Introduction and Strategy Overview
+00:23 - Supertrend Indicator
+00:44 - Momentum Indicator
+00:58 - Chop Index Indicator
+01:16 - Supertrend Indicator Strategy
+02:30 - Backtesting 
+03:22 - Download
+
+Follow QuantTactics: 
+===============================
+- Patreon:  https://www.patreon.com/QuantTactics
+- Medium: https://medium.com/@QuantTactics
+
+*This content is for educational purposes only. Trade responsibly, and never risk more than you can afford to lose. Always do your own research or consult a financial advisor before making any trading decisions.
+
+TRANSCRIPT:
+In this video, I'll walk you through a trend following strategy that combines super trend momentum and a chop filter. I'll explain how the rules work together, how the strategy is tested using Freck Trade, and then walk through the back testing results. This strategy is built around one simple idea. Only trade when the market is trending, strong, and clean. First, we use super trend to define market direction. Price above super trend implies we only look for longs. Price below super trend implies we only look for shorts. Super trend adapts to volatility which makes it very effective during strong moves but weak in choppy markets. That's why we add two filters. The momentum indicator tells us whether buyers or sellers are actually in control. Momentum above zero implies buying pressure. Momentum below zero implies selling pressure. And finally, we use the chop indicator to avoid sideways markets. If chop is high, the market is noisy and unreliable. For this strategy, we only trade when chop is below 50, meaning the market is trending. Now that we understand how each indicator works, let's walk through how we combine them to identify trade setups. First, we set the super trend indicator with a length of 11 and an ATR multiplier of four. A trade is taken only when all three conditions align. We then wait for the closing price to move above the super trend line. This tells us that bullish pressure is starting to take control. Second, we check the momentum indicator and make sure it is above zero. This confirms that the upward move has enough strength behind it and buyers are actively pushing the price higher. Third, we look at the chop indicator and confirm that it is below 50. This tells us the market is trending and not moving sideways, which helps us avoid lowquality setups. Once all three conditions are met, we open a long position on the next candle. Risk management is ATRbased. Stop-loss [snorts] at 2.5 time ATR. Take profit at a 2.5:1 reward to risk ratio. This means that once any candle closes above our target level, we immediately exit the trade and lock in the profits. Now that we've covered the strategy, let's take a look at the back testing results. We first tested this strategy on near perpetual futures using a 1-hour time frame over the past year. After optimization, the strategy delivered a total return of 287%. While a simple buy and hold approach during the same period resulted in a loss of 69%. The maximum draw down was 18% showing that risk was relatively well controlled. The strategy was optimized using 8 months of insample data and then validated on four months of outof sample data. I've also tested this strategy on other crypto pairs and you can see the results here. Everything in this video was built and tested using the Freck Trade trading bot. If you want to go deeper into the logic, adjust the parameters, or learn how to build and run your own trading bot from start to finish, the strategy file and a complete step-by-step FT trade tutorial are linked in the description. If this video helped you, make sure to subscribe and I'll see you in the next one.

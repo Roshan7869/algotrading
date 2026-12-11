@@ -1,0 +1,140 @@
+{
+ "bosv1_causal": {
+  "slip0bp_side": {
+   "pf": 1.09,
+   "mean_pp": 0.145,
+   "wins": 441,
+   "n": 729
+  },
+  "slip5bp_side": {
+   "pf": 1.027,
+   "mean_pp": 0.045,
+   "wins": 436,
+   "n": 729
+  },
+  "slip10bp_side": {
+   "pf": 0.967,
+   "mean_pp": -0.055,
+   "wins": 429,
+   "n": 729
+  },
+  "slip15bp_side": {
+   "pf": 0.91,
+   "mean_pp": -0.155,
+   "wins": 422,
+   "n": 729
+  },
+  "slip20bp_side": {
+   "pf": 0.856,
+   "mean_pp": -0.255,
+   "wins": 419,
+   "n": 729
+  }
+ },
+ "bosv1_causal_funding_paid_usdt_sum": 2.5,
+ "bosv1_causal_funding_paid_mean_pp_of_stake": 0.002,
+ "bosv1_causal_stack": {
+  "slip0bp_side": {
+   "pf": 1.156,
+   "mean_pp": 0.25,
+   "wins": 380,
+   "n": 618
+  },
+  "slip5bp_side": {
+   "pf": 1.091,
+   "mean_pp": 0.15,
+   "wins": 377,
+   "n": 618
+  },
+  "slip10bp_side": {
+   "pf": 1.03,
+   "mean_pp": 0.05,
+   "wins": 374,
+   "n": 618
+  },
+  "slip15bp_side": {
+   "pf": 0.971,
+   "mean_pp": -0.05,
+   "wins": 369,
+   "n": 618
+  },
+  "slip20bp_side": {
+   "pf": 0.914,
+   "mean_pp": -0.15,
+   "wins": 367,
+   "n": 618
+  }
+ },
+ "bosv1_causal_stack_funding_paid_usdt_sum": 2.77,
+ "bosv1_causal_stack_funding_paid_mean_pp_of_stake": 0.002,
+ "random_short": {
+  "slip0bp_side": {
+   "pf": 1.077,
+   "mean_pp": 0.254,
+   "wins": 233,
+   "n": 392
+  },
+  "slip5bp_side": {
+   "pf": 1.046,
+   "mean_pp": 0.154,
+   "wins": 233,
+   "n": 392
+  },
+  "slip10bp_side": {
+   "pf": 1.016,
+   "mean_pp": 0.054,
+   "wins": 233,
+   "n": 392
+  },
+  "slip15bp_side": {
+   "pf": 0.986,
+   "mean_pp": -0.046,
+   "wins": 233,
+   "n": 392
+  },
+  "slip20bp_side": {
+   "pf": 0.958,
+   "mean_pp": -0.146,
+   "wins": 233,
+   "n": 392
+  }
+ },
+ "random_short_funding_paid_usdt_sum": 8.53,
+ "random_short_funding_paid_mean_pp_of_stake": 0.011,
+ "frvpc_stack": {
+  "slip0bp_side": {
+   "pf": 1.105,
+   "mean_pp": 0.19,
+   "wins": 246,
+   "n": 438
+  },
+  "slip5bp_side": {
+   "pf": 1.049,
+   "mean_pp": 0.09,
+   "wins": 244,
+   "n": 438
+  },
+  "slip10bp_side": {
+   "pf": 0.994,
+   "mean_pp": -0.01,
+   "wins": 240,
+   "n": 438
+  },
+  "slip15bp_side": {
+   "pf": 0.943,
+   "mean_pp": -0.11,
+   "wins": 237,
+   "n": 438
+  },
+  "slip20bp_side": {
+   "pf": 0.894,
+   "mean_pp": -0.21,
+   "wins": 234,
+   "n": 438
+  }
+ },
+ "frvpc_stack_funding_paid_usdt_sum": 2.85,
+ "frvpc_stack_funding_paid_mean_pp_of_stake": 0.003,
+ "stack_monthly_sharpe_slip0": 0.88,
+ "stack_monthly_sharpe_slip10": 0.18
+}

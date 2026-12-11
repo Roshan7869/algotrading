@@ -1,0 +1,22 @@
+# I Tested Smart Money Concepts for 6 Years… It Returned 4,900%
+# 2026-06-02 https://youtu.be/LOOw2DQ0gpY
+
+DESCRIPTION:
+I backtested Smart Money Concepts Break of Structure (BOS) across 8 crypto pairs and 6 years of data using Python and Freqtrade — and the results were not what I expected. I tested 8 different timeframes, from 15 minutes to 12 hours, to find out which one actually works and which one wipes your account.
+
+Freqtrade Tutorials: https://www.patreon.com/posts/start-here-with-116351367
+Strategy File: https://www.patreon.com/posts/i-backtested-bos-159802425
+Build an ETF Momentum Strategy with Python: https://www.patreon.com/collection/2076652
+
+🔔 Subscribe for more quant trading content
+https://www.youtube.com/@QuantTactics?sub_confirmation=1
+
+──────────────────────────────
+⚠️ DISCLAIMER
+──────────────────────────────
+This content is for educational purposes only and does not constitute financial advice. Trading involves risk, and past performance does not guarantee future results. Always do your own research and consider consulting a qualified financial professional before making investment decisions.
+
+#SmartMoneyConcepts #BreakOfStructure #Freqtrade
+
+TRANSCRIPT:
+Smart money concepts is built around a lot of signals, but at the core of all of it is one thing, market structure. I took just that signal, coded it into a strategy, and tested it across eight crypto pairs and six years of data. Same strategy. I only changed the time frame. The difference was 4,900% versus -81%. Here's what the data showed. Break of structure is one of the core ideas in smart money concepts. Markets move in a sequence of swing highs and swing lows. When price closes above a previous swing high, the structure is confirming bullish. That's a BOS, break of structure. The opposite is a change of character, or CHOCH. When price closes below a swing low in an uptrend, that's the structure breaking. This strategy is built entirely on those two events. The entry rule is simple. When a bullish BOS fires, we don't enter immediately. That first BOS establishes the structure. We wait for the next BOS, the second one, to actually enter. That confirms the structure is holding, not just a single spike. We also only trade when price is above the 200 period EMA. That filters out trades against the longer-term trend. Stop loss set at two times ATR below entry price. If price drops through that level before the exit signal fires, we close immediately. Exit. When price closes below a swing low, a change of character, we're out. That's the full strategy. To test this, I used Freqtrade for backtesting. Exchange, Binance spot. Pairs, BTC, ETH, SOL, and five others. All large-cap, high-liquidity assets. Time range, May 2020 to March 2026. Max open trades, eight. And I tested eight different time frames, 15 minutes all the way up to 12 hours. Let's go through them. The 15-minute chart, -81% 14,000 trades in 6 years. The signal fires constantly and noise eats everything. This time frame doesn't work. 30 minutes, +225% drawdown hits 52% still too noisy. 1 hour, 1,380% sharp 1.22 drawdown 23%. Starting to look real. 2 hours, 2,847% sharp 1.20 drawdown under 16%. Now the 4-hour chart, 4,968% total profit. $1,000 became $50,000. 825 trades across 6 years, about one every 2 and 1/2 days. Win rate 36% sharp 0.82. The market returned 1,656% over the same period. This strategy returned three times that. Going higher, 6 hours, 3,662% 8 hours, 3,977% both solid but lower than 4 hours. 12 hours, 1,647% signals are too slow. By the time you enter, you've already missed a portion of the move. Too fast is noisy, too slow is delayed. The 4-hour chart sits right in the middle. If you want to test this strategy on your own and optimize it, the full strategy code is in the description below. Before going live, I'd recommend at least 2 months of paper trading to make sure it behaves as expected on your setup. I also have a full freq trade course linked below. It covers everything from backtesting to deploying on a VPS running 24 hours automatically. If you want to see more strategy backtests like this, subscribe. And if this saved you time or gave you something to work with, hit the like button. It helps the algorithm find the right audience for this content. I'll see you in the next one.

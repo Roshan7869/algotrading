@@ -299,9 +299,10 @@ class HMMRegimeDetector:
                 data = pickle.load(f)
 
         self.model = data["model"]
-        self.feature_means = np.array(data["means"])
-        self.feature_stds = np.array(data["stds"])
-        self.regime_labels = data["labels"]
+        # Accept both schemas: save() writes means/stds/labels; older pickles use feature_* keys.
+        self.feature_means = np.array(data["means"] if "means" in data else data["feature_means"])
+        self.feature_stds = np.array(data["stds"] if "stds" in data else data["feature_stds"])
+        self.regime_labels = data["labels"] if "labels" in data else data["regime_labels"]
         self.n_states = data.get("n_states", 4)
         self._trained = True
         return self

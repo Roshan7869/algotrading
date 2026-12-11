@@ -1,0 +1,18 @@
+hermes: a source update could not be finished automatically (6 attempts); run `hermes update` from a shell to finish it
+Track B is complete. Final summary:
+
+**Delivered** — `research/validation/` package (7 modules + loader) and `research/validation/tests/` (29 pytest tests), all writes confined to the brief's allowed paths. Simulation only: no strategies run, no git commands, no network.
+
+**Test result (executed)** — `cd ~/Downloads/Algotrading && .venv/bin/python -m pytest research/validation/tests -q` → `29 passed, 2 warnings in 118.72s` (warnings are the repo's own pyproject asyncio options, not this package).
+
+**Real-export smoke (executed)** — `backtest-result-2026-11-23_00-12-05.zip` (BOS_FRVP_LVN_VWAP_VolConfirmCausal @12x, 2026-02-01→05-17): 570 trades, PF 1.0528 (matches the zip's own field), win rate 0.3842, maxDD 0.5797; stationary-bootstrap 95% CI on PF (0.8482, 1.3036) — brackets 1.0, so this export is not distinguishable from break-even at 12x. CPCV N=6,k=2: 15 splits, φ=5, mean test size 190. Matched-random null (R=100, k=2·ATR14): expectancy p95 0.000329. Gate on these inputs: FAIL on net PF and drawdown, PASS on beats-null and sample/pairs, three criteria NOT_EVALUATED (3x/6x exports, PBO/DSR, V0 reference not on disk).
+
+**Bugs found and fixed** (all pre-final-run): PBO sign convention was inverted (caught by the planted-drift test returning 1.0); null short-side ratio inverted; `Series.asi8` misuse in cpcv.
+
+**Test deviations from the brief's literal text** (documented in REPORT.md, none silently weakened): PBO band and planted-drift tests needed statistically valid constructions — single-draw PBO has std ~0.17 (measured over 30 seeds), and the naive "strong drift" (μ=0.001) wasn't actually strong enough to top 49 noise variants; the null test needed continuous sub-grid bars (jump bars make fill-at-stop fill at untraded prices, adding a measured +0.0006 bias) and K independent paths for a valid SE.
+
+**Known limitations** (in REPORT.md): trade-ordered drawdown is a lower bound on account drawdown; bar-granular stop fills are an idealization; null omits funding/concurrency; CPCV needs the bar grid restricted to the split window; PSR/DSR are non-annualized.
+
+Report: `/home/roshan/Downloads/Algotrading/research/validation/REPORT.md`
+
+session_id: 20261123_093744_9f5b2d

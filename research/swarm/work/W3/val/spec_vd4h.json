@@ -1,0 +1,31 @@
+{
+  "name": "YTBT_VD_4H",
+  "strategy_class": "YTBT_VD_4H",
+  "config": "research/swarm/work/W2A/config_oos.json",
+  "strategy_path": "research/swarm/work/YTBT/strategies",
+  "timerange": "20250201-20261023",
+  "window_start": "2025-02-01T00:00:00Z",
+  "window_end": "2026-10-23T00:00:00Z",
+  "eval_start": "2025-02-01T00:00:00Z",
+  "tuning_window": null,
+  "candidate_zip": "research/swarm/work/YTBT/runs/YTBT_VD_4H/*.zip",
+  "baseline_rs": {"zip_glob": "research/swarm/work/W3/val/runs/W3VAL_VD4H_RS/*.zip"},
+  "baseline_rd": {"zip_glob": "research/swarm/work/W3/val/runs/W3VAL_VD4H_RD/*.zip"},
+  "family": {
+    "regex": "^YTBT_(ST|VD|DC|AO|MB)_[14]H$",
+    "jsonls": ["research/swarm/work/YTBT/results.jsonl"]
+  },
+  "variant_zips": [
+    "research/swarm/work/YTBT/runs/YTBT_ST_1H/*.zip",
+    "research/swarm/work/YTBT/runs/YTBT_ST_4H/*.zip",
+    "research/swarm/work/YTBT/runs/YTBT_VD_1H/*.zip",
+    "research/swarm/work/YTBT/runs/YTBT_VD_4H/*.zip",
+    "research/swarm/work/YTBT/runs/YTBT_DC_1H/*.zip",
+    "research/swarm/work/YTBT/runs/YTBT_DC_4H/*.zip",
+    "research/swarm/work/YTBT/runs/YTBT_AO_1H/*.zip",
+    "research/swarm/work/YTBT/runs/YTBT_AO_4H/*.zip",
+    "research/swarm/work/YTBT/runs/YTBT_MB_1H/*.zip",
+    "research/swarm/work/YTBT/runs/YTBT_MB_4H/*.zip"
+  ],
+  "block_type": "month"
+}

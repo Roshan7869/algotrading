@@ -1,0 +1,4 @@
+variant,levels,pf_median,pf_max_dev_from_median_pct,pf_range_over_median_pct,trades_median,trades_max_dev_from_median_pct,trades_range_over_median_pct,win_rate_median,win_rate_max_dev_from_median_pct,win_rate_range_over_median_pct,source
+V0,"3,6,12",1.0894,1.72,2.1,755.0,38.01,75.1,42.52,12.56,21.66,research/trackA/invariance.csv
+V1,"3,6,12",1.0096,5.72,10.2,542.0,0.0,0.0,44.46,0.0,0.0,research/trackA/invariance.csv
+V2,"3,6,12",1.0804,7.11,11.31,457.0,0.0,0.0,45.08,0.0,0.0,research/trackA/invariance.csv

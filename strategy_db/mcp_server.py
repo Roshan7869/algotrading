@@ -343,9 +343,9 @@ async def call_tool(name: str, arguments: dict) -> list[TextContent]:
             pair_raw = arguments.get("pair", "BTC/USDT")
             timeframe = arguments.get("timeframe", "1h")
 
-            # Normalize pair format: BTC/USDT -> BTC_USDT_USDT
-            pair_normalized = pair_raw.replace("/", "_")
-            if not pair_normalized.endswith("_USDT"):
+            # Normalize pair format: BTC/USDT, BTC/USDT:USDT, BTC_USDT -> BTC_USDT_USDT (futures file name)
+            pair_normalized = pair_raw.replace(":", "_").replace("/", "_")
+            if not pair_normalized.endswith("_USDT_USDT"):
                 pair_normalized = pair_normalized + "_USDT"
 
             # Build feather file path

@@ -1,0 +1,16 @@
+strategy,n_all,pf_all,pr_all,n_policy,pf_policy,pr_policy,wr_policy
+BOS_FRVP_LVN_VWAP_VolConfirmCausalLev_L,54,1.23,0.182,29,3.88,0.591,0.759
+BOS_FRVP_LVN_VWAP_VolConfirmCausal_L,54,1.23,0.182,29,3.88,0.591,0.759
+BOS_V1_ShortTop9_VolConfirm_L,47,2.13,0.479,35,4.32,0.582,0.8
+BOS_V5_Hyperopt_VolConfirm_L,62,1.34,0.261,35,4.32,0.582,0.8
+BOS_FRVP_LVN_VWAP_CVD_L,52,1.29,0.221,28,3.64,0.542,0.75
+BOS_FRVP_LVN_VWAP_VolConfirm_L,52,1.29,0.221,28,3.64,0.542,0.75
+BOS_V5_Hyperopt_L,73,1.31,0.281,36,4.0,0.531,0.806
+BOS_V2_Short_SL8_L,55,2.51,0.645,36,4.0,0.531,0.806
+BOS_FRVP_LVN_VWAP_VolConfirmCausalATR_L,90,1.01,0.011,51,1.9,0.331,0.49
+BOS_V4_4H_Validation_L,31,1.47,0.238,12,8.03,0.267,0.833
+BOS_FRVP_LVN_VWAP_VolConfirmCausalATRNoChase_L,78,0.84,-0.128,41,1.64,0.183,0.488
+PairsTradingStatArb_L,17,1.29,0.097,9,2.32,0.078,0.556
+AroonMomentumEngine_V2_L,82,0.42,-0.725,0,,0.0,
+EmaTrendFollowing_L,1,0.0,-0.061,0,,0.0,
+VectorStrategy_P3E_KEY_LEVEL_BOOSTCausal_L,1,inf,0.011,0,,0.0,

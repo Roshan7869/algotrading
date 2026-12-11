@@ -131,21 +131,31 @@ class BOS_FRVP_LVN_VWAP(IStrategy):
             if lows[i] == np.min(window_l):
                 is_sl[i] = True
 
-        df["is_swing_high"] = is_sh.astype(int)
-        df["is_swing_low"] = is_sl.astype(int)
+        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
+        conf_sh = np.zeros(n, dtype=int)
+        conf_sl = np.zeros(n, dtype=int)
+        for i in range(half, n - half):
+            conf_sh[i + half] = int(is_sh[i])
+            conf_sl[i + half] = int(is_sl[i])
+        df["is_swing_high"] = conf_sh
+        df["is_swing_low"] = conf_sl
 
         # Forward-fill last swing levels
         last_sh = np.full(n, np.nan)
         last_sl = np.full(n, np.nan)
         sh_val = np.nan
         sl_val = np.nan
-        for i in range(n):
-            if is_sh[i]:
-                sh_val = highs[i]
-            if is_sl[i]:
-                sl_val = lows[i]
-            last_sh[i] = sh_val
-            last_sl[i] = sl_val
+        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
+        # at bar t only pivots with j = t - half (and j >= half) may be read.
+        for t in range(n):
+            j = t - half
+            if j >= half:
+                if is_sh[j]:
+                    sh_val = highs[j]
+                if is_sl[j]:
+                    sl_val = lows[j]
+            last_sh[t] = sh_val
+            last_sl[t] = sl_val
 
         df["last_swing_high"] = last_sh
         df["last_swing_low"] = last_sl

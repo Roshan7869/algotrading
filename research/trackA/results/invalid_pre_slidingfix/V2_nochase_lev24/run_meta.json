@@ -1,0 +1,11 @@
+{
+ "tag": "V2_nochase_lev24",
+ "strategy": "BOS_FRVP_LVN_VWAP_VolConfirmCausalATRNoChase",
+ "atr_k": 2.0,
+ "sweep_lev": 24.0,
+ "timerange": "20251104-20260517",
+ "backtest_start": "2025-11-04 00:00:00",
+ "backtest_end": "2026-05-17 00:00:00",
+ "total_trades": 272,
+ "trades_json": "/home/roshan/Downloads/Algotrading/research/trackA/results/runs/V2_nochase_lev24/trades.json"
+}

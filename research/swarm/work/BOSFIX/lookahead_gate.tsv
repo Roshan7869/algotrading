@@ -1,0 +1,16 @@
+BOS_V1_ShortTop9	bos_v1_short_top9.py	No		0	200.4
+BOS_V2_Short_SL4	bos_v2_sl_optimizer.py	No		0	210.7
+BOS_V2_Short_SL6	bos_v2_sl_optimizer.py	No		0	196.3
+BOS_V2_Short_SL8	bos_v2_sl_optimizer.py	No		0	221.9
+BOS_V3_LateTrailMerge	bos_v3_late_trail_merge.py	No		0	154.6
+BOS_V4_4H_Validation	bos_v4_4h_validation.py	No		0	323.4
+BOS_V5_Hyperopt	bos_v5_hyperopt.py	No		0	388.1
+BOS_FRVP_LVN_VWAP_Short_VolConfirm	bos_frvp_lvn_vwap_short_vol_confirm.py	No		0	188.5
+BOS_FRVP_LVN_VWAP_VolConfirm	bos_frvp_lvn_vwap_vol_confirm.py	No		0	218.0
+BOS_FRVP_LVN_VWAP_CVD	bos_frvp_lvn_vwap_cvd_confirm.py	No		0	244.4
+BOS_V1_ShortTop9_VolConfirm	bos_v1_short_top9_vol_confirm.py	No		0	203.1
+BOS_V5_Hyperopt_VolConfirm	bos_v5_hyperopt_vol_confirm.py	No		0	324.9
+BOS_FRVP_LVN_VWAP_VolConfirmCausal	bos_frvp_lvn_vwap_vol_confirm_causal.py	No		0	340.8
+BOS_FRVP_LVN_VWAP_VolConfirmCausalATR	bos_frvp_lvn_vwap_vol_confirm_causal_atrstop.py	No		0	634.1
+BOS_FRVP_LVN_VWAP_VolConfirmCausalATRNoChase	bos_frvp_lvn_vwap_vol_confirm_causal_atrstop.py	No		0	669.9
+BOS_FRVP_LVN_VWAP_VolConfirmCausalLev	bos_frvp_lvn_vwap_vol_confirm_causal_atrstop.py	No		0	499.6

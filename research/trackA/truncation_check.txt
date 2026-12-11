@@ -1,0 +1,3 @@
+ATR: bars_checked=25 mismatching_values=0
+NoChase: bars_checked=25 mismatching_values=0
+stop_helpers: checks=25 mismatches=0

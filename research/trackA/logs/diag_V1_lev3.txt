@@ -1,0 +1,51 @@
+V1_atr_lev3 stop exits: 195
+                            n       med      mean       p10       p90
+reason             armed                                             
+stop_loss          False  146  1.999537  2.308221  1.351303  3.633036
+                   True    22  5.164180  4.926837  3.134261  6.220585
+trailing_stop_loss True    27  1.998924  1.999136  1.996810  2.000000
+
+n within 2% of k: 70 / 195
+
+worst 8 ratios:
+         pair  short    reason  armed    ratio  move_atr  stop_abs     open     exit  initial_stop  stop_ratio_at_exit
+SOL/USDT:USDT   True stop_loss   True 8.375921  2.579853  128.4300 125.0600 128.4300      137.5600           -0.081013
+SUI/USDT:USDT  False stop_loss   True 6.257911  2.414557    0.9102   0.9449   0.9102        0.8505           -0.110306
+XRP/USDT:USDT   True stop_loss   True 6.225217  2.102021    1.3633   1.3327   1.3633        1.4659           -0.068947
+SOL/USDT:USDT  False stop_loss   True 6.178903  2.197468  122.8700 126.2400 122.8700      113.6200           -0.080255
+XRP/USDT:USDT   True stop_loss   True 5.982507  4.198251    1.6333   1.6027   1.6333        1.7629           -0.057332
+SUI/USDT:USDT  False stop_loss   True 5.953637  2.070344    1.4175   1.4522   1.4175        1.3070           -0.071773
+SUI/USDT:USDT   True stop_loss   True 5.888087  2.965102    0.9205   0.8858   0.9205        0.9743           -0.117666
+SUI/USDT:USDT   True stop_loss   True 5.725629  4.157521    1.4568   1.4221   1.4568        1.5643           -0.073292
+
+lowest 8 ratios (non-armed stop_loss):
+         pair  short    reason  armed    ratio  move_atr  stop_abs   open   exit  initial_stop  stop_ratio_at_exit
+XRP/USDT:USDT  False stop_loss  False 0.780612  1.477041    2.2144 2.2450 2.2144        2.0205           -0.040929
+XRP/USDT:USDT   True stop_loss  False 0.879491  0.784644    1.6066 1.5760 1.6066        1.7336           -0.058303
+SUI/USDT:USDT   True stop_loss  False 0.967151  0.629902    1.8415 1.8068 1.8415        1.9874           -0.057687
+XRP/USDT:USDT   True stop_loss  False 1.038545 -0.631273    2.1561 2.1255 2.1561        2.3380           -0.043230
+SUI/USDT:USDT   True stop_loss  False 1.044731 -0.162581    1.7918 1.7571 1.7918        1.9328           -0.059319
+SUI/USDT:USDT  False stop_loss  False 1.058849 -0.018309    1.8466 1.8813 1.8466        1.6932           -0.055402
+XRP/USDT:USDT  False stop_loss  False 1.088138 -0.273813    1.8451 1.8757 1.8451        1.6882           -0.048987
+XRP/USDT:USDT   True stop_loss  False 1.093415  0.836141    1.8358 1.8052 1.8358        1.9857           -0.050901
+
+armed but stop_loss, 8 rows:
+         pair  short    reason  armed    ratio  move_atr  stop_abs     open     exit  initial_stop  stop_ratio_at_exit
+SUI/USDT:USDT   True stop_loss   True 3.042719  1.527908    1.5361   1.5014   1.5361        1.6515           -0.069421
+SUI/USDT:USDT   True stop_loss   True 5.725629  4.157521    1.4568   1.4221   1.4568        1.5643           -0.073292
+XRP/USDT:USDT  False stop_loss   True 3.996581  1.555556    1.8979   1.9285   1.8979        1.7357           -0.047646
+SUI/USDT:USDT  False stop_loss   True 5.953637  2.070344    1.4175   1.4522   1.4175        1.3070           -0.071773
+SOL/USDT:USDT   True stop_loss   True 8.375921  2.579853  128.4300 125.0600 128.4300      137.5600           -0.081013
+SUI/USDT:USDT  False stop_loss   True 3.523077  1.743590    1.6717   1.7064   1.6717        1.5358           -0.061081
+SUI/USDT:USDT  False stop_loss   True 2.316351  1.530649    1.8435   1.8782   1.8435        1.6904           -0.055494
+SUI/USDT:USDT   True stop_loss   True 3.091059  1.758640    1.8374   1.8027   1.8374        1.9829           -0.057818
+
+stop_ratio_at_exit distribution (leveraged, as freqtrade reported):
+count    195.000000
+mean      -0.077148
+std        0.029682
+min       -0.277379
+25%       -0.094852
+50%       -0.070486
+75%       -0.057615
+max       -0.033184

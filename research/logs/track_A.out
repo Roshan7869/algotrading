@@ -1,0 +1,11 @@
+hermes: a source update could not be finished automatically (6 attempts); run `hermes update` from a shell to finish it
+Those are the completion notices for jobs already reconciled — no action needed.
+
+- proc_e2be62aadeb2: the first truncation attempt that failed on `IStrategy.__init__` missing `config`; fixed by constructing classes with a config dict, and it is not a result file.
+- proc_cca702527b02 / proc_41b4dab56056: the pre-fix and post-fix truncation runs. The post-fix output is the one in research/trackA/truncation_check.txt (25 bars, 0 mismatching values for ATR and NoChase, stop helpers 25/25).
+- proc_184eba625727 / proc_820e3a851381: stage 1 and stage 2 (pre-fix V1/V2 runs, quarantined in results/invalid_pre_slidingfix/) plus the two V0 rows still in the table.
+- proc_e89bce608573: the debug run that exposed the sliding-window cache bug (constant `atr=1.6885714` for 2,601 calls, `best=None` in 4,571 of 9,023).
+
+Track A stays finished: 12 rows in research/trackA/invariance.csv, report at research/trackA/REPORT.md.
+
+session_id: 20261123_093744_725627

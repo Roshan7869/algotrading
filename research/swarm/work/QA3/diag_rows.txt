@@ -1,0 +1,32 @@
+
+== SOL/USDT:USDT  dtypes long=float64 el=float64 es=float64
+                         date  enter_long  enter_short  exit_long  exit_short    enter_tag   bb_pctb        rsi
+118 2026-10-20 14:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.618280  73.858189
+143 2026-10-21 15:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.315565  69.700693
+147 2026-10-21 19:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  0.865118  64.235772
+645 2026-11-11 13:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.291502  57.197149
+799 2026-11-17 23:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.279493  69.391529
+
+== XRP/USDT:USDT  dtypes long=float64 el=float64 es=float64
+                         date  enter_long  enter_short  exit_long  exit_short    enter_tag   bb_pctb        rsi
+118 2026-10-20 14:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.753197  77.692874
+142 2026-10-21 14:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.275477  81.339951
+292 2026-10-27 20:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  0.800832  62.283547
+304 2026-10-28 08:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  0.696805  60.641479
+316 2026-10-28 20:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  0.659010  57.995718
+452 2026-11-03 12:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.593732  76.563707
+474 2026-11-04 10:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  0.894340  64.907641
+478 2026-11-04 14:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.282584  70.768411
+492 2026-11-05 04:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  0.625970  59.444575
+647 2026-11-11 15:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.500503  56.175521
+787 2026-11-17 11:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.363948  58.643519
+
+== SUI/USDT:USDT  dtypes long=float64 el=float64 es=float64
+                         date  enter_long  enter_short  exit_long  exit_short    enter_tag   bb_pctb        rsi
+117 2026-10-20 13:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.361582  63.793411
+143 2026-10-21 15:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.315393  66.240715
+304 2026-10-28 08:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  0.826241  64.401237
+452 2026-11-03 12:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.332101  65.386556
+476 2026-11-04 12:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  0.609037  54.658993
+787 2026-11-17 11:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.446361  59.176743
+905 2026-11-22 09:00:00+00:00         1.0          NaN        1.0         NaN  vector_long  1.280549  63.362608

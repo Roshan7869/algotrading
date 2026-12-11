@@ -1,0 +1,8 @@
+dar_doi|https://dx.doi.org/10.2139/ssrn.5576424
+condarb_doi|https://dx.doi.org/10.2139/ssrn.7520320
+template_doi|https://dx.doi.org/10.2139/ssrn.6185958
+caokou_ssrn|https://dx.doi.org/10.2139/ssrn.4442193
+haghani_doi|https://dx.doi.org/10.2139/ssrn.7059779
+hansen_doi|https://doi.org/10.1198/073500105000000063
+harvey_liu_eval|https://people.duke.edu/~charvey/Research/Published_Papers/P116_Evaluating_trading_strategies.pdf
+fan_carry|https://dx.doi.org/10.2139/ssrn.4666425

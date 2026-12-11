@@ -1,0 +1,23 @@
+n = 75  pair = SUI/USDT:USDT  origins 2025-04-01 00:00:00 -> 2025-05-08 00:00:00
+
+== 4h horizon ==  realized |ret| mean 0.0203, sd 0.0274
+  Kronos  hit%:  46.7  CI[36.0, 57.3]
+  mom4   hit%:  44.0  CI[33.3, 54.7]
+  Kronos  spearman: -0.035  CI[-0.267, +0.192]
+  mom4   spearman: -0.080  CI[-0.335, +0.171]
+  Kronos hit% when mom24>0 (n=26): 34.6
+  mom24 hit% when mom24>0: 53.8
+
+== 24h horizon ==  realized |ret| mean 0.0540, sd 0.0729
+  Kronos  hit%:  49.3  CI[38.7, 61.3]
+  mom24   hit%:  50.7  CI[38.7, 61.3]
+  Kronos  spearman: +0.077  CI[-0.178, +0.322]
+  mom24   spearman: -0.053  CI[-0.291, +0.194]
+  Kronos hit% when mom24>0 (n=43): 41.9
+  mom24 hit% when mom24>0: 58.1
+
+== gate switch test (April-May 2025 SUI bull leg) ==
+  pred24>0 share: 0.35   real24>0 share: 0.59
+  blocked share (pred24>+1%): 0.31
+  mean real24 when blocked: +0.0107
+  mean real24 when not blocked: +0.0191

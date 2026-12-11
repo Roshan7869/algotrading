@@ -1,0 +1,865 @@
+--- a/strategies/_archived/bos_frvp_lvn_vwap.py
++++ b/strategies/_archived/bos_frvp_lvn_vwap.py
+@@ -131,21 +131,31 @@
+             if lows[i] == np.min(window_l):
+                 is_sl[i] = True
+ 
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         # Forward-fill last swing levels
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = np.nan
+         sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]:
+-                sh_val = highs[i]
+-            if is_sl[i]:
+-                sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]:
++                    sh_val = highs[j]
++                if is_sl[j]:
++                    sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/_archived/bos_frvp_lvn_vwap_short.py
++++ b/strategies/_archived/bos_frvp_lvn_vwap_short.py
+@@ -108,17 +108,27 @@
+             if lows[i] == np.min(lows[i - half:i + half + 1]):
+                 is_sl[i] = True
+ 
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+ 
+--- a/strategies/_archived/bos_v1_short_top9.py
++++ b/strategies/_archived/bos_v1_short_top9.py
+@@ -92,17 +92,27 @@
+                 is_sh[i] = True
+             if lows[i] == np.min(lows[i - half:i + half + 1]):
+                 is_sl[i] = True
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+ 
+--- a/strategies/_archived/bos_v2_sl_optimizer.py
++++ b/strategies/_archived/bos_v2_sl_optimizer.py
+@@ -67,11 +67,15 @@
+     last_sh = np.full(n, np.nan)
+     last_sl = np.full(n, np.nan)
+     sh_val = sl_val = np.nan
+-    for i in range(n):
+-        if is_sh[i]: sh_val = highs[i]
+-        if is_sl[i]: sl_val = lows[i]
+-        last_sh[i] = sh_val
+-        last_sl[i] = sl_val
++    # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++    # at bar t only pivots with j = t - half (and j >= half) may be read.
++    for t in range(n):
++        j = t - half
++        if j >= half:
++            if is_sh[j]: sh_val = highs[j]
++            if is_sl[j]: sl_val = lows[j]
++        last_sh[t] = sh_val
++        last_sl[t] = sl_val
+     df["last_swing_high"] = last_sh
+     df["last_swing_low"] = last_sl
+     bullish_bos = ((df["close"] > pd.Series(last_sh).shift(1)) & pd.Series(last_sh).shift(1).notna()).astype(int)
+--- a/strategies/_archived/bos_v3_late_trail_merge.py
++++ b/strategies/_archived/bos_v3_late_trail_merge.py
+@@ -105,11 +105,15 @@
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/_archived/bos_v4_4h_validation.py
++++ b/strategies/_archived/bos_v4_4h_validation.py
+@@ -104,11 +104,15 @@
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/_archived/bos_v4_short_strict.py
++++ b/strategies/_archived/bos_v4_short_strict.py
+@@ -109,11 +109,15 @@
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/_archived/bos_v5_hyperopt.py
++++ b/strategies/_archived/bos_v5_hyperopt.py
+@@ -116,11 +116,15 @@
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/bos_v1_short_top9.py
++++ b/strategies/bos_v1_short_top9.py
+@@ -92,17 +92,27 @@
+                 is_sh[i] = True
+             if lows[i] == np.min(lows[i - half:i + half + 1]):
+                 is_sl[i] = True
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+ 
+--- a/strategies/bos_v2_sl_optimizer.py
++++ b/strategies/bos_v2_sl_optimizer.py
+@@ -67,11 +67,15 @@
+     last_sh = np.full(n, np.nan)
+     last_sl = np.full(n, np.nan)
+     sh_val = sl_val = np.nan
+-    for i in range(n):
+-        if is_sh[i]: sh_val = highs[i]
+-        if is_sl[i]: sl_val = lows[i]
+-        last_sh[i] = sh_val
+-        last_sl[i] = sl_val
++    # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++    # at bar t only pivots with j = t - half (and j >= half) may be read.
++    for t in range(n):
++        j = t - half
++        if j >= half:
++            if is_sh[j]: sh_val = highs[j]
++            if is_sl[j]: sl_val = lows[j]
++        last_sh[t] = sh_val
++        last_sl[t] = sl_val
+     df["last_swing_high"] = last_sh
+     df["last_swing_low"] = last_sl
+     bullish_bos = ((df["close"] > pd.Series(last_sh).shift(1)) & pd.Series(last_sh).shift(1).notna()).astype(int)
+--- a/strategies/bos_v3_late_trail_merge.py
++++ b/strategies/bos_v3_late_trail_merge.py
+@@ -105,11 +105,15 @@
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/bos_v4_4h_validation.py
++++ b/strategies/bos_v4_4h_validation.py
+@@ -104,11 +104,15 @@
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/bos_v5_hyperopt.py
++++ b/strategies/bos_v5_hyperopt.py
+@@ -116,11 +116,15 @@
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_cvd_confirm.py
++++ b/strategies/ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_cvd_confirm.py
+@@ -105,20 +105,30 @@
+             if lows[i] == np.min(window_l):
+                 is_sl[i] = True
+ 
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = np.nan
+         sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]:
+-                sh_val = highs[i]
+-            if is_sl[i]:
+-                sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]:
++                    sh_val = highs[j]
++                if is_sl[j]:
++                    sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_short_vol_confirm.py
++++ b/strategies/ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_short_vol_confirm.py
+@@ -112,17 +112,27 @@
+             if lows[i] == np.min(lows[i - half:i + half + 1]):
+                 is_sl[i] = True
+ 
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+ 
+--- a/strategies/ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_vol_confirm.py
++++ b/strategies/ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_vol_confirm.py
+@@ -137,21 +137,31 @@
+             if lows[i] == np.min(window_l):
+                 is_sl[i] = True
+ 
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         # Forward-fill last swing levels
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = np.nan
+         sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]:
+-                sh_val = highs[i]
+-            if is_sl[i]:
+-                sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]:
++                    sh_val = highs[j]
++                if is_sl[j]:
++                    sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/ssrn-2147012_stat_arb_hft/bos_v1_short_top9_vol_confirm.py
++++ b/strategies/ssrn-2147012_stat_arb_hft/bos_v1_short_top9_vol_confirm.py
+@@ -96,17 +96,27 @@
+                 is_sh[i] = True
+             if lows[i] == np.min(lows[i - half:i + half + 1]):
+                 is_sl[i] = True
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+ 
+--- a/strategies/ssrn-2147012_stat_arb_hft/bos_v5_hyperopt_vol_confirm.py
++++ b/strategies/ssrn-2147012_stat_arb_hft/bos_v5_hyperopt_vol_confirm.py
+@@ -118,11 +118,15 @@
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_dir_vol_exit.py
++++ b/strategies/ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_dir_vol_exit.py
+@@ -107,20 +107,30 @@
+             if lows[i] == np.min(window_l):
+                 is_sl[i] = True
+ 
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = np.nan
+         sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]:
+-                sh_val = highs[i]
+-            if is_sl[i]:
+-                sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]:
++                    sh_val = highs[j]
++                if is_sl[j]:
++                    sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_short_vol_exit.py
++++ b/strategies/ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_short_vol_exit.py
+@@ -104,17 +104,27 @@
+             if lows[i] == np.min(lows[i - half:i + half + 1]):
+                 is_sl[i] = True
+ 
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+ 
+--- a/strategies/ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_vol_exit.py
++++ b/strategies/ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_vol_exit.py
+@@ -127,21 +127,31 @@
+             if lows[i] == np.min(window_l):
+                 is_sl[i] = True
+ 
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         # Forward-fill last swing levels
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = np.nan
+         sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]:
+-                sh_val = highs[i]
+-            if is_sl[i]:
+-                sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]:
++                    sh_val = highs[j]
++                if is_sl[j]:
++                    sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/ssrn-2487241_vwap_optimal_execution/bos_v1_short_top9_vol_exit.py
++++ b/strategies/ssrn-2487241_vwap_optimal_execution/bos_v1_short_top9_vol_exit.py
+@@ -96,17 +96,27 @@
+                 is_sh[i] = True
+             if lows[i] == np.min(lows[i - half:i + half + 1]):
+                 is_sl[i] = True
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+ 
+--- a/strategies/ssrn-2487241_vwap_optimal_execution/bos_v5_hyperopt_vol_exit.py
++++ b/strategies/ssrn-2487241_vwap_optimal_execution/bos_v5_hyperopt_vol_exit.py
+@@ -119,11 +119,15 @@
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/ssrn-4631351_vwap_holy_grail/bos_frvp_lvn_vwap_dir.py
++++ b/strategies/ssrn-4631351_vwap_holy_grail/bos_frvp_lvn_vwap_dir.py
+@@ -133,21 +133,31 @@
+             if lows[i] == np.min(window_l):
+                 is_sl[i] = True
+ 
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         # Forward-fill last swing levels
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = np.nan
+         sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]:
+-                sh_val = highs[i]
+-            if is_sl[i]:
+-                sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]:
++                    sh_val = highs[j]
++                if is_sl[j]:
++                    sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+--- a/strategies/ssrn-4631351_vwap_holy_grail/bos_frvp_lvn_vwap_short_dir.py
++++ b/strategies/ssrn-4631351_vwap_holy_grail/bos_frvp_lvn_vwap_short_dir.py
+@@ -109,17 +109,27 @@
+             if lows[i] == np.min(lows[i - half:i + half + 1]):
+                 is_sl[i] = True
+ 
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+ 
+--- a/strategies/ssrn-4631351_vwap_holy_grail/bos_v1_short_top9_vwap_dir.py
++++ b/strategies/ssrn-4631351_vwap_holy_grail/bos_v1_short_top9_vwap_dir.py
+@@ -94,17 +94,27 @@
+                 is_sh[i] = True
+             if lows[i] == np.min(lows[i - half:i + half + 1]):
+                 is_sl[i] = True
+-        df["is_swing_high"] = is_sh.astype(int)
+-        df["is_swing_low"] = is_sl.astype(int)
++        # CAUSAL (BOSFIX): a swing at bar i is only confirmed at bar i+half -> stamp it there
++        conf_sh = np.zeros(n, dtype=int)
++        conf_sl = np.zeros(n, dtype=int)
++        for i in range(half, n - half):
++            conf_sh[i + half] = int(is_sh[i])
++            conf_sl[i + half] = int(is_sl[i])
++        df["is_swing_high"] = conf_sh
++        df["is_swing_low"] = conf_sl
+ 
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl
+ 
+--- a/strategies/ssrn-4631351_vwap_holy_grail/bos_v5_hyperopt_dir.py
++++ b/strategies/ssrn-4631351_vwap_holy_grail/bos_v5_hyperopt_dir.py
+@@ -117,11 +117,15 @@
+         last_sh = np.full(n, np.nan)
+         last_sl = np.full(n, np.nan)
+         sh_val = sl_val = np.nan
+-        for i in range(n):
+-            if is_sh[i]: sh_val = highs[i]
+-            if is_sl[i]: sl_val = lows[i]
+-            last_sh[i] = sh_val
+-            last_sl[i] = sl_val
++        # CAUSAL (BOSFIX): a pivot at bar j is only confirmed once bar j+half has closed;
++        # at bar t only pivots with j = t - half (and j >= half) may be read.
++        for t in range(n):
++            j = t - half
++            if j >= half:
++                if is_sh[j]: sh_val = highs[j]
++                if is_sl[j]: sl_val = lows[j]
++            last_sh[t] = sh_val
++            last_sl[t] = sl_val
+ 
+         df["last_swing_high"] = last_sh
+         df["last_swing_low"] = last_sl

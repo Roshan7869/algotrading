@@ -1,0 +1,172 @@
+{
+  "patched": {
+    "_archived/bos_frvp_lvn_vwap.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "multi"
+    },
+    "_archived/bos_frvp_lvn_vwap_short.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "_archived/bos_v1_short_top9.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "_archived/bos_v2_sl_optimizer.py": {
+      "published_is_swing": false,
+      "fill_indent": 4,
+      "fill_style": "single"
+    },
+    "_archived/bos_v3_late_trail_merge.py": {
+      "published_is_swing": false,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "_archived/bos_v4_4h_validation.py": {
+      "published_is_swing": false,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "_archived/bos_v4_short_strict.py": {
+      "published_is_swing": false,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "_archived/bos_v5_hyperopt.py": {
+      "published_is_swing": false,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "bos_v1_short_top9.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "bos_v2_sl_optimizer.py": {
+      "published_is_swing": false,
+      "fill_indent": 4,
+      "fill_style": "single"
+    },
+    "bos_v3_late_trail_merge.py": {
+      "published_is_swing": false,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "bos_v4_4h_validation.py": {
+      "published_is_swing": false,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "bos_v5_hyperopt.py": {
+      "published_is_swing": false,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_cvd_confirm.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "multi"
+    },
+    "ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_short_vol_confirm.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_vol_confirm.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "multi"
+    },
+    "ssrn-2147012_stat_arb_hft/bos_v1_short_top9_vol_confirm.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "ssrn-2147012_stat_arb_hft/bos_v5_hyperopt_vol_confirm.py": {
+      "published_is_swing": false,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_dir_vol_exit.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "multi"
+    },
+    "ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_short_vol_exit.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_vol_exit.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "multi"
+    },
+    "ssrn-2487241_vwap_optimal_execution/bos_v1_short_top9_vol_exit.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "ssrn-2487241_vwap_optimal_execution/bos_v5_hyperopt_vol_exit.py": {
+      "published_is_swing": false,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "ssrn-4631351_vwap_holy_grail/bos_frvp_lvn_vwap_dir.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "multi"
+    },
+    "ssrn-4631351_vwap_holy_grail/bos_frvp_lvn_vwap_short_dir.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "ssrn-4631351_vwap_holy_grail/bos_v1_short_top9_vwap_dir.py": {
+      "published_is_swing": true,
+      "fill_indent": 8,
+      "fill_style": "single"
+    },
+    "ssrn-4631351_vwap_holy_grail/bos_v5_hyperopt_dir.py": {
+      "published_is_swing": false,
+      "fill_indent": 8,
+      "fill_style": "single"
+    }
+  },
+  "compile_rc": {
+    "_archived/bos_frvp_lvn_vwap.py": 0,
+    "_archived/bos_frvp_lvn_vwap_short.py": 0,
+    "_archived/bos_v1_short_top9.py": 0,
+    "_archived/bos_v2_sl_optimizer.py": 0,
+    "_archived/bos_v3_late_trail_merge.py": 0,
+    "_archived/bos_v4_4h_validation.py": 0,
+    "_archived/bos_v4_short_strict.py": 0,
+    "_archived/bos_v5_hyperopt.py": 0,
+    "bos_v1_short_top9.py": 0,
+    "bos_v2_sl_optimizer.py": 0,
+    "bos_v3_late_trail_merge.py": 0,
+    "bos_v4_4h_validation.py": 0,
+    "bos_v5_hyperopt.py": 0,
+    "ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_cvd_confirm.py": 0,
+    "ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_short_vol_confirm.py": 0,
+    "ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_vol_confirm.py": 0,
+    "ssrn-2147012_stat_arb_hft/bos_v1_short_top9_vol_confirm.py": 0,
+    "ssrn-2147012_stat_arb_hft/bos_v5_hyperopt_vol_confirm.py": 0,
+    "ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_dir_vol_exit.py": 0,
+    "ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_short_vol_exit.py": 0,
+    "ssrn-2487241_vwap_optimal_execution/bos_frvp_lvn_vwap_vol_exit.py": 0,
+    "ssrn-2487241_vwap_optimal_execution/bos_v1_short_top9_vol_exit.py": 0,
+    "ssrn-2487241_vwap_optimal_execution/bos_v5_hyperopt_vol_exit.py": 0,
+    "ssrn-4631351_vwap_holy_grail/bos_frvp_lvn_vwap_dir.py": 0,
+    "ssrn-4631351_vwap_holy_grail/bos_frvp_lvn_vwap_short_dir.py": 0,
+    "ssrn-4631351_vwap_holy_grail/bos_v1_short_top9_vwap_dir.py": 0,
+    "ssrn-4631351_vwap_holy_grail/bos_v5_hyperopt_dir.py": 0,
+    "ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_vol_confirm_causal.py": 0
+  },
+  "left_alone": [
+    "ssrn-2147012_stat_arb_hft/bos_frvp_lvn_vwap_vol_confirm_causal.py"
+  ]
+}

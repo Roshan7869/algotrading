@@ -1,0 +1,97 @@
+=== A. firing rate of each pattern (deduped rank, n=260) ===
+pattern               n_any sh_fire   sh_n lg_fire   lg_n
+cdlengulfing             58     30    138     28    122
+cdlhammer                 5      2    138      3    122
+cdlshootingstar           1      1    138      0    122
+cdldoji                  16      6    138     10    122
+cdlharami                19     13    138      6    122
+cdlmorningstar            2      0    138      2    122
+cdleveningstar            2      2    138      0    122
+cdl3blackcrows            0      0    138      0    122
+cdl3whitesoldiers         0      0    138      0    122
+cdlinvertedhammer         0      0    138      0    122
+cdlhangingman             0      0    138      0    122
+cdlmarubozu               4      4    138      0    122
+cdlspinningtop           29      8    138     21    122
+cdldarkcloudcover         0      0    138      0    122
+cdlpiercing               0      0    138      0    122
+cdlbelthold              60     38    138     22    122
+cdllongline              43     29    138     14    122
+cdlshortline             37     19    138     18    122
+
+patterns with <8 fires in BOTH directions (untestable per-direction): ['cdlhammer', 'cdlshootingstar', 'cdlmorningstar', 'cdleveningstar', 'cdl3blackcrows', 'cdl3whitesoldiers', 'cdlinvertedhammer', 'cdlhangingman', 'cdlmarubozu', 'cdldarkcloudcover', 'cdlpiercing']
+
+=== B. dedupe sensitivity: first-row vs mean-profit_ratio aggregate ===
+first-row dedupe: n=260 wr=0.458 pf=1.003
+mean-aggregated : n=260 wr=0.462 pf=0.999
+
+=== C. no dedupe at all (correlated rows, for reference only) ===
+n=749 wr=0.531 pf=1.201
+
+=== D. PF impact of veto / confirm rules (deduped, pooled both directions) ===
+baseline: n=260 wins=119 PF=1.003  gross_win=3.5509
+rule                                           n   wins      PF     dPF wins_lost pr_lost
+confirm: cdllongline aligns with trade        34     18   1.238  +0.234     101   15.1% +0.0981
+confirm: cdlbelthold aligns with trade        48     22   1.167  +0.164      97   18.5% +0.0954
+confirm: cdllongline fires                    43     22   1.113  +0.110      97   18.5% +0.0520
+veto: cdlharami fires                        241    111   1.101  +0.098       8   93.3% +0.2941
+veto: cdlharami against trade                257    119   1.068  +0.065       0  100.0% +0.2147
+veto: cdlshortline fires                     223    102   1.054  +0.051      17   85.7% +0.1396
+veto: cdlshortline against trade             253    117   1.050  +0.047       2   98.3% +0.1548
+veto: cdlspinningtop against trade           245    115   1.045  +0.042       4   96.6% +0.1296
+veto: cdlbelthold against trade              248    116   1.042  +0.039       3   97.5% +0.1301
+confirm: cdlshortline aligns with trade       30     15   1.030  +0.027     104   12.6% +0.0040
+veto: cdlengulfing fires                     202     94   1.026  +0.023      25   79.0% +0.0580
+veto: cdlspinningtop fires                   231    108   1.018  +0.015      11   90.8% +0.0434
+veto: cdllongline against trade              251    115   1.017  +0.014       4   96.6% +0.0461
+veto: cdlengulfing against trade             242    109   1.014  +0.011      10   91.6% +0.0347
+veto: cdlbelthold fires                      200     94   1.013  +0.010      25   79.0% +0.0234
+veto: cdlmorningstar fires                   258    118   1.003  +0.000       1   99.2% +0.0002
+veto: cdlhammer against trade                258    118   1.001  -0.002       1   99.2% -0.0078
+veto: cdleveningstar fires                   258    118   0.999  -0.005       1   99.2% -0.0161
+veto: cdlhammer fires                        255    116   0.992  -0.011       3   97.5% -0.0383
+veto: cdllongline fires                      217     97   0.983  -0.021      22   81.5% -0.0632
+confirm: cdlbelthold fires                    60     25   0.972  -0.031      94   21.0% -0.0346
+veto: cdlmarubozu fires                      256    115   0.959  -0.044       4   96.6% -0.1567
+confirm: cdlengulfing aligns with trade       40     15   0.958  -0.045     104   12.6% -0.0345
+veto: cdlshootingstar fires                  259    118   0.952  -0.051       1   99.2% -0.1802
+veto: cdldoji against trade                  254    115   0.934  -0.069       4   96.6% -0.2427
+confirm: cdlengulfing fires                   58     25   0.933  -0.070      94   21.0% -0.0692
+veto: cdldoji fires                          244    111   0.923  -0.080       8   93.3% -0.2711
+confirm: cdlshortline fires                   37     17   0.813  -0.190     102   14.3% -0.1508
+
+rules that raise PF AND keep >=70%% of winners: ['veto: cdlengulfing fires', 'veto: cdlengulfing against trade', 'veto: cdlharami fires', 'veto: cdlharami against trade', 'veto: cdlmorningstar fires', 'veto: cdlspinningtop fires', 'veto: cdlspinningtop against trade', 'veto: cdlbelthold fires', 'veto: cdlbelthold against trade', 'veto: cdllongline against trade', 'veto: cdlshortline fires', 'veto: cdlshortline against trade']
+
+=== E. RSI-tercile survivor: detail + per-strategy check (short only) ===
+short rsi14 terciles: q33=35.89 q67=43.76
+  low rsi (<=q33)    n= 46 wr=0.761 ci=(np.float64(0.621), np.float64(0.861)) mean_pr=+0.0085 pf=1.95
+  mid                n= 46 wr=0.783 ci=(np.float64(0.644), np.float64(0.877)) mean_pr=+0.0214 pf=3.98
+  high rsi (>=q67)   n= 46 wr=0.391 ci=(np.float64(0.264), np.float64(0.535)) mean_pr=+0.0094 pf=2.22
+
+high-rsi shorts by strategy:
+                                                 n     wr     pr
+strategy                                                        
+BOS_FRVP_LVN_VWAP_VolConfirmCausalATRNoChase_L  11  0.273 -0.001
+BOS_FRVP_LVN_VWAP_VolConfirmCausalATR_L         12  0.167 -0.003
+BOS_FRVP_LVN_VWAP_VolConfirmCausalLev_L          1  0.000 -0.010
+BOS_FRVP_LVN_VWAP_VolConfirm_L                   2  1.000  0.040
+BOS_V1_ShortTop9_VolConfirm_L                    2  0.000 -0.014
+BOS_V2_Short_SL8_L                               3  0.000 -0.007
+BOS_V4_4H_Validation_L                           4  1.000  0.046
+BOS_V5_Hyperopt_L                                4  0.250 -0.016
+BOS_V5_Hyperopt_VolConfirm_L                     2  0.500 -0.004
+PairsTradingStatArb_L                            5  1.000  0.067
+
+high-rsi shorts: how many are SOL vs others / date range
+                n        wr
+pair                       
+SOL/USDT:USDT  15  0.466667
+SUI/USDT:USDT  11  0.454545
+XRP/USDT:USDT  20  0.300000
+open_date range 2026-10-25 01:00:00+00:00 -> 2026-11-22 13:00:00+00:00
+
+same test on non-candle feature ret_4h tercile (control, should be similar family):
+  ret_4h_pct     lo_wr=0.696 hi_wr=0.587 fisher_p=0.3848
+  ret_24h_pct    lo_wr=0.739 hi_wr=0.391 fisher_p=0.0015
+  dist_ema50_pct lo_wr=0.739 hi_wr=0.457 fisher_p=0.0103
+  adx14          lo_wr=0.522 hi_wr=0.717 fisher_p=0.0851

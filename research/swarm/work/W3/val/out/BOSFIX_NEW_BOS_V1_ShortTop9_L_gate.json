@@ -1,0 +1,249 @@
+{
+ "spec": {
+  "name": "BOSFIX_NEW_BOS_V1_ShortTop9_L",
+  "strategy_class": "BOSFIX_NEW_BOS_V1_ShortTop9_L",
+  "config": "research/last30/config_last30.json",
+  "strategy_path": "research/swarm/work/BOSFIX/rescore",
+  "timerange": "20261024-20261123",
+  "window_start": "2026-10-24T00:00:00Z",
+  "window_end": "2026-11-23T00:00:00Z",
+  "eval_start": "2026-10-24T00:00:00Z",
+  "tuning_window": {
+   "start": "2025-02-01T00:00:00Z",
+   "end": "2026-10-23T00:00:00Z",
+   "note": "wave-1 rank/hyperopt and the BOSFIX patch were selected on windows ending 2026-10-23 (reports/BOSFIX.md); the candidate is scored on the following 30d window. This candidate's own 30d window is ALSO the window its after-fix PF was first reported on -> NOT an independent holdout; recorded as such, gate FAILs it."
+  },
+  "candidate_zip": "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V1_ShortTop9_L/*.zip",
+  "baseline_rs": {
+   "zip_glob": "research/swarm/work/W3/val/runs_last30cfg/W3VAL_BOSV1_RS/*.zip"
+  },
+  "baseline_rd": {
+   "zip_glob": "research/swarm/work/W3/val/runs_last30cfg/W3VAL_BOSV1_RD/*.zip"
+  },
+  "family": {
+   "regex": "BOS|FRVP",
+   "jsonls": [
+    "research/last30/results_rank.jsonl",
+    "research/last30/results_matrix.jsonl",
+    "research/last30/results_smoke.jsonl",
+    "research/last30/results_rank_STALE_BTC.jsonl",
+    "research/swarm/work/W2A/results.jsonl",
+    "research/swarm/work/BOSFIX/rescore_results.jsonl"
+   ]
+  },
+  "variant_zips": [
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_CVD_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_Short_VolConfirm_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_VolConfirmCausalATR_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_VolConfirmCausalATRNoChase_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_VolConfirmCausal_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_VolConfirmCausalLev_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_FRVP_LVN_VWAP_VolConfirm_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V1_ShortTop9_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V1_ShortTop9_VolConfirm_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V2_Short_SL4_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V2_Short_SL6_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V2_Short_SL8_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V3_LateTrailMerge_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V4_4H_Validation_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V5_Hyperopt_L/*.zip",
+   "research/swarm/work/BOSFIX/rescore_runs/BOSFIX_NEW_BOS_V5_Hyperopt_VolConfirm_L/*.zip"
+  ],
+  "block_type": "day"
+ },
+ "thresholds": {
+  "la_min_trades": 10,
+  "boot_n": 10000,
+  "boot_ci": 95.0,
+  "bh_q": 0.1,
+  "dsr_min": 0.95,
+  "pbo_max": 0.3,
+  "cscv_S": 16,
+  "cpcv_groups": 6,
+  "cpcv_k": 2,
+  "cpcv_embargo_bars": 24,
+  "embargo_days": 7,
+  "regime_min_n": 30,
+  "stress_fee_mult": 2.0,
+  "stress_slip_bp": 10,
+  "funding_q": 0.9,
+  "min_trades": 100,
+  "min_losers": 20,
+  "min_months": 6
+ },
+ "results": {
+  "G1 lookahead": {
+   "status": "PASS",
+   "detail": "has_bias=No rc=0 118.8s 'BOSFIX_NEW_BOS_V1_ShortTop9_L: no bias detected' (min/targeted trades 10)",
+   "secs": 118.8
+  },
+  "G2 beats-random": {
+   "status": "FAIL",
+   "detail": {
+    "rs": {
+     "cand_n": 56,
+     "base_n": 28,
+     "cand_subset": "shorts",
+     "base_subset": "shorts",
+     "diff_pct": 0.09,
+     "ci_pct": [
+      -1.303,
+      1.441
+     ]
+    },
+    "rd": {
+     "cand_n": 56,
+     "base_n": 24,
+     "cand_subset": "all",
+     "base_subset": "all",
+     "diff_pct": 5.89,
+     "ci_pct": [
+      3.91,
+      7.747
+     ]
+    }
+   }
+  },
+  "G3 BH-family": {
+   "status": "FAIL",
+   "detail": {
+    "m": 98,
+    "p": 0.90031,
+    "q_bh_rank1": 1.0,
+    "q": 0.1,
+    "note": "rank-1 assumption: PASS here would still need the full family p-vector; FAIL at rank 1 is definitive (q only grows with rank)."
+   }
+  },
+  "G4 DSR/PSR": {
+   "status": "FAIL",
+   "detail": {
+    "sr_per_trade": 0.3722,
+    "psr0": 0.9907,
+    "dsr": 0.5401,
+    "n_trials": 98,
+    "var_sr": 0.01993,
+    "n_variants_used": 16,
+    "dsr_min": 0.95
+   }
+  },
+  "G5 PBO-CSCV": {
+   "status": "FAIL",
+   "detail": {
+    "pbo": 0.3074,
+    "S": 16,
+    "T_blocks": 31,
+    "n_variants": 16,
+    "n_combinations": 12870,
+    "block_type": "day"
+   }
+  },
+  "G6 WF/CV-split": {
+   "status": "FAIL",
+   "detail": {
+    "tuning_window": {
+     "start": "2025-02-01T00:00:00Z",
+     "end": "2026-10-23T00:00:00Z",
+     "note": "wave-1 rank/hyperopt and the BOSFIX patch were selected on windows ending 2026-10-23 (reports/BOSFIX.md); the candidate is scored on the following 30d window. This candidate's own 30d window is ALSO the window its after-fix PF was first reported on -> NOT an independent holdout; recorded as such, gate FAILs it."
+    },
+    "eval_start": "2026-10-24",
+    "embargo_days": 7,
+    "phi_paths": 5.0,
+    "n_splits": 15,
+    "n_groups": 6,
+    "k_test": 2,
+    "embargo_bars": 24,
+    "dropped_total": 280,
+    "median_train": 34,
+    "median_test": 19
+   }
+  },
+  "G7 per-regime": {
+   "status": "NOT_EVALUATED",
+   "detail": {
+    "cells": {
+     "trend_up": {
+      "n": 1,
+      "mean_pct": 2.684,
+      "base_n": 0
+     },
+     "trend_down": {
+      "n": 45,
+      "mean_pct": 0.928,
+      "base_n": 22,
+      "base_mean_pct": 0.58,
+      "diff_ci_pct": [
+       -1.135,
+       1.748
+      ]
+     },
+     "range": {
+      "n": 10,
+      "mean_pct": 1.802,
+      "base_n": 6,
+      "base_mean_pct": 2.657,
+      "diff_ci_pct": [
+       -4.169,
+       2.546
+      ]
+     }
+    },
+    "min_n": 30,
+    "longs_excluded": 0,
+    "note": "shorts scored vs random-short baseline, same regime rule"
+   }
+  },
+  "G8 cost-stress": {
+   "status": "PASS",
+   "detail": {
+    "ladder": [
+     {
+      "stress": "as_exported (identity check)",
+      "mean_pct": 1.114,
+      "pf": 2.406,
+      "n_losers": 14
+     },
+     {
+      "stress": "fee x2",
+      "mean_pct": 1.014,
+      "pf": 2.241,
+      "n_losers": 14
+     },
+     {
+      "stress": "fee x2 + slip 5bp",
+      "mean_pct": 0.914,
+      "pf": 2.085,
+      "n_losers": 14
+     },
+     {
+      "stress": "fee x2 + slip 10bp + fund q90 (BASE)",
+      "mean_pct": 0.773,
+      "pf": 1.873,
+      "n_losers": 14
+     },
+     {
+      "stress": "fee x2 + slip 20bp + fund q90",
+      "mean_pct": 0.573,
+      "pf": 1.612,
+      "n_losers": 16
+     }
+    ],
+    "identity_max_err": 7.376993543474486e-05,
+    "funding_q90_by_pair": {
+     "SOL": 0.000112,
+     "SUI": 0.0001,
+     "XRP": 0.0001
+    }
+   }
+  },
+  "G9 sample": {
+   "status": "FAIL",
+   "detail": {
+    "trades": 56,
+    "losers": 14,
+    "months": 2
+   }
+  }
+ },
+ "overall": "FAIL",
+ "generated": "2026-11-23T19:09:24.031591+00:00"
+}

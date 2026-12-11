@@ -1,0 +1,13 @@
+V1_atr_lev12 (k=2.0, lev=12): stop exits=350 distance/ATR median=1.997 mean=2.001 p10=1.991 p90=2.000 within_k+-10%=99.7% within_k+-20%=99.7%
+V1_atr_lev24 (k=2.0, lev=24): stop exits=141 distance/ATR median=1.998 mean=1.998 p10=1.994 p90=2.000 within_k+-10%=100.0% within_k+-20%=100.0%
+V1_atr_lev3 (k=2.0, lev=3): stop exits=350 distance/ATR median=1.997 mean=2.001 p10=1.991 p90=2.000 within_k+-10%=99.7% within_k+-20%=99.7%
+  example pair=SUI/USDT:USDT side=short entry=1.9895 exit=2.0128 atr_entry=0.0482 anchor=best_close distance/ATR=1.999 exit_reason=trailing_stop_loss lev=3 profit_ratio=-0.0382 hold_h=18.00
+  example pair=SUI/USDT:USDT side=short entry=2.0085 exit=1.9803 atr_entry=0.0268 anchor=best_close distance/ATR=1.998 exit_reason=trailing_stop_loss lev=3 profit_ratio=0.0392 hold_h=15.00
+  example pair=SOL/USDT:USDT side=short entry=160.59 exit=155.378 atr_entry=1.9043 anchor=best_close distance/ATR=2.000 exit_reason=trailing_stop_loss lev=3 profit_ratio=0.0945 hold_h=25.00
+  example pair=XRP/USDT:USDT side=short entry=2.3577 exit=2.2432 atr_entry=0.0377 anchor=best_close distance/ATR=2.000 exit_reason=trailing_stop_loss lev=3 profit_ratio=0.1424 hold_h=36.00
+  example pair=SOL/USDT:USDT side=long entry=164.08 exit=158.358 atr_entry=2.8614 anchor=entry distance/ATR=2.000 exit_reason=stop_loss lev=3 profit_ratio=-0.1075 hold_h=17.00
+V1_atr_lev6 (k=2.0, lev=6): stop exits=350 distance/ATR median=1.997 mean=2.001 p10=1.991 p90=2.000 within_k+-10%=99.7% within_k+-20%=99.7%
+V2_nochase_lev12 (k=2.0, lev=12): stop exits=293 distance/ATR median=1.997 mean=2.001 p10=1.991 p90=2.000 within_k+-10%=99.7% within_k+-20%=99.7%
+V2_nochase_lev24 (k=2.0, lev=24): stop exits=286 distance/ATR median=1.997 mean=2.002 p10=1.991 p90=2.000 within_k+-10%=99.7% within_k+-20%=99.7%
+V2_nochase_lev3 (k=2.0, lev=3): stop exits=293 distance/ATR median=1.997 mean=2.001 p10=1.991 p90=2.000 within_k+-10%=99.7% within_k+-20%=99.7%
+V2_nochase_lev6 (k=2.0, lev=6): stop exits=293 distance/ATR median=1.997 mean=2.001 p10=1.991 p90=2.000 within_k+-10%=99.7% within_k+-20%=99.7%

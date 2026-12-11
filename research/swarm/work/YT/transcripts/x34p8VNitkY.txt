@@ -1,0 +1,51 @@
+# ALMA + MACD Strategy: Why This Works Better (Real Backtest Results)
+# 2025-12-27 https://youtu.be/x34p8VNitkY
+
+DESCRIPTION:
+#alma #macd #strategy ''ALMA'' ''MACD'' ''Strategy
+ALMA + MACD Strategy: Why This Works Better (Real Backtest Results)
+
+Start Here: Build a Fully Automated Crypto Trading System with Freqtrade
+👉 https://www.patreon.com/posts/start-here-with-116351367
+
+► This Strategy File: https://www.patreon.com/posts/146764520
+
+🔔 Subscribe for more videos just like this → https://www.youtube.com/@QuantTactics?sub_confirmation=1 
+
+In this video, I reveal a powerful trading strategy that catches market trends far more effectively than a standard moving average. You’ll learn how this strategy performs through detailed backtesting results, so you can see exactly how it works in real market conditions.
+
+This strategy combines two powerful technical indicators: the ALMA (Arnaud Legoux Moving Average) and the MACD (Moving Average Convergence Divergence). The ALMA acts as the core entry signal, while the MACD provides momentum confirmation to avoid fake moves and low win-rate trades.
+
+The Arnaud Legoux Moving Average (ALMA) is designed to balance smoothness and responsiveness, making it excellent for identifying the overall trend direction. In this video, I explain how to tune ALMA using its three key settings: length, sigma, and offset. You’ll learn how a longer length filters out noise to reveal the big picture trend, while a shorter length reacts faster to recent price movements. I also explain how sigma affects focus and smoothness, and how offset controls timing and responsiveness to current prices.
+
+The most reliable buy signals occur when price crosses above the ALMA line, signaling strong momentum and an underlying trend shift. However, trading ALMA alone can lead to fake breakouts. That’s why we add MACD confirmation. The strategy requires the MACD line to cross above the signal line, confirming upward momentum before entering a trade.
+
+For the exit strategy, we use the ATR (Average True Range) to manage risk. The stop loss is set at three times the ATR, and the take profit is set at 2.5 times the risk, creating a strong risk-to-reward ratio.
+
+To validate the strategy, I run a full backtest on BCH futures using the 1-hour timeframe, with an 8-month optimization period and a 4-month out-of-sample test. The technical setup uses Freqtrade, an open-source Python trading bot, perfect for algorithmic and quantitative trading. A full Freqtrade course is linked in the description for those who want to learn how to use it.
+
+The results speak for themselves. The strategy achieved a 155% total return, significantly outperforming the market’s 52% return over the same period. The maximum drawdown stayed low at 13%, showing excellent risk control. During the out-of-sample test, the strategy continued to perform strongly, gaining around 50% and moving steadily higher.
+
+The full trading code is available for supporters via the link below. If you’re interested in algorithmic trading, crypto futures trading, trend-following strategies, or quantitative trading with Python, this video is for you.
+
+Don’t forget to like, subscribe, and check out my other trading strategies for more profitable trading ideas. Thanks for watching, and I’ll see you in the next video.
+
+🔔 Subscribe for more videos just like this → https://www.youtube.com/@QuantTactics?sub_confirmation=1 
+
+Chapters
+00:00 - Introduction and Strategy Overview
+00:29 - ALMA Indicator Basics
+02:12 - MACD for Momentum Confirmation
+02:39 - Entry and Exit Rules
+03:33 - Backtesting Methodology
+03:58 - Performance Results
+
+Follow QuantTactics: 
+===============================
+- Patreon:  https://www.patreon.com/QuantTactics
+- Medium: https://medium.com/@QuantTactics
+
+⚠️ This content is for educational purposes only and does not constitute financial advice.
+
+TRANSCRIPT:
+In this video, I'm revealing a trading strategy that catches trends far more effectively than a standard moving average. And at the end of the video, I'll walk you through the back testing results so you can see exactly how it performs in real market conditions. Let's get right into it. For this strategy, we're combining two specific indicators, the ALMA and the MACD. We'll start with the ALMA as it provides our core entry signal. The Arnode Lagu moving average or ALMA is a simple but powerful tool. It's excellent at identifying the trend because it's specifically designed to balance two things: smoothness, and responsiveness. To get the most out of it, you can tune the ALMA using three key settings: length, offset, and sigma. First, let's look at length. This is the window of time the indicator looks at. A longer length helps you filter out noise to see the big picture trend, while a shorter length allows the indicator to react much faster to recent price moves. Next, we have sigma. Think of this as the focus of the indicator. A small sigma puts a sharp focus on a narrow range of prices, making the line react quickly to every little move. A large sigma spreads that focus out, blurring the noise to give you a much smoother line. Then there's the offset. This controls the timing. An offset closer to one tells the indicator to prioritize what's happening right now, making it very responsive to current prices. A lower offset looks more at the middle of the data window, creating a more stable, centered average. The most reliable buy signals occur when the price crosses above ALMA line. This shows us that we have both immediate momentum and a strong underlying trend working together. However, the biggest mistake I see traders make is using the ALMA by itself. If you're trading every time price crosses the ALMA, you're going to get caught in a lot of fake moves, which will lead to a very low win rate. To fix this, we need a second layer of proof. That's where the MACD comes in. While the ALMA tells us the direction of the trend, the MACD measures momentum. The most common way to use it is by watching for a crossover. Specifically, we look for the MACD line to cross above the signal line. This confirms that the momentum is shifting in our favor before we ever risk a dollar. So, here's exactly how the ALMA and MACD strategy works. Let's start with the buy signal. Step one, look at the ALMA and wait for the candle to close above the line. This confirms the initial trend shift. Step two, we look down at the MACD to confirm that upward momentum. We need to see the MACD line cross above the signal line. Once both of these conditions are met, you have your confirmation, and that's when you take a buy position. Now, for the exit strategy, we'll use the ATR, average true range, to set our stop loss. Specifically, we'll set the stop loss at three times the ATR to give the trade room to breathe and set our takerit at 2.5 times our risk. This gives us a solid riskto-reward ratio. Now, let's put this to the test. I'm running this back test on BCH futures using the 1 hour time frame. I'm using an 8-month optimization period to find the best parameters and then a 4mon out of sample test. For the technical side, I'm using Frect Trade, an open-source Python trading bot. If you want to learn how to use it yourself, I have a full course linked in the description. Here are the results for the full year. The strategy achieved a total return of 155%. clearly beating the market which returned about 52% over the same period. At the same time, the maximum draw down was only 13%. So, the risk stayed well controlled. As you can see in this performance summary, the strategy held up very well. Even during the 4-month out of sample test, it continued to perform strongly, gaining around 50% and moving steadily higher. If you'd like to study this strategy further, the full code is available for supporters at the link below. Don't forget to like the video, subscribe to the channel, and check out my other strategies for more trading ideas. Thanks for watching and I'll see you in the next

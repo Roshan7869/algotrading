@@ -1,0 +1,152 @@
+
+YTBT_ST_1H  (dedup removed 0)
+  all       n= 419 win= 22.7% mean=+0.037% CI[-0.434,+0.568] PF= 1.03 ret=  +3.09% dd=16.64%
+  long      n= 185 win= 18.4% mean=+0.057% CI[-0.718,+1.001] PF= 1.04 ret=  +2.09% dd=10.34%
+  short     n= 234 win= 26.1% mean=+0.021% CI[-0.534,+0.650] PF= 1.02 ret=  +1.00% dd=13.60%
+    SOL  n= 148 PF=0.62 mean=-0.512%
+    SUI  n= 137 PF=0.95 mean=-0.080%
+    XRP  n= 134 PF=1.67 mean=+0.762%
+  quarters: 2025Q1:0.82(n=33)  2025Q2:0.38(n=62)  2025Q3:1.52(n=70)  2025Q4:0.74(n=63)  2026Q1:3.43(n=40)  2026Q2:0.61(n=64)  2026Q3:0.84(n=71)  2026Q4:1.43(n=16)  
+  exits: {'stop_loss': 304, 'signal_exit': 113, 'force_exit': 2}  median duration 12h
+
+YTBT_ST_4H  (dedup removed 0)
+  all       n=  97 win= 27.8% mean=-0.047% CI[-1.358,+1.410] PF= 0.98 ret=  -0.92% dd=15.25%
+  long      n=  35 win= 28.6% mean=+0.584% CI[-1.658,+3.401] PF= 1.27 ret=  +4.09% dd= 9.35%
+  short     n=  62 win= 27.4% mean=-0.404% CI[-1.895,+1.321] PF= 0.85 ret=  -5.01% dd=10.73%
+    SOL  n=  31 PF=1.15 mean=+0.354%
+    SUI  n=  26 PF=0.89 mean=-0.329%
+    XRP  n=  40 PF=0.92 mean=-0.176%
+  quarters: 2025Q1:1.84(n=5)  2025Q2:0.23(n=13)  2025Q3:0.14(n=16)  2025Q4:0.89(n=14)  2026Q1:1.47(n=17)  2026Q2:1.37(n=14)  2026Q3:1.7(n=18)  
+  exits: {'stop_loss': 67, 'signal_exit': 30}  median duration 56h
+
+YTBT_VD_1H  (dedup removed 0)
+  all       n= 249 win= 24.1% mean=-0.419% CI[-1.102,+0.310] PF= 0.83 ret= -20.84% dd=35.37%
+  long      n= 134 win= 17.9% mean=-1.410% CI[-2.188,-0.600] PF= 0.50 ret= -37.79% dd=49.74%
+  short     n= 115 win= 31.3% mean=+0.737% CI[-0.395,+1.955] PF= 1.34 ret= +16.94% dd= 9.02%
+    SOL  n=  84 PF=0.83 mean=-0.398%
+    SUI  n=  70 PF=0.87 mean=-0.385%
+    XRP  n=  95 PF=0.81 mean=-0.461%
+  quarters: 2025Q1:0.37(n=27)  2025Q2:0.97(n=31)  2025Q3:0.99(n=43)  2025Q4:0.66(n=42)  2026Q1:0.69(n=27)  2026Q2:1.6(n=37)  2026Q3:1.18(n=35)  2026Q4:0.63(n=7)  
+  exits: {'stop_loss': 189, 'tp_close': 59, 'force_exit': 1}  median duration 33h
+
+YTBT_VD_4H  (dedup removed 0)
+  all       n=  54 win= 29.6% mean=+2.751% CI[-0.840,+7.059] PF= 1.76 ret= +29.71% dd=11.25%
+  long      n=  31 win= 22.6% mean=-0.079% CI[-3.689,+4.194] PF= 0.98 ret=  -0.49% dd=12.57%
+  short     n=  23 win= 39.1% mean=+6.565% CI[+0.162,+14.721] PF= 3.45 ret= +30.20% dd= 6.05%
+    SOL  n=  21 PF=2.11 mean=+3.811%
+    SUI  n=   7 PF=3.79 mean=+12.388%
+    XRP  n=  26 PF=0.8 mean=-0.700%
+  quarters: 2025Q1:0.0(n=5)  2025Q2:2.49(n=6)  2025Q3:3.05(n=11)  2025Q4:3.04(n=6)  2026Q1:0.97(n=7)  2026Q2:2.11(n=11)  2026Q3:0.75(n=8)  
+  exits: {'stop_loss': 36, 'tp_close': 16, 'force_exit': 2}  median duration 96h
+
+YTBT_DC_1H  (dedup removed 0)
+  all       n= 686 win= 33.7% mean=-0.400% CI[-0.633,-0.161] PF= 0.70 ret= -54.83% dd=56.50%
+  long      n= 330 win= 36.7% mean=-0.172% CI[-0.508,+0.170] PF= 0.86 ret= -11.36% dd=16.72%
+  short     n= 356 win= 30.9% mean=-0.611% CI[-0.936,-0.275] PF= 0.58 ret= -43.48% dd=47.68%
+    SOL  n= 221 PF=0.79 mean=-0.250%
+    SUI  n= 222 PF=0.74 mean=-0.408%
+    XRP  n= 243 PF=0.58 mean=-0.528%
+  quarters: 2025Q1:0.47(n=55)  2025Q2:0.67(n=101)  2025Q3:1.06(n=101)  2025Q4:0.52(n=105)  2026Q1:0.97(n=104)  2026Q2:0.44(n=93)  2026Q3:0.96(n=101)  2026Q4:0.49(n=26)  
+  exits: {'trailing_stop_loss': 678, 'stop_loss': 5, 'force_exit': 3}  median duration 12h
+
+YTBT_DC_4H  (dedup removed 0)
+  all       n= 179 win= 32.4% mean=-0.413% CI[-1.423,+0.660] PF= 0.85 ret= -14.79% dd=26.71%
+  long      n=  89 win= 33.7% mean=+0.511% CI[-1.067,+2.240] PF= 1.21 ret=  +9.10% dd= 8.39%
+  short     n=  90 win= 31.1% mean=-1.327% CI[-2.475,-0.108] PF= 0.54 ret= -23.89% dd=25.88%
+    SOL  n=  57 PF=0.72 mean=-0.688%
+    SUI  n=  57 PF=0.98 mean=-0.051%
+    XRP  n=  65 PF=0.79 mean=-0.490%
+  quarters: 2025Q1:0.16(n=17)  2025Q2:0.69(n=28)  2025Q3:1.19(n=25)  2025Q4:0.25(n=27)  2026Q1:1.12(n=28)  2026Q2:1.61(n=20)  2026Q3:1.36(n=30)  2026Q4:0.11(n=4)  
+  exits: {'trailing_stop_loss': 178, 'stop_loss': 1}  median duration 43h
+
+YTBT_AO_1H  (dedup removed 0)
+  all       n= 234 win= 36.8% mean=-0.205% CI[-0.684,+0.282] PF= 0.88 ret=  -9.58% dd=15.71%
+  long      n=  87 win= 33.3% mean=-0.581% CI[-1.407,+0.283] PF= 0.71 ret= -10.11% dd=15.56%
+  short     n= 147 win= 38.8% mean=+0.018% CI[-0.552,+0.610] PF= 1.01 ret=  +0.53% dd= 7.18%
+    SOL  n=  78 PF=0.95 mean=-0.083%
+    SUI  n=  75 PF=1.01 mean=+0.016%
+    XRP  n=  81 PF=0.7 mean=-0.527%
+  quarters: 2025Q1:1.14(n=22)  2025Q2:0.75(n=28)  2025Q3:0.74(n=40)  2025Q4:1.4(n=33)  2026Q1:0.51(n=41)  2026Q2:1.46(n=33)  2026Q3:0.84(n=31)  2026Q4:0.4(n=6)  
+  exits: {'stop_loss': 148, 'tp_close': 86}  median duration 16h
+
+YTBT_AO_4H  (dedup removed 0)
+  all       n=  75 win= 36.0% mean=-0.330% CI[-1.941,+1.408] PF= 0.90 ret=  -4.95% dd=18.63%
+  long      n=  28 win= 21.4% mean=-2.243% CI[-4.306,+0.130] PF= 0.45 ret= -12.56% dd=14.79%
+  short     n=  47 win= 44.7% mean=+0.809% CI[-1.366,+3.100] PF= 1.26 ret=  +7.61% dd= 9.19%
+    SOL  n=  33 PF=1.21 mean=+0.595%
+    SUI  n=  20 PF=1.12 mean=+0.502%
+    XRP  n=  22 PF=0.35 mean=-2.475%
+  quarters: 2025Q1:2.06(n=4)  2025Q2:1.43(n=13)  2025Q3:0.76(n=16)  2025Q4:0.26(n=6)  2026Q1:0.33(n=11)  2026Q2:0.65(n=11)  2026Q3:1.43(n=12)  2026Q4:inf(n=2)  
+  exits: {'stop_loss': 48, 'tp_close': 26, 'force_exit': 1}  median duration 55h
+
+YTBT_MB_1H  (dedup removed 0)
+  all       n= 583 win= 31.9% mean=-0.103% CI[-0.638,+0.468] PF= 0.95 ret= -12.01% dd=31.93%
+  long      n= 260 win= 32.3% mean=+0.008% CI[-0.880,+0.993] PF= 1.00 ret=  +0.43% dd=31.83%
+  short     n= 323 win= 31.6% mean=-0.193% CI[-0.836,+0.483] PF= 0.91 ret= -12.44% dd=33.24%
+    SOL  n= 196 PF=0.92 mean=-0.171%
+    SUI  n= 190 PF=1.01 mean=+0.026%
+    XRP  n= 197 PF=0.92 mean=-0.161%
+  quarters: 2025Q1:0.64(n=48)  2025Q2:1.07(n=82)  2025Q3:0.84(n=94)  2025Q4:0.98(n=87)  2026Q1:1.18(n=70)  2026Q2:1.02(n=84)  2026Q3:1.12(n=94)  2026Q4:0.63(n=24)  
+  exits: {'signal_exit': 571, 'stop_loss': 10, 'force_exit': 2}  median duration 43h
+
+YTBT_MB_4H  (dedup removed 0)
+  all       n= 145 win= 34.5% mean=-0.323% CI[-1.959,+1.401] PF= 0.92 ret=  -9.37% dd=26.86%
+  long      n=  60 win= 33.3% mean=+0.020% CI[-2.646,+2.907] PF= 1.01 ret=  +0.24% dd=20.91%
+  short     n=  85 win= 35.3% mean=-0.565% CI[-2.619,+1.607] PF= 0.86 ret=  -9.61% dd=22.56%
+    SOL  n=  45 PF=1.2 mean=+0.701%
+    SUI  n=  53 PF=0.94 mean=-0.279%
+    XRP  n=  47 PF=0.65 mean=-1.354%
+  quarters: 2025Q1:0.46(n=14)  2025Q2:1.16(n=24)  2025Q3:0.62(n=19)  2025Q4:1.07(n=20)  2026Q1:0.84(n=24)  2026Q2:1.56(n=18)  2026Q3:1.23(n=21)  2026Q4:0.26(n=5)  
+  exits: {'signal_exit': 118, 'stop_loss': 25, 'force_exit': 2}  median duration 196h
+
+YTBT_RandomShort  (dedup removed 0)
+  all       n= 392 win= 59.4% mean=+0.254% CI[-0.444,+0.940] PF= 1.08 ret= +19.89% dd=35.76%
+  long      n=0
+  short     n= 392 win= 59.4% mean=+0.254% CI[-0.436,+0.934] PF= 1.08 ret= +19.89% dd=35.76%
+    SOL  n= 132 PF=0.91 mean=-0.324%
+    SUI  n= 151 PF=1.12 mean=+0.372%
+    XRP  n= 109 PF=1.27 mean=+0.789%
+  quarters: 2025Q1:1.06(n=39)  2025Q2:0.9(n=71)  2025Q3:0.59(n=54)  2025Q4:1.67(n=65)  2026Q1:1.45(n=68)  2026Q2:1.13(n=43)  2026Q3:0.86(n=41)  2026Q4:2.6(n=11)  
+  exits: {'roi': 230, 'stop_loss': 159, 'force_exit': 3}  median duration 46h
+
+YTBT_AllShorts  (dedup removed 0)
+  all       n= 691 win= 59.2% mean=+0.249% CI[-0.254,+0.756] PF= 1.08 ret= +34.38% dd=48.87%
+  long      n=0
+  short     n= 691 win= 59.2% mean=+0.249% CI[-0.267,+0.763] PF= 1.08 ret= +34.38% dd=48.87%
+    SOL  n= 208 PF=1.0 mean=+0.004%
+    SUI  n= 292 PF=1.11 mean=+0.345%
+    XRP  n= 191 PF=1.11 mean=+0.369%
+  quarters: 2025Q1:1.24(n=126)  2025Q2:0.82(n=118)  2025Q3:0.74(n=82)  2025Q4:1.59(n=107)  2026Q1:1.31(n=111)  2026Q2:1.34(n=59)  2026Q3:0.65(n=73)  2026Q4:2.38(n=15)  
+  exits: {'roi': 407, 'stop_loss': 281, 'force_exit': 3}  median duration 38h
+
+==============================================================================
+STRATEGY vs RANDOM-SHORT (mean %/trade diff, bootstrap 95% CI, Welch p)
+==============================================================================
+YTBT_ST_1H      diff= -0.217% CI[-1.061,+0.612] p=0.6176 q_BH=0.6862
+YTBT_ST_4H      diff= -0.301% CI[-1.747,+1.306] p=0.7028 q_BH=0.7028
+YTBT_VD_1H      diff= -0.672% CI[-1.636,+0.329] p=0.1803 q_BH=0.5866
+YTBT_VD_4H      diff= +2.497% CI[-1.129,+6.799] p=0.2347 q_BH=0.5866
+YTBT_DC_1H      diff= -0.653% CI[-1.368,+0.078] p=0.0774 q_BH=0.5866
+YTBT_DC_4H      diff= -0.667% CI[-1.869,+0.587] p=0.2933 q_BH=0.5866
+YTBT_AO_1H      diff= -0.459% CI[-1.292,+0.375] p=0.2847 q_BH=0.5866
+YTBT_AO_4H      diff= -0.584% CI[-2.305,+1.222] p=0.5286 q_BH=0.6711
+YTBT_MB_1H      diff= -0.357% CI[-1.246,+0.552] p=0.4281 q_BH=0.6711
+YTBT_MB_4H      diff= -0.577% CI[-2.374,+1.260] p=0.5369 q_BH=0.6711
+
+==============================================================================
+SHORT-ONLY vs RANDOM-SHORT (direction-matched)
+==============================================================================
+YTBT_ST_1H_shortonly      diff= -0.232% CI[-1.117,+0.684] p=0.6140 q_BH=0.6457
+YTBT_ST_4H_shortonly      diff= -0.658% CI[-2.295,+1.166] p=0.4647 q_BH=0.6457
+YTBT_VD_1H_shortonly      diff= +0.483% CI[-0.888,+1.882] p=0.4905 q_BH=0.6457
+YTBT_VD_4H_shortonly      diff= +6.311% CI[-0.059,+14.504] p=0.1160 q_BH=0.3866
+YTBT_DC_1H_shortonly      diff= -0.864% CI[-1.603,-0.095] p=0.0261 q_BH=0.1305
+YTBT_DC_4H_shortonly      diff= -1.581% CI[-2.899,-0.188] p=0.0261 q_BH=0.1305
+YTBT_AO_1H_shortonly      diff= -0.236% CI[-1.148,+0.659] p=0.6080 q_BH=0.6457
+YTBT_AO_4H_shortonly      diff= +0.556% CI[-1.757,+2.891] p=0.6457 q_BH=0.6457
+YTBT_MB_1H_shortonly      diff= -0.446% CI[-1.389,+0.522] p=0.3589 q_BH=0.6457
+YTBT_MB_4H_shortonly      diff= -0.819% CI[-2.979,+1.494] p=0.4745 q_BH=0.6457
+
+ALL-SHORTS baseline: n= 691 win= 59.2% mean=+0.249% CI[-0.254,+0.756] PF= 1.08 ret= +34.38% dd=48.87%
+
+wrote /home/roshan/Downloads/Algotrading/research/swarm/work/YTBT/results_summary.json

@@ -1,0 +1,9 @@
+kim_jef|https://iksa.or.kr/file/download/12530
+ichikawa_jstage|https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/FIN-037/2026_168/_pdf
+hansen_repec|https://ideas.repec.org/a/bes/jnlbes/v23y2005p365-380.html
+grobys_repec|https://ideas.repec.org/a/eee/finlet/v32y2020ics1544612319308852.html
+grobys_sapkota|https://ideas.repec.org/a/eee/ecoin/v180y2019icp610.html
+pindza_pdf|https://link.springer.com/content/pdf/10.1007/s42521-026-00213-3.pdf
+wen_repec|https://ideas.repec.org/a/eee/ecofin/v62y2022ics1062940822000833.html
+raps_repec|https://ideas.repec.org/a/oup/raps/
+liu_wu_val|https://arxiv.org/abs/2106.06243
